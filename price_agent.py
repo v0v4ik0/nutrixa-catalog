@@ -71,6 +71,8 @@ DEFAULT_WORKERS = 6            # параллельных запросов (ус
 REQUEST_TIMEOUT = 20.0         # секунд на один HTTP-запрос
 SLEEP_BETWEEN_REQUESTS = 0.5   # пауза между сетевыми запросами (в каждом потоке)
 MAX_PRICE_JUMP = 0.15          # максимум ±15% за один запуск
+VKUSVILL_MARKET_FACTOR = 0.75  # Vkusvill на 25-35% дороже масс-маркета → поправка
+MAX_GROWTH_FROM_INITIAL = 0.35  # потолок роста к стартовой цене из agent_state.json
 MIN_PLAUSIBLE_PRICE = 5.0      # руб/кг — нижняя граница здравого смысла
 MAX_PLAUSIBLE_PRICE = 20000.0  # руб/кг — верхняя граница здравого смысла
 FALLBACK_DAILY_DRIFT = 0.00025  # 0.025% в сутки на продукт, если сеть недоступна
@@ -78,6 +80,15 @@ MAX_LOG_LINES = 400            # ограничение размера agent.log
 
 TSENOMER_BASE = "https://tsenomer.ru"
 VKUSVILL_SEARCH = "https://vkusvill.ru/search/?q={query}"
+
+# Каталоги масс-маркета: используем первый, который отдаст SSR/JSON с ценами.
+MASS_MARKET_SITES = (
+    ("Ашан", "https://www.auchan.ru/search/?q={query}"),
+    ("Ozon Fresh", "https://www.ozon.ru/search/?text={query}&from_global=true"),
+    ("Дикси", "https://dixy.ru/search/?q={query}"),
+    ("Перекрёсток", "https://www.perekrestok.ru/search?text={query}"),
+    ("Пятёрочка", "https://5ka.ru/search/?text={query}"),
+)
 
 # Вес одного яйца по категории (граммы) — для пересчёта «цена за десяток» → «цена за кг».
 EGG_WEIGHT_G = {"с0": 65.0, "с1": 55.0, "с2": 45.0, "с3": 35.0, "отборн": 70.0, "экстра": 60.0}
@@ -271,8 +282,8 @@ class HttpClient:
             headers.update(extra)
         return headers
 
-    def get(self, url: str, extra_headers: Optional[Dict[str, str]] = None) -> Optional[str]:
-        """Возвращает текст ответа или None. Никогда не бросает исключений."""
+    def fetch(self, url: str, extra_headers: Optional[Dict[str, str]] = None) -> Tuple[int, Optional[str]]:
+        """GET → (HTTP-статус, текст). 0 — сетевая ошибка. Никогда не бросает исключений."""
         with _HTTP_LOCK:
             _HTTP_STATS["requests"] += 1
 
@@ -287,12 +298,12 @@ class HttpClient:
                 if response.status_code == 200:
                     if not response.encoding or response.encoding.lower() == "iso-8859-1":
                         response.encoding = response.apparent_encoding or "utf-8"
-                    return response.text
+                    return 200, response.text
                 log.debug("HTTP %s: %s", response.status_code, url[:120])
-                return None
+                return response.status_code, None
             except Exception as exc:  # noqa: BLE001
                 log.debug("HTTP ошибка (%s): %s", type(exc).__name__, url[:120])
-                return None
+                return 0, None
 
         # Фолбэк на стандартную библиотеку.
         import urllib.error
@@ -302,10 +313,17 @@ class HttpClient:
         try:
             with urllib.request.urlopen(request, timeout=self.timeout) as response:  # noqa: S310
                 charset = response.headers.get_content_charset() or "utf-8"
-                return response.read().decode(charset, errors="replace")
+                return response.status, response.read().decode(charset, errors="replace")
+        except urllib.error.HTTPError as exc:
+            return exc.code, None
         except Exception as exc:  # noqa: BLE001
             log.debug("urllib ошибка (%s): %s", type(exc).__name__, url[:120])
-            return None
+            return 0, None
+
+    def get(self, url: str, extra_headers: Optional[Dict[str, str]] = None) -> Optional[str]:
+        """Текст ответа при HTTP 200, иначе None."""
+        status, text = self.fetch(url, extra_headers)
+        return text if status == 200 else None
 
 
 def strip_tags(html: str) -> str:
@@ -764,10 +782,164 @@ class CatalogSource:
 
         best = max(score for score, _, _ in scored)
         chosen = [price for score, price, _ in scored if score >= best * 0.9][:12]
-        price = round(lower_quartile(chosen), 2)
+        raw_price = lower_quartile(chosen)
+        price = round(raw_price * VKUSVILL_MARKET_FACTOR, 2)
         span = f"{min(chosen):.0f}–{max(chosen):.0f} ₽/кг"
-        log.debug("%s: %d карточек для «%s» → %s ₽/кг (%s)", self.name, len(chosen), name, price, sorted(chosen))
-        return price, f"{self.name}: нижний квартиль {len(chosen)} карточек, диапазон {span}"
+        log.debug(
+            "%s: %d карточек для «%s» → %s ₽/кг × %.2f = %s ₽/кг (%s)",
+            self.name, len(chosen), name, round(raw_price, 2), VKUSVILL_MARKET_FACTOR, price, sorted(chosen),
+        )
+        return price, (
+            f"{self.name}: нижний квартиль {len(chosen)} карточек "
+            f"(диапазон {span}) × {VKUSVILL_MARKET_FACTOR:.2f} масс-маркет"
+        )
+
+
+# --------------------------------------------------------------------------------------
+# Источник 2a-bis: каталоги масс-маркета (SSR/JSON, авто-проверка при старте)
+# --------------------------------------------------------------------------------------
+
+def _json_products(data: Any, out: List[Dict[str, Any]]) -> None:
+    """Рекурсивно собирает товары с ценой из JSON-LD/встроенного JSON."""
+    if isinstance(data, dict):
+        name = data.get("name")
+        offers = data.get("offers")
+        price = None
+        if isinstance(offers, dict):
+            price = offers.get("price") or offers.get("lowPrice")
+        elif isinstance(offers, list) and offers:
+            first = offers[0]
+            if isinstance(first, dict):
+                price = first.get("price") or first.get("lowPrice")
+        if name is None:
+            name = data.get("title")
+        if isinstance(name, str) and name.strip() and price is not None:
+            out.append({"title": name.strip(), "price": as_float(price), "unit": ""})
+        for value in data.values():
+            if isinstance(value, (dict, list)):
+                _json_products(value, out)
+    elif isinstance(data, list):
+        for item in data:
+            _json_products(item, out)
+
+
+def parse_catalog_products(html: str) -> List[Dict[str, Any]]:
+    """
+    Универсальный разбор SSR-каталогов: JSON-LD (Product/ItemList),
+    встроенный JSON вида {"name": "...", "price": "..."} и микроразметка.
+    """
+    products: List[Dict[str, Any]] = []
+
+    for block in re.findall(r'(?is)<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html):
+        try:
+            data = json.loads(block.strip())
+        except Exception:  # noqa: BLE001
+            continue
+        _json_products(data, products)
+
+    for match in re.finditer(
+        r'"name"\s*:\s*"([^"]{3,140})"[^{}]{0,300}?"price"\s*:\s*"?([\d]+(?:[.,]\d+)?)', html
+    ):
+        products.append({"title": match.group(1), "price": as_float(match.group(2)), "unit": ""})
+    for match in re.finditer(
+        r'"price"\s*:\s*"?([\d]+(?:[.,]\d+)?)"?[^{}]{0,300}?"name"\s*:\s*"([^"]{3,140})"', html
+    ):
+        products.append({"title": match.group(2), "price": as_float(match.group(1)), "unit": ""})
+
+    for match in re.finditer(r'itemprop="price"[^>]*content="([\d.,]+)"', html):
+        window = html[max(0, match.start() - 600): match.start()]
+        names = re.findall(r'itemprop="name"[^>]*content="([^"]{3,140})"', window)
+        if names:
+            products.append({"title": names[-1], "price": as_float(match.group(1)), "unit": ""})
+
+    unique: Dict[Tuple[str, float], Dict[str, Any]] = {}
+    for product in products:
+        if not product["title"] or product["price"] is None:
+            continue
+        unique[(product["title"].lower(), product["price"])] = product
+    return list(unique.values())
+
+
+class MassMarketSource:
+    """
+    Каталоги масс-маркета (Ашан, Ozon Fresh, Дикси, Перекрёсток, Пятёрочка).
+    При старте проверяем, кто отдаёт 200 и товары с ценами; работаем с первым живым.
+    """
+
+    name = "Масс-маркет"
+
+    def __init__(self, http: HttpClient) -> None:
+        self.http = http
+        self.healthy: Optional[bool] = None
+        self.site: Optional[Tuple[str, str]] = None
+        self._lock = threading.Lock()
+        self._cache: Dict[str, List[Dict[str, Any]]] = {}
+        self._cache_lock = threading.Lock()
+
+    def probe(self) -> bool:
+        with self._lock:
+            if self.healthy is not None:
+                return self.healthy
+
+        statuses: List[str] = []
+        for site_name, template in MASS_MARKET_SITES:
+            url = template.format(query=quote_plus("молоко"))
+            status, html = self.http.fetch(url)
+            count = 0
+            if status == 200 and html:
+                cards = parse_catalog_products(html)
+                count = len([c for c in cards if card_price_per_kg(c) is not None])
+            statuses.append(f"{site_name} HTTP {status or 'ERR'} ({count} товаров)")
+            if count >= 3:
+                self.site = (site_name, template)
+                self.healthy = True
+                log.info("Масс-маркет: работает %s (%d товаров с ценами)", site_name, count)
+                return True
+            time.sleep(SLEEP_BETWEEN_REQUESTS)
+
+        self.healthy = False
+        log.warning("Масс-маркет: ни один каталог не отдал цены — %s", "; ".join(statuses))
+        return False
+
+    def _search(self, query: str) -> List[Dict[str, Any]]:
+        if not self.site:
+            return []
+        key = _normalize_name(query)
+        with self._cache_lock:
+            if key in self._cache:
+                return self._cache[key]
+        url = self.site[1].format(query=quote_plus(query))
+        html = self.http.get(url, extra_headers={"X-Requested-With": "XMLHttpRequest"})
+        cards = parse_catalog_products(html) if html else []
+        with self._cache_lock:
+            self._cache[key] = cards
+        return cards
+
+    def lookup(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
+        if self.healthy is False or not self.site:
+            return None, ""
+        name = str(ingredient.get("name") or "").strip()
+        if not name:
+            return None, ""
+        cards = self._search(name)
+        if not cards:
+            return None, ""
+
+        scored: List[Tuple[float, float]] = []
+        for card in cards:
+            if name_relevance(name, card["title"]) < 0.55:
+                continue
+            price = card_price_per_kg(card)
+            if price is None:
+                continue
+            scored.append((name_relevance(name, card["title"]), price))
+        if not scored:
+            return None, ""
+
+        best = max(score for score, _ in scored)
+        chosen = [price for score, price in scored if score >= best * 0.9][:12]
+        price = round(lower_quartile(chosen), 2)
+        return price, f"Масс-маркет ({self.site[0]}): {len(chosen)} товаров"
 
 
 # --------------------------------------------------------------------------------------
@@ -908,6 +1080,7 @@ class PriceResolver:
         self.http = HttpClient()
         self.api = ApiSource(self.http)
         self.tsenomer = TsenomerSource(self.http)
+        self.mass_market = MassMarketSource(self.http)
         self.catalog = CatalogSource(self.http)
         self.search = SearchSource(self.http)
         self._start_requests = self.http.requests_made
@@ -924,6 +1097,7 @@ class PriceResolver:
         log.info("Проверка источников цен…")
         self.api.probe()
         self.tsenomer.probe()
+        self.mass_market.probe()
         self.catalog.probe()
         self.search.probe()
 
@@ -937,6 +1111,7 @@ class PriceResolver:
         chain = (
             (self.api, "свой API"),
             (self.tsenomer, "Ценомер"),
+            (self.mass_market, "масс-маркет"),
             (self.catalog, "каталог"),
             (self.search, "поиск"),
         )
@@ -1005,6 +1180,7 @@ def load_state() -> Dict[str, Any]:
     state = load_json(STATE_PATH, default={}) or {}
     state.setdefault("last_index", 0)
     state.setdefault("indexedOn", {})
+    state.setdefault("initialPrices", {})
     return state
 
 
@@ -1347,6 +1523,7 @@ def update_prices(
         "checked": 0,
         "updated": 0,
         "clamped": 0,
+        "capped_total": 0,
         "indexed": 0,
         "kept": 0,
         "changes": [],
@@ -1354,6 +1531,8 @@ def update_prices(
     }
     if not targets:
         return stats
+
+    initial_prices: Dict[str, Any] = state.setdefault("initialPrices", {})
 
     def evaluate(ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
         return resolver.resolve(ingredient)
@@ -1379,6 +1558,9 @@ def update_prices(
             continue
 
         clamped = False
+        capped_total = False
+        item_id = str(ingredient.get("id") or "")
+        initial_price = as_float(initial_prices.get(item_id)) or old_price
         if new_price is None:
             if index_fallback:
                 new_price, source = fallback_index_price(ingredient, state, today)
@@ -1387,6 +1569,10 @@ def update_prices(
                 log.info("[%d/%d] %s: %s — цена оставлена %.2f ₽/кг", position, total, name, source, old_price)
                 continue
         else:
+            growth_limit = initial_price * (1.0 + MAX_GROWTH_FROM_INITIAL)
+            if new_price > growth_limit:
+                new_price = round(growth_limit, 2)
+                capped_total = True
             new_price, clamped = clamp_price(old_price, new_price)
 
         new_price = sanitize_price(new_price)
@@ -1400,18 +1586,24 @@ def update_prices(
             log.debug("[%d/%d] %s: без изменений (%.2f ₽/кг, %s)", position, total, name, old_price, source or "источник")
             continue
 
+        if capped_total:
+            stats["capped_total"] += 1
         if clamped:
             stats["clamped"] += 1
             log.warning(
-                "[%d/%d] %s: %.2f → %.2f ₽/кг (%+.2f%%), ограничено ±%.0f%% (%s)",
+                "[%d/%d] %s: %.2f → %.2f ₽/кг (%+.2f%%), ограничено ±%.0f%%%s (%s)",
                 position, total, name, old_price, new_price,
-                (new_price - old_price) / old_price * 100.0, MAX_PRICE_JUMP * 100, source,
+                (new_price - old_price) / old_price * 100.0, MAX_PRICE_JUMP * 100,
+                f", потолок +{MAX_GROWTH_FROM_INITIAL * 100:.0f}% от стартовой {initial_price:.2f}" if capped_total else "",
+                source,
             )
         else:
             log.info(
-                "[%d/%d] %s: %.2f → %.2f ₽/кг (%+.2f%%) — %s",
+                "[%d/%d] %s: %.2f → %.2f ₽/кг (%+.2f%%)%s — %s",
                 position, total, name, old_price, new_price,
-                (new_price - old_price) / old_price * 100.0, source,
+                (new_price - old_price) / old_price * 100.0,
+                f", потолок +{MAX_GROWTH_FROM_INITIAL * 100:.0f}% от стартовой {initial_price:.2f}" if capped_total else "",
+                source,
             )
 
         if not dry_run:
@@ -1507,6 +1699,15 @@ def commit_and_push(version: int, push: bool = True) -> bool:
 # CLI
 # --------------------------------------------------------------------------------------
 
+def parse_only(value: Optional[str]) -> Optional[List[str]]:
+    """Разбирает --only, не разрывая десятичные запятые («Молоко 2,5%»)."""
+    if not value:
+        return None
+    parts = re.split(r"[;]\s*|,\s*(?![0-9])", value)
+    cleaned = [part.strip() for part in parts if part and part.strip()]
+    return cleaned or None
+
+
 def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Агент обновления каталога Nutrixa: цены, новые рецепты, manifest, git.",
@@ -1530,7 +1731,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
 def main(argv: Optional[Sequence[str]] = None) -> int:
     args = parse_args(argv)
     dry_run: bool = bool(args.dry_run)
-    only = [part.strip() for part in args.only.split(",")] if args.only else None
+    only = parse_only(args.only)
     batch_size = args.limit if args.limit is not None else args.batch_size
     if dry_run and args.limit is None and not only:
         batch_size = min(batch_size, 5)
@@ -1572,6 +1773,25 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     targets, start_index, total = select_targets(
         [i for i in catalog["ingredients"] if isinstance(i, dict)], state, batch_size, only,
     )
+
+    # Базовая стартовая цена для каждого продукта (потолок роста +35%)
+    initial_prices: Dict[str, Any] = state.setdefault("initialPrices", {})
+    snapshot_added = 0
+    for item in catalog["ingredients"]:
+        if not isinstance(item, dict):
+            continue
+        item_id = str(item.get("id") or "")
+        price = as_float(item.get("avgPricePerKg"))
+        if item_id and price and item_id not in initial_prices:
+            initial_prices[item_id] = price
+            snapshot_added += 1
+    if snapshot_added:
+        log.info(
+            "%s стартовые цены (initial_price) для %d продуктов — потолок роста +%.0f%%",
+            "[dry-run] зафиксировал бы" if dry_run else "Зафиксированы",
+            snapshot_added, MAX_GROWTH_FROM_INITIAL * 100,
+        )
+
     if only:
         found_names = [str(item.get("name")) for item in targets]
         log.info("Режим --only: выбрано %d продуктов — %s", len(targets), ", ".join(found_names) or "нет совпадений")
@@ -1599,8 +1819,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     )
 
     log_separator(
-        "Итог: проверено %d, изменено %d (из них ограничено ±15%%: %d, индексация: %d), без изменений %d"
-        % (stats["checked"], stats["updated"], stats["clamped"], stats["indexed"], stats["kept"])
+        "Итог: проверено %d, изменено %d (из них ограничено ±15%%: %d, потолком +35%%: %d, индексация: %d), без изменений %d"
+        % (stats["checked"], stats["updated"], stats["clamped"], stats["capped_total"],
+           stats["indexed"], stats["kept"])
     )
     if resolver.hits:
         log.info("Источники цен: %s", ", ".join(f"{k}: {v}" for k, v in resolver.hits.items()))
