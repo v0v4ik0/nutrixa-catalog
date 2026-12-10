@@ -892,7 +892,7 @@ def commit_and_push(version: int, push: bool = True) -> bool:
     code, out = run_git(["diff", "--cached", "--quiet"])
     if code == 0:
         log.info("Нет изменений в индексе git — commit не требуется")
-        return False
+        return True
 
     code, out = run_git(["commit", "-m", f"Auto update catalog v{version}"])
     if code != 0:
