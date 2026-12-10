@@ -6,24 +6,33 @@ Nutrixa Catalog Price Agent
 
 Автономный агент ежедневного обновления каталога «Нутрикс» (Nutrixa):
   * актуализирует средние розничные цены продуктов в РФ (`avgPricePerKg`);
+  * обрабатывает пачками по 65 продуктов в день (ротация по кругу за ~7 дней);
   * принимает новые продукты/рецепты из папки `incoming_recipes/`;
   * ведёт подробный журнал в `agent.log`;
   * при изменениях поднимает версию в `manifest.json` и делает git commit + push.
 
+Источники цен (по порядку, до первого успеха):
+  1. Ценомер — https://tsenomer.ru/produkti/<продукт>/ (открытый мониторинг средних цен РФ);
+  2. открытые каталоги розницы (Vkusvill search — обычный HTML без капчи);
+  3. поисковая выдача Яндекса / Mail.ru (с браузерными заголовками и обработкой редиректов);
+  4. опциональный свой источник через переменную окружения NUTRIXA_PRICE_API;
+  5. если ничего не найдено — плавная микро-индексация (не более 0.025% в сутки).
+
 Работает на стандартной библиотеке Python 3.
 `requests` и `beautifulsoup4` используются, если установлены (мягкая зависимость);
-иначе автоматически включается безопасный фолбэк на `urllib`.
+иначе автоматически включается безопасный фолбэк на `urllib` и регулярные выражения.
 
 Примеры запуска:
-    python price_agent.py --dry-run          # сухой прогон: 5 продуктов, без записи и без git
-    python price_agent.py                    # полный прогон + commit + push
-    python price_agent.py --offline          # без сети: только плавная индексация цен
-    python price_agent.py --limit 20 --no-push
+    python price_agent.py --dry-run                      # сухой прогон 5 продуктов, без записи и git
+    python price_agent.py --dry-run --only "Куриная грудка,Гречка,Молоко,Яйцо куриное,Картофель"
+    python price_agent.py                                # пачка 65 продуктов + commit + push
+    python price_agent.py --batch-size 20 --workers 4
 """
 
 from __future__ import annotations
 
 import argparse
+import collections
 import datetime as dt
 import json
 import logging
@@ -33,9 +42,12 @@ import random
 import re
 import subprocess
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
+from urllib.parse import quote_plus
 
 # --------------------------------------------------------------------------------------
 # Пути и константы
@@ -54,17 +66,37 @@ USER_AGENT = (
     "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 )
 
-REQUEST_TIMEOUT = 8.0          # секунд на один HTTP-запрос
-SLEEP_BETWEEN_REQUESTS = 0.5   # пауза между сетевыми запросами
+DEFAULT_BATCH_SIZE = 65        # сколько продуктов проверять за один запуск
+DEFAULT_WORKERS = 6            # параллельных запросов (ускоряет дневной прогон)
+REQUEST_TIMEOUT = 20.0         # секунд на один HTTP-запрос
+SLEEP_BETWEEN_REQUESTS = 0.5   # пауза между сетевыми запросами (в каждом потоке)
 MAX_PRICE_JUMP = 0.15          # максимум ±15% за один запуск
 MIN_PLAUSIBLE_PRICE = 5.0      # руб/кг — нижняя граница здравого смысла
 MAX_PLAUSIBLE_PRICE = 20000.0  # руб/кг — верхняя граница здравого смысла
 FALLBACK_DAILY_DRIFT = 0.00025  # 0.025% в сутки на продукт, если сеть недоступна
 MAX_LOG_LINES = 400            # ограничение размера agent.log (строк)
 
+TSENOMER_BASE = "https://tsenomer.ru"
+VKUSVILL_SEARCH = "https://vkusvill.ru/search/?q={query}"
+
+# Вес одного яйца по категории (граммы) — для пересчёта «цена за десяток» → «цена за кг».
+EGG_WEIGHT_G = {"с0": 65.0, "с1": 55.0, "с2": 45.0, "с3": 35.0, "отборн": 70.0, "экстра": 60.0}
+DEFAULT_EGG_WEIGHT_G = 55.0
+DEFAULT_EGGS_PER_PACK = 10
+
+# Явные слаги Ценомерa для частых продуктов (остальные — транслитерацией названия).
+TSENOMER_SLUGS = {
+    "молоко": "moloko",
+    "молоко 2,5%": "moloko",
+    "молоко 3,2%": "moloko",
+    "яйцо": "yaitso",
+    "яйцо куриное": "yaitso",
+    "гречка": "grechka",
+    "картофель": "kartofel",
+}
+
 log = logging.getLogger("nutrixa.agent")
 
-# Мягкие зависимости: без них агент остаётся работоспособным.
 try:  # pragma: no cover - зависит от окружения
     import requests  # type: ignore
 except Exception:  # noqa: BLE001
@@ -81,8 +113,8 @@ except Exception:  # noqa: BLE001
 # --------------------------------------------------------------------------------------
 
 def setup_logging(verbose: bool = False) -> None:
-    """Файловый (UTF-8) + консольный обработчики. Файл ротируется вручную."""
-    try:  # длинный журнал не должен расти бесконечно
+    """Файловый (UTF-8) + консольный обработчики. Файл подрезается при разрастании."""
+    try:
         if LOG_PATH.exists() and LOG_PATH.stat().st_size > 1_500_000:
             lines = LOG_PATH.read_text(encoding="utf-8", errors="replace").splitlines()
             LOG_PATH.write_text("\n".join(lines[-MAX_LOG_LINES:]) + "\n", encoding="utf-8")
@@ -103,7 +135,6 @@ def setup_logging(verbose: bool = False) -> None:
     console.setFormatter(fmt)
     log.addHandler(console)
 
-    # Кириллица в консоли Windows — не повод падать.
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # type: ignore[attr-defined]
     except Exception:  # noqa: BLE001
@@ -162,6 +193,24 @@ def median(values: Sequence[float]) -> float:
     return ordered[mid] if n % 2 else (ordered[mid - 1] + ordered[mid]) / 2.0
 
 
+def lower_quartile(values: Sequence[float]) -> float:
+    """
+    Нижний квартиль (25%). В розничном каталоге он ближе к базовому ассортименту,
+    чем медиана, которую завышают премиальные бренды и мелкая фасовка.
+    """
+    ordered = sorted(values)
+    if not ordered:
+        raise ValueError("lower_quartile() arg is an empty sequence")
+    if len(ordered) == 1:
+        return ordered[0]
+    position = 0.25 * (len(ordered) - 1)
+    lower = int(math.floor(position))
+    upper = int(math.ceil(position))
+    if lower == upper:
+        return ordered[lower]
+    return ordered[lower] + (ordered[upper] - ordered[lower]) * (position - lower)
+
+
 def slugify(name: str) -> str:
     translit = {
         "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "e",
@@ -178,8 +227,7 @@ def slugify(name: str) -> str:
             out.append(ch)
         elif ch in " -_/":
             out.append("_")
-    slug = re.sub(r"_+", "_", "".join(out)).strip("_")
-    return slug or "item"
+    return re.sub(r"_+", "_", "".join(out)).strip("_") or "item"
 
 
 # --------------------------------------------------------------------------------------
@@ -187,41 +235,77 @@ def slugify(name: str) -> str:
 # --------------------------------------------------------------------------------------
 
 _HTTP_STATS = {"requests": 0}
+_HTTP_LOCK = threading.Lock()
 
 
-def http_get(url: str, timeout: float = REQUEST_TIMEOUT) -> Optional[str]:
-    """GET с браузерным User-Agent. Возвращает текст или None (никогда не бросает)."""
-    _HTTP_STATS["requests"] += 1
-    headers = {
-        "User-Agent": USER_AGENT,
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.7",
-        "Cache-Control": "no-cache",
-    }
-    if requests is not None:
+class HttpClient:
+    """Потокобезопасный GET с браузерными заголовками и сессией на поток."""
+
+    def __init__(self, timeout: float = REQUEST_TIMEOUT) -> None:
+        self.timeout = timeout
+        self._local = threading.local()
+
+    @property
+    def requests_made(self) -> int:
+        return _HTTP_STATS["requests"]
+
+    def _session(self):
+        if requests is None:
+            return None
+        session = getattr(self._local, "session", None)
+        if session is None:
+            session = requests.Session()
+            session.headers.update(self._headers())
+            self._local.session = session
+        return session
+
+    @staticmethod
+    def _headers(extra: Optional[Dict[str, str]] = None) -> Dict[str, str]:
+        headers = {
+            "User-Agent": USER_AGENT,
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "ru-RU,ru;q=0.9,en;q=0.7",
+            "Cache-Control": "no-cache",
+        }
+        if extra:
+            headers.update(extra)
+        return headers
+
+    def get(self, url: str, extra_headers: Optional[Dict[str, str]] = None) -> Optional[str]:
+        """Возвращает текст ответа или None. Никогда не бросает исключений."""
+        with _HTTP_LOCK:
+            _HTTP_STATS["requests"] += 1
+
+        if requests is not None:
+            try:
+                response = self._session().get(
+                    url,
+                    headers=self._headers(extra_headers),
+                    timeout=self.timeout,
+                    allow_redirects=True,
+                )
+                if response.status_code == 200:
+                    if not response.encoding or response.encoding.lower() == "iso-8859-1":
+                        response.encoding = response.apparent_encoding or "utf-8"
+                    return response.text
+                log.debug("HTTP %s: %s", response.status_code, url[:120])
+                return None
+            except Exception as exc:  # noqa: BLE001
+                log.debug("HTTP ошибка (%s): %s", type(exc).__name__, url[:120])
+                return None
+
+        # Фолбэк на стандартную библиотеку.
+        import urllib.error
+        import urllib.request
+
+        request = urllib.request.Request(url, headers=self._headers(extra_headers))
         try:
-            resp = requests.get(url, headers=headers, timeout=timeout)
-            if resp.status_code == 200:
-                resp.encoding = resp.encoding or "utf-8"
-                return resp.text
-            log.debug("HTTP %s для %s", resp.status_code, url)
-            return None
+            with urllib.request.urlopen(request, timeout=self.timeout) as response:  # noqa: S310
+                charset = response.headers.get_content_charset() or "utf-8"
+                return response.read().decode(charset, errors="replace")
         except Exception as exc:  # noqa: BLE001
-            log.debug("Ошибка requests (%s): %s", type(exc).__name__, url)
+            log.debug("urllib ошибка (%s): %s", type(exc).__name__, url[:120])
             return None
-
-    # Фолбэк на стандартную библиотеку.
-    import urllib.error
-    import urllib.request
-
-    req = urllib.request.Request(url, headers=headers)
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310
-            charset = resp.headers.get_content_charset() or "utf-8"
-            return resp.read().decode(charset, errors="replace")
-    except Exception as exc:  # noqa: BLE001
-        log.debug("Ошибка urllib (%s): %s", type(exc).__name__, url)
-        return None
 
 
 def strip_tags(html: str) -> str:
@@ -274,7 +358,7 @@ def _unit_multiplier(window: str) -> Optional[float]:
 
 
 def extract_price_per_kg(text: str) -> Optional[float]:
-    """Ищет в сниппете цену и нормализует её к рублям за килограмм."""
+    """Ищет в тексте цену и нормализует её к рублям за килограмм."""
     if not text:
         return None
     text = strip_tags(text)
@@ -292,135 +376,585 @@ def extract_price_per_kg(text: str) -> Optional[float]:
             candidates.append(per_kg)
     if not candidates:
         return None
-    # Отбрасываем выбросы: оставляем значения в 3 раза от медианы.
     med = median(candidates)
     filtered = [c for c in candidates if med / 3.0 <= c <= med * 3.0]
     return round(median(filtered), 2)
 
 
-def api_search(query: str) -> List[str]:
+# --------------------------------------------------------------------------------------
+# Сопоставление названий
+# --------------------------------------------------------------------------------------
+
+_STOPWORDS = {
+    "свежий", "свежая", "свежее", "свежие", "замороженный", "замороженная",
+    "охлажденный", "охлажденная", "охлаждённый", "в", "на", "с", "и", "для",
+    "из", "по", "от", "до", "без", "шт", "штук", "упаковка", "упак", "ассортименте",
+    "вес", "весовой", "фасованный", "вакуум", "вакуумная", "уп",
+}
+
+# Слова-маркеры другой категории товара: если они есть в карточке, но не в запросе,
+# сходство штрафуется, чтобы «молоко» не усреднялось со сгущённым.
+_CONFLICT_PREFIXES = (
+    "сгущ", "сух", "кокос", "миндал", "соев", "овсян", "коз", "топлен", "безлакт",
+    "растительн", "обезжир", "крахмал", "хлебц", "мука", "пакетик", "консерв",
+    "детск", "мороженое", "смесь", "напиток", "йогурт", "кефир", "сливочн",
+    "оливков", "подсолнечн", "кунжутн", "пальмов", "рапсов", "творожн", "плавлен",
+    "копчен", "солен", "маринован", "вялен", "перепел", "страус", "гусин", "утин",
+    "заморож", "фри", "хлопья", "каша", "готов", "отварн", "салат", "суп", "соус",
+    "чипс", "печенье", "сдобн", "нарезк", "полуфабрикат", "котлет", "наггетс",
+    "пюре", "сок", "нектар", "шоколад", "глазур", "паста", "урбеч", "цукат",
+    "варень", "джем", "эфирн", "сушен", "засахар", "конфет", "мармелад", "зефир",
+    "мраморн", "рибай", "стейк", "тибон", "стриплойн", "миньон", "премиум", "элитн",
+    "халяль", "фермерск", "органик", "крафт", "тушен", "колбас", "сосиск", "паштет",
+    "буженин", "карбонад", "азу", "гуляш", "рагу", "плов", "запекан", "тефтел",
+    "фрикадел", "маринад", "брезаол", "прошутто", "хамон", "бастурм", "джерки",
+)
+
+
+def _normalize_name(text: str) -> str:
+    text = (text or "").lower().replace("ё", "е")
+    text = re.sub(r"[^0-9a-zа-я]+", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _stem(word: str) -> str:
+    for suffix in (
+        "ами", "ями", "ого", "его", "ому", "ему", "ыми", "ими", "ая", "яя", "ое",
+        "ее", "ые", "ие", "ой", "ей", "ий", "ый", "ов", "ев", "ах", "ях", "ам",
+        "ям", "ом", "ем", "у", "ю", "а", "я", "ы", "и", "е", "о", "ь",
+    ):
+        if len(word) - len(suffix) >= 4 and word.endswith(suffix):
+            return word[: -len(suffix)]
+    return word
+
+
+def _is_adjective(token: str) -> bool:
+    return token.endswith(("ая", "яя", "ый", "ий", "ой", "ое", "ее", "ые", "ие"))
+
+
+def _stems(text: str) -> List[Tuple[str, float]]:
+    """Основы слов запроса с весом: существительные важнее прилагательных."""
+    result: List[Tuple[str, float]] = []
+    seen = set()
+    for token in _normalize_name(text).split():
+        if len(token) < 4 or token in _STOPWORDS or not any(ch.isalpha() for ch in token):
+            continue
+        stem = _stem(token)
+        if not stem or stem in seen:
+            continue
+        seen.add(stem)
+        result.append((stem, 0.5 if _is_adjective(token) else 1.0))
+    return result
+
+
+def _stem_match(left: str, right: str) -> bool:
+    """Грубое совпадение основ: «гречк»~«гречнев», «грудк»~«грудка», «молок»~«молочн»."""
+    shortest = min(len(left), len(right))
+    return shortest >= 3 and left[:4] == right[:4]
+
+
+def name_relevance(query: str, title: str) -> float:
+    """Взвешенная доля совпавших основ запроса в названии карточки (0..1)."""
+    query_stems = _stems(query)
+    if not query_stems:
+        return 0.0
+    title_low = _normalize_name(title)
+    title_stems = [stem for stem, _ in _stems(title)]
+    matched = sum(
+        weight for stem, weight in query_stems
+        if any(_stem_match(stem, other) for other in title_stems)
+    )
+    total = sum(weight for _, weight in query_stems)
+    score = matched / total if total else 0.0
+    query_low = _normalize_name(query)
+    for bad in _CONFLICT_PREFIXES:
+        if bad in title_low and bad not in query_low:
+            score -= 0.6
+            break
+    return max(0.0, min(1.0, score))
+
+
+# --------------------------------------------------------------------------------------
+# Источник 1: Ценомер
+# --------------------------------------------------------------------------------------
+
+class TsenomerSource:
     """
-    Опциональный внешний источник цен: если задана переменная окружения
-    NUTRIXA_PRICE_API (шаблон URL с {query}), ответ используется как сниппет.
-    Пример: NUTRIXA_PRICE_API=https://price.example/api/search?q={query}
+    Открытый мониторинг средних розничных цен: https://tsenomer.ru/produkti/<slug>/
+    Страницы чистые, без капчи; цены публикуются в рублях за кг.
     """
-    template = os.environ.get("NUTRIXA_PRICE_API")
-    if not template:
-        return []
-    url = template.replace("{query}", _urlencode(query))
-    payload = http_get(url)
-    if not payload:
-        return []
-    return [payload[:20000]]
 
+    name = "Ценомер"
 
-def ddg_search(query: str) -> List[str]:
-    url = "https://html.duckduckgo.com/html/?q=" + _urlencode(query) + "&kl=ru-ru"
-    html = http_get(url)
-    if not html:
-        return []
-    snippets: List[str] = []
-    if BeautifulSoup is not None:
-        try:
-            soup = BeautifulSoup(html, "html.parser")
-            for node in soup.select(".result__snippet, .result__body"):
-                text = node.get_text(" ", strip=True)
-                if text:
-                    snippets.append(text)
-            if snippets:
-                return snippets[:10]
-        except Exception as exc:  # noqa: BLE001
-            log.debug("bs4/DDG: %s", exc)
-    for raw in re.findall(r'(?is)class="result__snippet"[^>]*>(.*?)</(?:a|div|td)>', html):
-        text = strip_tags(raw)
-        if text:
-            snippets.append(text)
-    return snippets[:10]
+    def __init__(self, http: HttpClient) -> None:
+        self.http = http
+        self.healthy: Optional[bool] = None
+        self._lock = threading.Lock()
+        self._cache: Dict[str, Optional[str]] = {}
 
+    def probe(self) -> bool:
+        """Однократная проверка доступности источника."""
+        with self._lock:
+            if self.healthy is not None:
+                return self.healthy
+        html = self._fetch("moloko")
+        self.healthy = bool(html and self._looks_like_page(html))
+        if self.healthy:
+            log.info("Ценомер: доступен")
+        else:
+            log.warning(
+                "Ценомер: источник недоступен (HTTP 5xx/TLS или обрезанная страница) — "
+                "используем резервные источники"
+            )
+        return self.healthy
 
-def bing_search(query: str) -> List[str]:
-    url = "https://www.bing.com/search?q=" + _urlencode(query) + "&cc=RU&setlang=ru"
-    html = http_get(url)
-    if not html:
-        return []
-    snippets: List[str] = []
-    if BeautifulSoup is not None:
-        try:
-            soup = BeautifulSoup(html, "html.parser")
-            for node in soup.select("li.b_algo"):
-                text = node.get_text(" ", strip=True)
-                if text:
-                    snippets.append(text)
-            if snippets:
-                return snippets[:10]
-        except Exception as exc:  # noqa: BLE001
-            log.debug("bs4/Bing: %s", exc)
-    for raw in re.findall(r'(?is)<li class="b_algo".*?</li>', html):
-        text = strip_tags(raw)
-        if text:
-            snippets.append(text)
-    return snippets[:10]
+    @staticmethod
+    def _looks_like_page(html: str) -> bool:
+        low = html.lower()
+        if len(html) < 3000:
+            return False
+        # Сайт периодически отдаёт обрезанную страницу (PHP fatal + метка hyper cache).
+        if "hyper cache gzip" in low and "</html>" not in low:
+            return False
+        return ("<table" in low or "</html>" in low) and ("руб" in low or "₽" in low)
 
-
-def _urlencode(text: str) -> str:
-    from urllib.parse import quote_plus
-
-    return quote_plus(text)
-
-
-class PriceResolver:
-    """Опрашивает открытые поисковые сниппеты и достаёт из них цену за кг."""
-
-    def __init__(self, offline: bool = False, timeout: float = REQUEST_TIMEOUT) -> None:
-        self.offline = offline
-        self.timeout = timeout
-        self._http_start = _HTTP_STATS["requests"]
-        self.network_hits = 0
-        self.network_misses = 0
-
-    @property
-    def requests_made(self) -> int:
-        return _HTTP_STATS["requests"] - self._http_start
-
-    def resolve(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
-        if self.offline:
-            return None, "offline"
-
-        name = str(ingredient.get("name") or ingredient.get("id") or "").strip()
-        if not name:
-            return None, "нет названия"
-
-        queries = [
-            f'{name} цена за кг руб',
-            f'{name} купить цена руб/кг',
+    def _fetch(self, slug: str) -> Optional[str]:
+        cached = self._cache.get(slug)
+        if cached is not None:
+            return cached
+        urls = [
+            f"{TSENOMER_BASE}/produkti/{slug}/",
+            f"http://tsenomer.ru/produkti/{slug}/",
+            f"http://www.tsenomer.ru/produkti/{slug}/",
         ]
-        tried = 0
-        for query in queries:
-            tried += 1
-            snippets = self._search(query)
-            prices = [p for p in (extract_price_per_kg(s) for s in snippets) if p]
-            # Если по названию нашлись разные веса — медиана устойчивее среднего.
-            if prices:
-                self.network_hits += 1
-                source = f"web({len(prices)} цен, запрос {tried})"
-                log.debug("Найдено %s для «%s»: %s", prices, name, source)
-                return round(median(prices), 2), source
+        html = None
+        for url in urls:
+            html = self.http.get(url)
+            if html and self._looks_like_page(html):
+                break
+            html = None
             time.sleep(SLEEP_BETWEEN_REQUESTS)
+        self._cache[slug] = html
+        return html
 
-        self.network_misses += 1
-        return None, "нет цены в сниппетах"
+    def lookup(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
+        if self.healthy is False:
+            return None, ""
+        name = str(ingredient.get("name") or "").strip()
+        slug = TSENOMER_SLUGS.get(_normalize_name(name)) or slugify(name).replace("_", "-")
+        html = self._fetch(slug)
+        if not html:
+            return None, ""
+        price = self._parse(html, name)
+        if price is None:
+            return None, ""
+        return price, f"{self.name}: /produkti/{slug}/"
+
+    def _parse(self, html: str, name: str) -> Optional[float]:
+        soup = BeautifulSoup(html, "html.parser") if BeautifulSoup is not None else None
+
+        # 1) таблицы: ищем строку с названием продукта и ценой
+        table_prices: List[float] = []
+        if soup is not None:
+            for row in soup.find_all("tr"):
+                row_text = row.get_text(" ", strip=True)
+                if name_relevance(name, row_text) < 0.55:
+                    continue
+                price = extract_price_per_kg(row_text)
+                if price is not None:
+                    table_prices.append(price)
+        if table_prices:
+            return round(median(table_prices), 2)
+
+        # 2) текст страницы: предложения со словами «средн»/«цена»
+        text = strip_tags(html)
+        sentence_prices: List[float] = []
+        for sentence in re.split(r"(?<=[.!?])\s+", text):
+            low = sentence.lower()
+            if "средн" not in low and "цена" not in low:
+                continue
+            price = extract_price_per_kg(sentence)
+            if price is not None:
+                sentence_prices.append(price)
+        if sentence_prices:
+            return round(median(sentence_prices), 2)
+
+        # 3) последний шанс: любая цена за кг на странице
+        return extract_price_per_kg(text)
+
+
+# --------------------------------------------------------------------------------------
+# Источник 2a: открытые каталоги розницы (Vkusvill, SSR-цены без капчи)
+# --------------------------------------------------------------------------------------
+
+_WEIGHT_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(кг|гр|грамм|г|мл|л)\b", re.IGNORECASE)
+_MULTIPACK_RE = re.compile(
+    r"(\d+)\s*[xх×]\s*(\d+(?:[.,]\d+)?)\s*(кг|гр|грамм|г|мл|л)\b", re.IGNORECASE
+)
+_UNIT_RE = re.compile(r"/\s*(кг|шт)", re.IGNORECASE)
+_CARD_SPLIT_RE = re.compile(r'(?=<div class="ProductCard js-product)')
+
+
+def parse_vkusvill_cards(html: str) -> List[Dict[str, Any]]:
+    """Разбирает карточки поиска Vkusvill → [{'title', 'price', 'unit'}]."""
+    cards: List[Dict[str, Any]] = []
+
+    if BeautifulSoup is not None:
+        soup = BeautifulSoup(html, "html.parser")
+        for node in soup.select(".ProductCard"):
+            image = node.select_one("img.ProductCard__imageImg")
+            title = ""
+            if image is not None:
+                title = (image.get("title") or image.get("alt") or "").strip()
+            price_node = node.select_one(".js-datalayer-catalog-list-price")
+            price_text = node.select_one(".ProductCard__price")
+            price = as_float(price_node.get_text(" ", strip=True)) if price_node else None
+            block = re.sub(r"\s+", " ", price_text.get_text(" ", strip=True)) if price_text else ""
+            if price is None:
+                match = re.search(r"(\d+(?:[.,]\d+)?)", block)
+                price = as_float(match.group(1)) if match else None
+            if not title or price is None:
+                continue
+            unit_match = _UNIT_RE.search(block)
+            unit = unit_match.group(1).lower() if unit_match else ""
+            cards.append({"title": title, "price": price, "unit": unit})
+        if cards:
+            return cards
+
+    # Фолбэк без BeautifulSoup — те же данные регулярными выражениями.
+    for chunk in _CARD_SPLIT_RE.split(html)[1:]:
+        image = re.search(r'class="ProductCard__imageImg"[^>]*(?:title|alt)="([^"]*)"', chunk)
+        title = image.group(1).strip() if image else ""
+        price_match = re.search(r'class="js-datalayer-catalog-list-price hidden">([\d.,]+)<', chunk)
+        price = as_float(price_match.group(1)) if price_match else None
+        block_match = re.search(r"(?s)class=\"ProductCard__price\".{0,400}?</div>", chunk)
+        block = strip_tags(block_match.group(0)) if block_match else ""
+        if price is None:
+            number = re.search(r"(\d+(?:[.,]\d+)?)", block)
+            price = as_float(number.group(1)) if number else None
+        unit_match = _UNIT_RE.search(block)
+        unit = unit_match.group(1).lower() if unit_match else ""
+        if title and price is not None:
+            cards.append({"title": title, "price": price, "unit": unit})
+    return cards
+
+
+def _eggs_per_kg(title: str) -> Optional[float]:
+    """Количество килограммов в упаковке яиц (по категории и числу штук)."""
+    low = _normalize_name(title)
+    weight = DEFAULT_EGG_WEIGHT_G
+    for marker, grams in EGG_WEIGHT_G.items():
+        if marker in low:
+            weight = grams
+            break
+    count_match = re.search(r"(\d+)\s*(?:шт|штук)", low)
+    count = int(count_match.group(1)) if count_match else DEFAULT_EGGS_PER_PACK
+    if count <= 0:
+        return None
+    return count * weight / 1000.0
+
+
+def _measure_to_kg(amount: float, measure: str) -> float:
+    measure = measure.lower()
+    if measure == "кг":
+        return amount
+    if measure in ("г", "гр", "грамм"):
+        return amount / 1000.0
+    if measure == "л":
+        return amount
+    return amount / 1000.0  # мл — плотность ≈ 1 кг/л
+
+
+def card_price_per_kg(card: Dict[str, Any]) -> Optional[float]:
+    """Нормализует цену карточки к рублям за килограмм."""
+    price = as_float(card.get("price"))
+    if price is None or price <= 0:
+        return None
+    title = str(card.get("title") or "")
+    unit = str(card.get("unit") or "").lower()
+
+    if unit == "кг":
+        per_kg = price
+    else:
+        multipack = _MULTIPACK_RE.search(title)
+        if multipack:
+            packs = as_float(multipack.group(1)) or 0.0
+            amount = as_float(multipack.group(2))
+            kg = packs * _measure_to_kg(amount, multipack.group(3)) if amount else 0.0
+            if kg <= 0:
+                return None
+            per_kg = price / kg
+        else:
+            weight_match = _WEIGHT_RE.search(title)
+            if weight_match:
+                amount = as_float(weight_match.group(1))
+                if amount is None or amount <= 0:
+                    return None
+                kg = _measure_to_kg(amount, weight_match.group(2))
+                per_kg = price / kg
+            elif "яйц" in _normalize_name(title):
+                kg = _eggs_per_kg(title)
+                if not kg:
+                    return None
+                per_kg = price / kg
+            else:
+                return None
+
+    if not (MIN_PLAUSIBLE_PRICE <= per_kg <= MAX_PLAUSIBLE_PRICE):
+        return None
+    return round(per_kg, 2)
+
+
+class CatalogSource:
+    """Поиск по открытому каталогу с SSR-ценами (Vkusvill)."""
+
+    name = "Vkusvill (каталог)"
+
+    def __init__(self, http: HttpClient) -> None:
+        self.http = http
+        self.healthy: Optional[bool] = None
+        self._lock = threading.Lock()
+        self._cache: Dict[str, List[Dict[str, Any]]] = {}
+        self._cache_lock = threading.Lock()
+
+    def probe(self) -> bool:
+        cards = self._search("молоко")
+        self.healthy = bool(cards)
+        if self.healthy:
+            log.info("%s: доступен (%d карточек в пробном запросе)", self.name, len(cards))
+        else:
+            log.warning("%s: недоступен или разметка изменилась", self.name)
+        return self.healthy
+
+    def _search(self, query: str) -> List[Dict[str, Any]]:
+        key = _normalize_name(query)
+        with self._cache_lock:
+            if key in self._cache:
+                return self._cache[key]
+        html = self.http.get(
+            VKUSVILL_SEARCH.format(query=quote_plus(query)),
+            extra_headers={"X-Requested-With": "XMLHttpRequest"},
+        )
+        cards = parse_vkusvill_cards(html) if html else []
+        with self._cache_lock:
+            self._cache[key] = cards
+        return cards
+
+    def lookup(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
+        if self.healthy is False:
+            return None, ""
+        name = str(ingredient.get("name") or "").strip()
+        if not name:
+            return None, ""
+        cards = self._search(name)
+        if not cards:
+            return None, ""
+
+        scored: List[Tuple[float, float, str]] = []
+        for card in cards:
+            score = name_relevance(name, card["title"])
+            if score < 0.55:
+                continue
+            price = card_price_per_kg(card)
+            if price is None:
+                continue
+            scored.append((score, price, card["title"]))
+        if not scored:
+            return None, ""
+
+        best = max(score for score, _, _ in scored)
+        chosen = [price for score, price, _ in scored if score >= best * 0.9][:12]
+        price = round(lower_quartile(chosen), 2)
+        span = f"{min(chosen):.0f}–{max(chosen):.0f} ₽/кг"
+        log.debug("%s: %d карточек для «%s» → %s ₽/кг (%s)", self.name, len(chosen), name, price, sorted(chosen))
+        return price, f"{self.name}: нижний квартиль {len(chosen)} карточек, диапазон {span}"
+
+
+# --------------------------------------------------------------------------------------
+# Источник 2b: поисковая выдача Яндекс / Mail.ru
+# --------------------------------------------------------------------------------------
+
+class SearchSource:
+    """
+    Резерв: сниппеты Яндекса и Mail.ru Поиска.
+    Заголовки браузера, переход по редиректам, распознавание капчи/логин-стены.
+    """
+
+    name = "Поиск (Яндекс/Mail.ru)"
+
+    def __init__(self, http: HttpClient) -> None:
+        self.http = http
+        self.healthy: Optional[bool] = None
+        self._lock = threading.Lock()
+
+    def probe(self) -> bool:
+        with self._lock:
+            if self.healthy is not None:
+                return self.healthy
+        snippets = self._search("куриная грудка цена за кг")
+        self.healthy = bool(snippets)
+        if self.healthy:
+            log.info("%s: доступен", self.name)
+        else:
+            log.warning("%s: капча/логин-стена — источник пропущен в этом запуске", self.name)
+        return self.healthy
 
     def _search(self, query: str) -> List[str]:
-        for provider in (api_search, ddg_search, bing_search):
+        providers = (self._yandex, self._mailru)
+        for provider in providers:
             try:
                 snippets = provider(query)
             except Exception as exc:  # noqa: BLE001
-                log.debug("%s упал: %s", provider.__name__, exc)
+                log.debug("%s: %s", provider.__name__, exc)
                 snippets = []
             if snippets:
                 return snippets
             time.sleep(SLEEP_BETWEEN_REQUESTS)
         return []
+
+    @staticmethod
+    def _looks_blocked(html: str, final_url: str = "") -> bool:
+        low = html.lower()
+        return (
+            "showcaptcha" in final_url.lower()
+            or "account.mail.ru/login" in final_url.lower()
+            or "верификация" in low
+            or "подтвердите, что запросы" in low
+            or "captcha" in low and "smartcaptcha" in low
+        )
+
+    def _yandex(self, query: str) -> List[str]:
+        url = "https://yandex.ru/search/?text=" + quote_plus(query) + "&lr=213"
+        html = self.http.get(url)
+        if not html or self._looks_blocked(html):
+            return []
+        return self._snippets_from_html(html, ("li.serp-item", ".serp-item", ".Organic"))
+
+    def _mailru(self, query: str) -> List[str]:
+        url = "https://go.mail.ru/search?q=" + quote_plus(query)
+        html = self.http.get(url)
+        if not html or self._looks_blocked(html):
+            return []
+        return self._snippets_from_html(html, ("li.result", ".result", "[data-testid='serp-item']"))
+
+    @staticmethod
+    def _snippets_from_html(html: str, selectors: Sequence[str]) -> List[str]:
+        snippets: List[str] = []
+        if BeautifulSoup is not None:
+            soup = BeautifulSoup(html, "html.parser")
+            for selector in selectors:
+                for node in soup.select(selector):
+                    text = node.get_text(" ", strip=True)
+                    if text:
+                        snippets.append(text)
+                if snippets:
+                    break
+        if not snippets:
+            text = strip_tags(html)
+            snippets = [s for s in re.split(r"(?<=[.!?])\s+", text) if "руб" in s.lower() or "₽" in s]
+        return snippets[:20]
+
+    def lookup(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
+        if self.healthy is False:
+            return None, ""
+        name = str(ingredient.get("name") or "").strip()
+        if not name:
+            return None, ""
+        snippets = self._search(f"{name} цена за кг руб")
+        prices = [p for p in (extract_price_per_kg(s) for s in snippets) if p is not None]
+        if not prices:
+            return None, ""
+        return round(median(prices), 2), f"{self.name}: {len(prices)} цен"
+
+
+# --------------------------------------------------------------------------------------
+# Источник 3: свой API (опционально) + оркестратор
+# --------------------------------------------------------------------------------------
+
+class ApiSource:
+    """Свой источник цен: NUTRIXA_PRICE_API — шаблон URL с {query}."""
+
+    name = "свой API"
+
+    def __init__(self, http: HttpClient) -> None:
+        self.http = http
+        self.template = os.environ.get("NUTRIXA_PRICE_API", "").strip()
+        self.healthy = bool(self.template)
+
+    def probe(self) -> bool:
+        if self.healthy:
+            log.info("Свой API цен: %s", self.template)
+        return self.healthy
+
+    def lookup(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
+        if not self.healthy:
+            return None, ""
+        name = str(ingredient.get("name") or "").strip()
+        url = self.template.replace("{query}", quote_plus(name))
+        payload = self.http.get(url)
+        if not payload:
+            return None, ""
+        price = extract_price_per_kg(payload)
+        if price is None:
+            return None, ""
+        return price, f"{self.name}: {url.split('?')[0]}"
+
+
+class PriceResolver:
+    """Цепочка источников: первый, давший цену, побеждает."""
+
+    def __init__(self, offline: bool = False) -> None:
+        self.offline = offline
+        self.http = HttpClient()
+        self.api = ApiSource(self.http)
+        self.tsenomer = TsenomerSource(self.http)
+        self.catalog = CatalogSource(self.http)
+        self.search = SearchSource(self.http)
+        self._start_requests = self.http.requests_made
+        self.hits: collections.Counter = collections.Counter()
+        self._hits_lock = threading.Lock()
+
+    @property
+    def requests_made(self) -> int:
+        return self.http.requests_made - self._start_requests
+
+    def probe(self) -> None:
+        if self.offline:
+            return
+        log.info("Проверка источников цен…")
+        self.api.probe()
+        self.tsenomer.probe()
+        self.catalog.probe()
+        self.search.probe()
+
+    def resolve(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
+        if self.offline:
+            return None, "offline"
+        name = str(ingredient.get("name") or ingredient.get("id") or "").strip()
+        if not name:
+            return None, "нет названия"
+
+        chain = (
+            (self.api, "свой API"),
+            (self.tsenomer, "Ценомер"),
+            (self.catalog, "каталог"),
+            (self.search, "поиск"),
+        )
+        for source, label in chain:
+            if getattr(source, "healthy", True) is False:
+                continue
+            try:
+                price, source_info = source.lookup(ingredient)
+            except Exception as exc:  # noqa: BLE001
+                log.debug("%s упал на «%s»: %s", label, name, exc)
+                continue
+            if price is not None:
+                with self._hits_lock:
+                    self.hits[label] += 1
+                return price, source_info
+            time.sleep(SLEEP_BETWEEN_REQUESTS)
+
+        return None, "нет данных у источников"
 
 
 # --------------------------------------------------------------------------------------
@@ -469,6 +1003,7 @@ def clamp_price(old: float, new: float) -> Tuple[float, bool]:
 
 def load_state() -> Dict[str, Any]:
     state = load_json(STATE_PATH, default={}) or {}
+    state.setdefault("last_index", 0)
     state.setdefault("indexedOn", {})
     return state
 
@@ -753,21 +1288,61 @@ def _quarantine(path: Path) -> None:
 
 
 # --------------------------------------------------------------------------------------
-# Обновление цен
+# Ротация и обновление цен
 # --------------------------------------------------------------------------------------
+
+def _query_matches_item(query: str, item: Dict[str, Any]) -> bool:
+    """Сопоставление запроса --only с продуктом: точное имя/id или префикс без «чужих» слов."""
+    wanted = _normalize_name(query)
+    if not wanted:
+        return False
+    name = _normalize_name(str(item.get("name") or ""))
+    item_id = _normalize_name(str(item.get("id") or ""))
+    if item_id == wanted or name == wanted:
+        return True
+    if name.startswith(wanted):
+        extra = name[len(wanted):].strip()
+        return not any(bad in extra for bad in _CONFLICT_PREFIXES)
+    if wanted.startswith(name):
+        extra = wanted[len(name):].strip()
+        return not any(bad in extra for bad in _CONFLICT_PREFIXES)
+    return False
+
+
+def select_targets(
+    ingredients: List[Dict[str, Any]],
+    state: Dict[str, Any],
+    count: int,
+    only: Optional[Sequence[str]] = None,
+) -> Tuple[List[Dict[str, Any]], int, int]:
+    """Возвращает пачку продуктов по кругу, стартовый индекс и общее число продуктов."""
+    total = len(ingredients)
+    if total == 0:
+        return [], 0, 0
+
+    if only:
+        selected = [
+            item for item in ingredients
+            if any(_query_matches_item(query, item) for query in only)
+        ]
+        return selected, 0, total
+
+    start = int(state.get("last_index") or 0) % total
+    count = max(1, min(count, total))
+    targets = [ingredients[(start + offset) % total] for offset in range(count)]
+    return targets, start, total
+
 
 def update_prices(
     catalog: Dict[str, Any],
     resolver: PriceResolver,
     state: Dict[str, Any],
-    limit: Optional[int] = None,
+    targets: List[Dict[str, Any]],
     index_fallback: bool = True,
     dry_run: bool = False,
+    workers: int = DEFAULT_WORKERS,
 ) -> Dict[str, Any]:
-    ingredients: List[Dict[str, Any]] = [i for i in catalog["ingredients"] if isinstance(i, dict)]
-    targets = ingredients[:limit] if limit else ingredients
     today = dt.date.today().isoformat()
-
     stats: Dict[str, Any] = {
         "checked": 0,
         "updated": 0,
@@ -775,10 +1350,26 @@ def update_prices(
         "indexed": 0,
         "kept": 0,
         "changes": [],
+        "network": 0,
     }
+    if not targets:
+        return stats
+
+    def evaluate(ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
+        return resolver.resolve(ingredient)
+
+    started = time.time()
+    if workers > 1 and len(targets) > 1:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            resolved = list(pool.map(evaluate, targets))
+    else:
+        resolved = [evaluate(ingredient) for ingredient in targets]
+    elapsed = time.time() - started
+    stats["network"] = resolver.requests_made
+    log.info("Сетевой этап: %d продуктов за %.1f с (%d запросов)", len(targets), elapsed, stats["network"])
 
     total = len(targets)
-    for position, ingredient in enumerate(targets, start=1):
+    for position, (ingredient, (new_price, source)) in enumerate(zip(targets, resolved), start=1):
         name = str(ingredient.get("name") or ingredient.get("id") or "?")
         old_price = as_float(ingredient.get("avgPricePerKg"))
         stats["checked"] += 1
@@ -787,7 +1378,6 @@ def update_prices(
             stats["kept"] += 1
             continue
 
-        new_price, source = resolver.resolve(ingredient)
         clamped = False
         if new_price is None:
             if index_fallback:
@@ -807,18 +1397,19 @@ def update_prices(
 
         if abs(new_price - old_price) < 0.01:
             stats["kept"] += 1
-            log.debug("[%d/%d] %s: без изменений (%.2f ₽/кг)", position, total, name, old_price)
+            log.debug("[%d/%d] %s: без изменений (%.2f ₽/кг, %s)", position, total, name, old_price, source or "источник")
             continue
 
         if clamped:
             stats["clamped"] += 1
             log.warning(
-                "[%d/%d] %s: аномальный кандидат ограничен до ±%.0f%%: %.2f → %.2f ₽/кг (%s)",
-                position, total, name, MAX_PRICE_JUMP * 100, old_price, new_price, source,
+                "[%d/%d] %s: %.2f → %.2f ₽/кг (%+.2f%%), ограничено ±%.0f%% (%s)",
+                position, total, name, old_price, new_price,
+                (new_price - old_price) / old_price * 100.0, MAX_PRICE_JUMP * 100, source,
             )
         else:
             log.info(
-                "[%d/%d] %s: %.2f → %.2f ₽/кг (%+.2f%%, %s)",
+                "[%d/%d] %s: %.2f → %.2f ₽/кг (%+.2f%%) — %s",
                 position, total, name, old_price, new_price,
                 (new_price - old_price) / old_price * 100.0, source,
             )
@@ -920,8 +1511,14 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Агент обновления каталога Nutrixa: цены, новые рецепты, manifest, git.",
     )
-    parser.add_argument("--dry-run", action="store_true", help="проверить 5 продуктов, ничего не записывать и не пушить")
-    parser.add_argument("--limit", type=int, default=None, help="обработать только первые N продуктов")
+    parser.add_argument("--dry-run", action="store_true", help="проверить несколько продуктов, ничего не записывать и не пушить")
+    parser.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE,
+                        help=f"сколько продуктов проверять за запуск (по умолчанию {DEFAULT_BATCH_SIZE})")
+    parser.add_argument("--limit", type=int, default=None, help="явно ограничить число продуктов в этом запуске")
+    parser.add_argument("--only", type=str, default=None,
+                        help="список названий/id через запятую: проверить только их (для тестов)")
+    parser.add_argument("--workers", type=int, default=DEFAULT_WORKERS,
+                        help=f"параллельных запросов (по умолчанию {DEFAULT_WORKERS})")
     parser.add_argument("--offline", action="store_true", help="не ходить в сеть, только плавная индексация цен")
     parser.add_argument("--no-index", action="store_true", help="отключить микро-индексацию при недоступности сети")
     parser.add_argument("--no-push", action="store_true", help="сделать commit, но не выполнять git push")
@@ -933,18 +1530,26 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
 def main(argv: Optional[Sequence[str]] = None) -> int:
     args = parse_args(argv)
     dry_run: bool = bool(args.dry_run)
-    limit = args.limit if args.limit is not None else (5 if dry_run else None)
+    only = [part.strip() for part in args.only.split(",")] if args.only else None
+    batch_size = args.limit if args.limit is not None else args.batch_size
+    if dry_run and args.limit is None and not only:
+        batch_size = min(batch_size, 5)
 
+    started = time.time()
     setup_logging(args.verbose)
-    log_separator(f"Nutrixa price agent | dry-run={dry_run} | limit={limit or 'all'} | offline={args.offline}")
+    log_separator(
+        f"Nutrixa price agent | dry-run={dry_run} | batch={batch_size} | "
+        f"workers={args.workers} | offline={args.offline}"
+    )
 
     catalog = load_catalog()
     manifest = load_manifest()
     state = load_state()
 
     log.info(
-        "Каталог: %d продуктов, %d блюд; manifest v%s",
+        "Каталог: %d продуктов, %d блюд; manifest v%s; last_index=%s",
         len(catalog["ingredients"]), len(catalog["dishes"]), manifest.get("version"),
+        state.get("last_index"),
     )
     if requests is None:
         log.warning("Модуль requests не найден — используется стандартный urllib")
@@ -963,27 +1568,45 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             incoming["skipped"], incoming["failed"],
         )
 
-    # 2. Цены
-    log.info("Обновление цен (продуктов к проверке: %d) …", len(catalog["ingredients"]) if limit is None else min(limit, len(catalog["ingredients"])))
+    # 2. Пачка продуктов по ротации
+    targets, start_index, total = select_targets(
+        [i for i in catalog["ingredients"] if isinstance(i, dict)], state, batch_size, only,
+    )
+    if only:
+        found_names = [str(item.get("name")) for item in targets]
+        log.info("Режим --only: выбрано %d продуктов — %s", len(targets), ", ".join(found_names) or "нет совпадений")
+        missing = [
+            query for query in only
+            if not any(_query_matches_item(query, item) for item in targets)
+        ]
+        if missing:
+            log.warning("Не найдены в каталоге: %s", ", ".join(missing))
+    elif targets:
+        last_position = (start_index + len(targets) - 1) % total + 1
+        log.info(
+            "Ротация: продукты %d–%d из %d (стартовый индекс %d)",
+            start_index + 1, last_position, total, start_index,
+        )
+
+    # 3. Цены
     resolver = PriceResolver(offline=args.offline)
+    resolver.probe()
     stats = update_prices(
-        catalog,
-        resolver,
-        state,
-        limit=limit,
+        catalog, resolver, state, targets,
         index_fallback=not args.no_index,
         dry_run=dry_run,
+        workers=max(1, args.workers),
     )
 
     log_separator(
         "Итог: проверено %d, изменено %d (из них ограничено ±15%%: %d, индексация: %d), без изменений %d"
         % (stats["checked"], stats["updated"], stats["clamped"], stats["indexed"], stats["kept"])
     )
-    log.info("Сетевых запросов: %d, попаданий: %d, промахов: %d",
-             resolver.requests_made, resolver.network_hits, resolver.network_misses)
-    if resolver.requests_made and not resolver.network_hits and not resolver.offline:
+    if resolver.hits:
+        log.info("Источники цен: %s", ", ".join(f"{k}: {v}" for k, v in resolver.hits.items()))
+    if resolver.requests_made and not resolver.hits and not args.offline:
         log.warning(
-            "Сетевые источники не вернули ни одной цены (блокировка/нет доступа) — "
+            "Ни один источник не вернул цену (блокировка/недоступность) — "
             "применена плавная индексация, данные каталога не повреждены"
         )
 
@@ -995,17 +1618,29 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     if dry_run:
         for change in stats["changes"]:
-            log.info("[dry-run] изменилось бы: %s — %.2f → %.2f ₽/кг (%s)",
-                     change["name"], change["old"], change["new"], change["source"])
+            log.info(
+                "[dry-run] изменилось бы: %s — %.2f → %.2f ₽/кг (%s)",
+                change["name"], change["old"], change["new"], change["source"],
+            )
         log.info("[dry-run] файлы не записаны, git не тронут, manifest не изменён")
+        log.info("[dry-run] длительность: %.1f с", time.time() - started)
         return 0
+
+    # 4. Ротация: следующий запуск начнёт со следующего продукта
+    if only:
+        log.info("Ротация не сдвигается: запуск был с --only")
+    else:
+        state["last_index"] = (start_index + len(targets)) % total if total else 0
+        log.info("Следующий запуск начнётся с индекса last_index=%s", state["last_index"])
+    state["lastRunAt"] = utc_now_iso()
 
     if not catalog_changed and not counts_changed:
         log.info("Изменений нет — manifest и git не требуются")
         save_json(STATE_PATH, state)
+        log.info("Длительность: %.1f с", time.time() - started)
         return 0
 
-    # 3. Сохранение каталога и manifest
+    # 5. Сохранение каталога и manifest
     save_json(CATALOG_PATH, catalog)
     new_manifest = build_manifest(manifest, catalog, bump=True)
     save_json(MANIFEST_PATH, new_manifest)
@@ -1016,15 +1651,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         new_manifest["ingredientsCount"], new_manifest["dishesCount"], new_manifest["updatedAt"],
     )
 
-    # 4. Git
+    # 6. Git
     if args.no_git:
         log.info("git пропущен (--no-git)")
+        log.info("Длительность: %.1f с", time.time() - started)
         return 0
     ok = commit_and_push(int(new_manifest["version"]), push=not args.no_push)
     if not ok:
         log.warning("Публикация не завершена — данные сохранены локально, повторный запуск дозапушит изменения")
         return 1
-    log.info("Готово: каталог v%s опубликован", new_manifest["version"])
+    log.info("Готово: каталог v%s опубликован за %.1f с", new_manifest["version"], time.time() - started)
     return 0
 
 
