@@ -1,6 +1,7 @@
 # Локальное состояние агента и журналы не публикуются
 agent_state.json
 agent.log
+rosstat_cache.json
 *.tmp
 .venv/
 __pycache__/

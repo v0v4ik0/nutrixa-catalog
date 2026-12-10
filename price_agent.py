@@ -12,11 +12,14 @@ Nutrixa Catalog Price Agent
   * при изменениях поднимает версию в `manifest.json` и делает git commit + push.
 
 Источники цен (по порядку, до первого успеха):
-  1. Ценомер — https://tsenomer.ru/produkti/<продукт>/ (открытый мониторинг средних цен РФ);
-  2. открытые каталоги розницы (Vkusvill search — обычный HTML без капчи);
-  3. поисковая выдача Яндекса / Mail.ru (с браузерными заголовками и обработкой редиректов);
-  4. опциональный свой источник через переменную окружения NUTRIXA_PRICE_API;
-  5. если ничего не найдено — плавная микро-индексация (не более 0.025% в сутки).
+  1. Росстат — официальные средние потребительские цены РФ (xlsx, кэш 7 дней);
+  2. масс-маркет каталоги Metro / Ашан (SSR/JSON, коэффициент 0.95);
+  3. Vkusvill — открытый каталог, нижний квартиль × 0.75 (поправка масс-маркета);
+  4. Ценомер — https://tsenomer.ru/produkti/<продукт>/ (открытый мониторинг цен РФ);
+  5. поисковая выдача Яндекса / Mail.ru (браузерные заголовки, обработка редиректов);
+  6. опциональный свой источник через переменную окружения NUTRIXA_PRICE_API;
+  7. если ни один источник не дал цену — текущая цена сохраняется без изменений
+     (плавная микро-индексация включается только при полной недоступности сети).
 
 Работает на стандартной библиотеке Python 3.
 `requests` и `beautifulsoup4` используются, если установлены (мягкая зависимость);
@@ -34,6 +37,7 @@ from __future__ import annotations
 import argparse
 import collections
 import datetime as dt
+import io
 import json
 import logging
 import math
@@ -44,6 +48,8 @@ import subprocess
 import sys
 import threading
 import time
+import xml.etree.ElementTree as ET
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
@@ -60,6 +66,7 @@ INCOMING_DIR = BASE_DIR / "incoming_recipes"
 FAILED_DIR = INCOMING_DIR / "failed"
 LOG_PATH = BASE_DIR / "agent.log"
 STATE_PATH = BASE_DIR / "agent_state.json"
+ROSSTAT_CACHE_PATH = BASE_DIR / "rosstat_cache.json"
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -81,13 +88,14 @@ MAX_LOG_LINES = 400            # ограничение размера agent.log
 TSENOMER_BASE = "https://tsenomer.ru"
 VKUSVILL_SEARCH = "https://vkusvill.ru/search/?q={query}"
 
-# Каталоги масс-маркета: используем первый, который отдаст SSR/JSON с ценами.
+ROSSTAT_PAGE = "https://rosstat.gov.ru/statistics/price"
+ROSSTAT_TTL_DAYS = 7
+ROSSTAT_EGG_PACK_KG = 0.58  # десяток яиц ≈ 0.58 кг
+
+# Каталоги масс-маркета: (название, шаблон поиска, коэффициент к средней цене).
 MASS_MARKET_SITES = (
-    ("Ашан", "https://www.auchan.ru/search/?q={query}"),
-    ("Ozon Fresh", "https://www.ozon.ru/search/?text={query}&from_global=true"),
-    ("Дикси", "https://dixy.ru/search/?q={query}"),
-    ("Перекрёсток", "https://www.perekrestok.ru/search?text={query}"),
-    ("Пятёрочка", "https://5ka.ru/search/?text={query}"),
+    ("Metro", "https://online.metro-cc.ru/search?q={query}", 0.95),
+    ("Ашан", "https://www.auchan.ru/search/?q={query}", 0.95),
 )
 
 # Вес одного яйца по категории (граммы) — для пересчёта «цена за десяток» → «цена за кг».
@@ -324,6 +332,46 @@ class HttpClient:
         """Текст ответа при HTTP 200, иначе None."""
         status, text = self.fetch(url, extra_headers)
         return text if status == 200 else None
+
+    def get_bytes(self, url: str, insecure_ok: bool = True) -> Optional[bytes]:
+        """
+        Бинарный GET (xlsx и т.п.). Росстат периодически отдаёт цепочку сертификатов,
+        которую не проверяет certifi, поэтому при SSL-ошибке повторяем без проверки
+        (только публичные статданные, без авторизации).
+        """
+        with _HTTP_LOCK:
+            _HTTP_STATS["requests"] += 1
+
+        if requests is None:
+            import ssl
+            import urllib.request
+
+            context = None
+            if insecure_ok:
+                context = ssl._create_unverified_context()  # noqa: S323
+            request = urllib.request.Request(url, headers=self._headers())
+            try:
+                with urllib.request.urlopen(request, timeout=self.timeout * 3, context=context) as response:  # noqa: S310
+                    return response.read()
+            except Exception as exc:  # noqa: BLE001
+                log.debug("urllib bytes ошибка (%s): %s", type(exc).__name__, url[:120])
+                return None
+
+        for verify in ((True, False) if insecure_ok else (True,)):
+            try:
+                response = self._session().get(url, headers=self._headers(), timeout=self.timeout * 3, verify=verify)
+                if response.status_code == 200:
+                    return response.content
+                log.debug("HTTP %s: %s", response.status_code, url[:120])
+                return None
+            except Exception as exc:  # noqa: BLE001
+                if verify and insecure_ok:
+                    log.warning("SSL-проверка не прошла (%s), повторяю без проверки сертификата: %s",
+                                type(exc).__name__, url[:80])
+                    continue
+                log.debug("HTTP bytes ошибка (%s): %s", type(exc).__name__, url[:120])
+                return None
+        return None
 
 
 def strip_tags(html: str) -> str:
@@ -723,6 +771,331 @@ def card_price_per_kg(card: Dict[str, Any]) -> Optional[float]:
     return round(per_kg, 2)
 
 
+# --------------------------------------------------------------------------------------
+# Источник 1a: официальная статистика Росстата (средние цены по РФ)
+# --------------------------------------------------------------------------------------
+
+_XLSX_NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+_ROSSTAT_UNIT_RE = re.compile(
+    r",\s*(10\s*шт\.?|кг|л|шт\.?|пара|мл|г|м2|м3|гкал)\s*$", re.IGNORECASE
+)
+
+# Каталог → позиция Росстата. Совпадение считается «чётким», если сработал шаблон.
+ROSSTAT_MATCHERS: Tuple[Tuple[str, str], ...] = (
+    (r"^говядина", "говядина"),
+    (r"^свинина", "свинина"),
+    (r"^баранина", "баранина"),
+    (r"^куры?\b|^курица\b", "куры охлажденные"),
+    (r"^масло сливочное", "масло сливочное"),
+    (r"^масло подсолнечное", "масло подсолнечное"),
+    (r"^молоко(?!.*(сух|сгущ|кокос|миндал|соев|овсян|коз|топл|безлакт))", "молоко питьевое"),
+    (r"^сметана", "сметана"),
+    (r"^творог(?!.*зернист)", "творог"),
+    (r"^кефир", "кефир"),
+    (r"^сыр(?!.*(козий|плесен|плавлен|творож))", "сыры твердые"),
+    (r"^яйцо куриное", "яйца куриные"),
+    (r"^сахар", "сахар-песок"),
+    (r"^соль поваренная", "соль поваренная"),
+    (r"^мука пшеничная", "мука пшеничная"),
+    (r"^рис белый", "рис шлифованный"),
+    (r"^гречка", "крупа гречневая"),
+    (r"^пшено", "пшено"),
+    (r"^макарон", "макаронные изделия"),
+    (r"^вермишель", "вермишель"),
+    (r"^картофель", "картофель"),
+    (r"^капуста белокочанная", "капуста белокочанная"),
+    (r"^лук репчатый", "лук репчатый"),
+    (r"^морковь", "морковь"),
+    (r"^свекла|^свёкла", "свекла"),
+    (r"^огур(?!.*(солен|маринован))", "огурцы свежие"),
+    (r"^помидор", "помидоры свежие"),
+    (r"^яблок", "яблоки"),
+    (r"^банан", "бананы"),
+    (r"^хлеб (белый|пшеничный)", "хлеб и булочные изделия из пшеничной"),
+    (r"^хлеб (ржаной|бородинский)", "хлеб из ржаной муки"),
+)
+
+
+def _xlsx_shared_strings(zf: "zipfile.ZipFile") -> List[str]:
+    try:
+        root = ET.fromstring(zf.read("xl/sharedStrings.xml"))
+    except KeyError:
+        return []
+    return [
+        "".join(node.text or "" for node in si.iter() if node.tag.endswith("}t"))
+        for si in root.findall("m:si", _XLSX_NS)
+    ]
+
+
+def _xlsx_col_index(ref: str) -> int:
+    match = re.match(r"([A-Z]+)", ref or "")
+    if not match:
+        return 0
+    index = 0
+    for char in match.group(1):
+        index = index * 26 + ord(char) - 64
+    return index
+
+
+def _xlsx_rows(zf: "zipfile.ZipFile", sheet_path: str, shared: List[str]) -> Dict[int, Dict[int, str]]:
+    root = ET.fromstring(zf.read(sheet_path))
+    rows: Dict[int, Dict[int, str]] = {}
+    for row in root.iter():
+        if not row.tag.endswith("}row"):
+            continue
+        values: Dict[int, str] = {}
+        for cell in row:
+            if not cell.tag.endswith("}c"):
+                continue
+            ctype = cell.get("t")
+            value_node = cell.find("m:v", _XLSX_NS)
+            if ctype == "inlineStr":
+                inline = cell.find("m:is", _XLSX_NS)
+                value = (
+                    "".join(n.text or "" for n in inline.iter() if n.tag.endswith("}t"))
+                    if inline is not None else ""
+                )
+            elif value_node is None:
+                continue
+            elif ctype == "s":
+                try:
+                    value = shared[int(value_node.text or 0)]
+                except (IndexError, ValueError):
+                    continue
+            else:
+                value = value_node.text or ""
+            values[_xlsx_col_index(cell.get("r", ""))] = value
+        rows[int(row.get("r") or 0)] = values
+    return rows
+
+
+def parse_rosstat_xlsx(data: bytes) -> List[Dict[str, Any]]:
+    """
+    Читает .xlsx Росстата без openpyxl: zipfile + ElementTree.
+    Возвращает позиции «Наименование — цена за кг» (яйца пересчитаны с десятка).
+    """
+    items: Dict[str, Dict[str, Any]] = {}
+    with zipfile.ZipFile(io.BytesIO(data)) as zf:
+        shared = _xlsx_shared_strings(zf)
+        workbook = zf.read("xl/workbook.xml").decode("utf-8", "replace")
+        rels = zf.read("xl/_rels/workbook.xml.rels").decode("utf-8", "replace")
+        rel_map = dict(re.findall(r'Id="(rId\d+)"[^>]*Target="([^"]+)"', rels))
+        sheets = re.findall(r'<sheet name="([^"]+)"[^>]*r:id="(rId\d+)"', workbook)
+
+        year_sheets = [(name, rid) for name, rid in sheets if name.strip().isdigit()]
+        year_sheets.sort(key=lambda pair: int(pair[0].strip()), reverse=True)
+        if not year_sheets:
+            year_sheets = sheets
+
+        for _, rid in year_sheets:
+            target = rel_map.get(rid, "")
+            path = "xl/" + target.lstrip("/").replace("xl/", "")
+            try:
+                rows = _xlsx_rows(zf, path, shared)
+            except Exception as exc:  # noqa: BLE001
+                log.debug("Росстат: не удалось прочитать лист %s: %s", path, exc)
+                continue
+
+            header_row = 0
+            for row_num in sorted(rows):
+                first = str(rows[row_num].get(1, "")).strip().lower()
+                if first.startswith("наименование") or first.startswith("показатель"):
+                    header_row = row_num
+                    break
+
+            for row_num in sorted(rows):
+                if row_num <= header_row:
+                    continue
+                values = rows[row_num]
+                name = str(values.get(1, "")).strip()
+                if not name:
+                    continue
+                numbers = []
+                for col in sorted(values):
+                    if col < 2:
+                        continue
+                    number = as_float(values[col])
+                    if number is not None and 0 < number < 1_000_000:
+                        numbers.append(number)
+                if not numbers:
+                    continue
+                raw_price = numbers[-1]
+
+                unit_match = _ROSSTAT_UNIT_RE.search(name)
+                if not unit_match:
+                    continue
+                unit = unit_match.group(1).lower().replace(".", "").strip()
+                if unit == "кг" or unit == "л":
+                    per_kg = raw_price
+                elif unit.startswith("10") and "шт" in unit:
+                    per_kg = raw_price / ROSSTAT_EGG_PACK_KG
+                else:
+                    continue
+                if not (MIN_PLAUSIBLE_PRICE <= per_kg <= MAX_PLAUSIBLE_PRICE):
+                    continue
+
+                key = _normalize_name(name)
+                if key in items:
+                    continue
+                items[key] = {
+                    "name": name,
+                    "unit": unit,
+                    "rawPrice": round(raw_price, 2),
+                    "perKg": round(per_kg, 2),
+                }
+    return list(items.values())
+
+
+class RosstatProvider:
+    """Официальные средние потребительские цены РФ с кэшем на 7 дней."""
+
+    name = "Росстат"
+
+    def __init__(self, http: HttpClient) -> None:
+        self.http = http
+        self.items: List[Dict[str, Any]] = []
+        self.healthy: Optional[bool] = None
+        self.updated_at: Optional[str] = None
+        self.source_url: Optional[str] = None
+        self._lock = threading.Lock()
+
+    # --- кэш ---
+    def _load_cache(self) -> Optional[Dict[str, Any]]:
+        cache = load_json(ROSSTAT_CACHE_PATH)
+        if not isinstance(cache, dict) or not isinstance(cache.get("items"), list):
+            return None
+        return cache
+
+    @staticmethod
+    def _is_fresh(updated_at: Optional[str]) -> bool:
+        if not updated_at:
+            return False
+        try:
+            moment = dt.datetime.fromisoformat(updated_at.replace("Z", "+00:00"))
+        except ValueError:
+            return False
+        return dt.datetime.now(dt.timezone.utc) - moment < dt.timedelta(days=ROSSTAT_TTL_DAYS)
+
+    def _apply_cache(self, cache: Dict[str, Any]) -> None:
+        self.items = [item for item in cache["items"] if isinstance(item, dict) and item.get("perKg")]
+        self.updated_at = str(cache.get("updatedAt") or "")
+        self.source_url = str(cache.get("sourceUrl") or "")
+        self.healthy = bool(self.items)
+
+    def probe(self) -> bool:
+        with self._lock:
+            if self.healthy is not None:
+                return self.healthy
+
+        cache = self._load_cache()
+        if cache and self._is_fresh(cache.get("updatedAt")):
+            self._apply_cache(cache)
+            log.info(
+                "Росстат: кэш от %s, позиций %d — обновление не требуется",
+                self.updated_at, len(self.items),
+            )
+            return self.healthy
+
+        if cache:
+            log.info("Росстат: кэш от %s устарел — обновляю", cache.get("updatedAt"))
+        else:
+            log.info("Росстат: кэша нет — скачиваю статистику")
+
+        if self._refresh():
+            return True
+
+        if cache:
+            self._apply_cache(cache)
+            log.warning(
+                "Росстат: обновление не удалось, использую кэш от %s (%d позиций)",
+                self.updated_at, len(self.items),
+            )
+        else:
+            self.healthy = False
+            log.warning("Росстат: статистика недоступна, источник пропущен")
+        return bool(self.healthy)
+
+    def _refresh(self) -> bool:
+        page = self.http.get_bytes(ROSSTAT_PAGE)
+        if not page:
+            log.warning("Росстат: страница статистики не загрузилась")
+            return False
+        html = page.decode("utf-8", errors="replace")
+
+        links = re.findall(r'href="([^"]+\.xlsx)"', html, re.IGNORECASE)
+        weekly = [link for link in links if "nedel_sred_cen" in link.lower()]
+        monthly = [link for link in links if "sred_potreb_cen" in link.lower()]
+
+        def monthly_key(link: str) -> Tuple[int, int]:
+            match = re.search(r"sred_potreb_cen_(\d{2})-(\d{4})", link, re.IGNORECASE)
+            if match:
+                return int(match.group(2)), int(match.group(1))
+            year = re.search(r"sred_potreb_cen_(\d{4})", link, re.IGNORECASE)
+            return (int(year.group(1)), 12) if year else (0, 0)
+
+        monthly.sort(key=monthly_key, reverse=True)
+        candidates = weekly[:1] + monthly[:1]
+        if not candidates:
+            log.warning("Росстат: на странице не найдено ссылок на xlsx")
+            return False
+
+        for link in candidates:
+            url = link if link.startswith("http") else "https://rosstat.gov.ru" + link
+            data = self.http.get_bytes(url)
+            if not data:
+                continue
+            try:
+                items = parse_rosstat_xlsx(data)
+            except Exception as exc:  # noqa: BLE001
+                log.warning("Росстат: не удалось разобрать %s: %s", url, exc)
+                continue
+            if len(items) < 10:
+                log.warning("Росстат: в %s найдено только %d позиций — пропускаю", url, len(items))
+                continue
+
+            self.items = items
+            self.updated_at = utc_now_iso()
+            self.source_url = url
+            self.healthy = True
+            save_json(ROSSTAT_CACHE_PATH, {
+                "updatedAt": self.updated_at,
+                "sourceUrl": url,
+                "items": items,
+            })
+            log.info("Росстат: загружено %d позиций из %s", len(items), url.split("/")[-1])
+            return True
+
+        return False
+
+    # --- поиск ---
+    def lookup(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
+        if not self.items:
+            return None, ""
+        name = _normalize_name(str(ingredient.get("name") or ""))
+        if not name:
+            return None, ""
+
+        for pattern, needle in ROSSTAT_MATCHERS:
+            if not re.search(pattern, name):
+                continue
+            candidates = [item for item in self.items if needle in _normalize_name(item["name"])]
+            if not candidates:
+                continue
+            row = min(candidates, key=lambda item: float(item["perKg"]))
+            return round(float(row["perKg"]), 2), f"{self.name}: {row['name']}"
+
+        # Общий фолбэк: близкое совпадение названий.
+        scored = [
+            (name_relevance(name, item["name"]), item)
+            for item in self.items
+        ]
+        scored = [pair for pair in scored if pair[0] >= 0.75]
+        if not scored:
+            return None, ""
+        best = max(scored, key=lambda pair: pair[0])[1]
+        return round(float(best["perKg"]), 2), f"{self.name}: {best['name']}"
+
+
 class CatalogSource:
     """Поиск по открытому каталогу с SSR-ценами (Vkusvill)."""
 
@@ -862,8 +1235,9 @@ def parse_catalog_products(html: str) -> List[Dict[str, Any]]:
 
 class MassMarketSource:
     """
-    Каталоги масс-маркета (Ашан, Ozon Fresh, Дикси, Перекрёсток, Пятёрочка).
+    Каталоги масс-маркета (Metro, Ашан): SSR/JSON без JS.
     При старте проверяем, кто отдаёт 200 и товары с ценами; работаем с первым живым.
+    К цене применяется коэффициент 0.95 (сетевая наценка к средней по РФ).
     """
 
     name = "Масс-маркет"
@@ -871,7 +1245,7 @@ class MassMarketSource:
     def __init__(self, http: HttpClient) -> None:
         self.http = http
         self.healthy: Optional[bool] = None
-        self.site: Optional[Tuple[str, str]] = None
+        self.site: Optional[Tuple[str, str, float]] = None
         self._lock = threading.Lock()
         self._cache: Dict[str, List[Dict[str, Any]]] = {}
         self._cache_lock = threading.Lock()
@@ -882,7 +1256,7 @@ class MassMarketSource:
                 return self.healthy
 
         statuses: List[str] = []
-        for site_name, template in MASS_MARKET_SITES:
+        for site_name, template, factor in MASS_MARKET_SITES:
             url = template.format(query=quote_plus("молоко"))
             status, html = self.http.fetch(url)
             count = 0
@@ -891,9 +1265,10 @@ class MassMarketSource:
                 count = len([c for c in cards if card_price_per_kg(c) is not None])
             statuses.append(f"{site_name} HTTP {status or 'ERR'} ({count} товаров)")
             if count >= 3:
-                self.site = (site_name, template)
+                self.site = (site_name, template, factor)
                 self.healthy = True
-                log.info("Масс-маркет: работает %s (%d товаров с ценами)", site_name, count)
+                log.info("Масс-маркет: работает %s (%d товаров, коэффициент %.2f)",
+                         site_name, count, factor)
                 return True
             time.sleep(SLEEP_BETWEEN_REQUESTS)
 
@@ -927,19 +1302,21 @@ class MassMarketSource:
 
         scored: List[Tuple[float, float]] = []
         for card in cards:
-            if name_relevance(name, card["title"]) < 0.55:
+            score = name_relevance(name, card["title"])
+            if score < 0.55:
                 continue
             price = card_price_per_kg(card)
             if price is None:
                 continue
-            scored.append((name_relevance(name, card["title"]), price))
+            scored.append((score, price))
         if not scored:
             return None, ""
 
         best = max(score for score, _ in scored)
         chosen = [price for score, price in scored if score >= best * 0.9][:12]
-        price = round(lower_quartile(chosen), 2)
-        return price, f"Масс-маркет ({self.site[0]}): {len(chosen)} товаров"
+        raw_price = lower_quartile(chosen)
+        price = round(raw_price * self.site[2], 2)
+        return price, f"Масс-маркет ({self.site[0]}): {len(chosen)} товаров × {self.site[2]:.2f}"
 
 
 # --------------------------------------------------------------------------------------
@@ -1079,9 +1456,10 @@ class PriceResolver:
         self.offline = offline
         self.http = HttpClient()
         self.api = ApiSource(self.http)
-        self.tsenomer = TsenomerSource(self.http)
+        self.rosstat = RosstatProvider(self.http)
         self.mass_market = MassMarketSource(self.http)
         self.catalog = CatalogSource(self.http)
+        self.tsenomer = TsenomerSource(self.http)
         self.search = SearchSource(self.http)
         self._start_requests = self.http.requests_made
         self.hits: collections.Counter = collections.Counter()
@@ -1096,9 +1474,10 @@ class PriceResolver:
             return
         log.info("Проверка источников цен…")
         self.api.probe()
-        self.tsenomer.probe()
+        self.rosstat.probe()
         self.mass_market.probe()
         self.catalog.probe()
+        self.tsenomer.probe()
         self.search.probe()
 
     def resolve(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
@@ -1110,9 +1489,10 @@ class PriceResolver:
 
         chain = (
             (self.api, "свой API"),
-            (self.tsenomer, "Ценомер"),
+            (self.rosstat, "Росстат"),
             (self.mass_market, "масс-маркет"),
             (self.catalog, "каталог"),
+            (self.tsenomer, "Ценомер"),
             (self.search, "поиск"),
         )
         for source, label in chain:
@@ -1517,6 +1897,7 @@ def update_prices(
     index_fallback: bool = True,
     dry_run: bool = False,
     workers: int = DEFAULT_WORKERS,
+    offline: bool = False,
 ) -> Dict[str, Any]:
     today = dt.date.today().isoformat()
     stats: Dict[str, Any] = {
@@ -1547,6 +1928,13 @@ def update_prices(
     stats["network"] = resolver.requests_made
     log.info("Сетевой этап: %d продуктов за %.1f с (%d запросов)", len(targets), elapsed, stats["network"])
 
+    # Индексация — только аварийный режим: сеть недоступна целиком или запуск offline.
+    # Если источники работают, но по продукту нет совпадения, цена остаётся как есть.
+    any_hit = any(price is not None for price, _ in resolved)
+    index_allowed = index_fallback and (offline or not any_hit)
+    if index_fallback and not offline and not any_hit:
+        log.warning("Ни один источник не вернул цен — включена плавная микро-индексация")
+
     total = len(targets)
     for position, (ingredient, (new_price, source)) in enumerate(zip(targets, resolved), start=1):
         name = str(ingredient.get("name") or ingredient.get("id") or "?")
@@ -1562,7 +1950,7 @@ def update_prices(
         item_id = str(ingredient.get("id") or "")
         initial_price = as_float(initial_prices.get(item_id)) or old_price
         if new_price is None:
-            if index_fallback:
+            if index_allowed:
                 new_price, source = fallback_index_price(ingredient, state, today)
             if new_price is None:
                 stats["kept"] += 1
@@ -1816,6 +2204,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         index_fallback=not args.no_index,
         dry_run=dry_run,
         workers=max(1, args.workers),
+        offline=args.offline,
     )
 
     log_separator(
@@ -1827,8 +2216,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         log.info("Источники цен: %s", ", ".join(f"{k}: {v}" for k, v in resolver.hits.items()))
     if resolver.requests_made and not resolver.hits and not args.offline:
         log.warning(
-            "Ни один источник не вернул цену (блокировка/недоступность) — "
-            "применена плавная индексация, данные каталога не повреждены"
+            "Ни один источник не вернул цену — применена плавная микро-индексация, "
+            "данные каталога не повреждены"
         )
 
     catalog_changed = bool(stats["updated"] or incoming["ingredients_added"] or incoming["dishes_added"])
