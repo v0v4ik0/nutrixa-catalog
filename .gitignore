@@ -2,6 +2,7 @@
 agent_state.json
 agent.log
 rosstat_cache.json
+intl_cache.json
 *.tmp
 .venv/
 __pycache__/

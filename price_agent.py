@@ -1449,6 +1449,480 @@ class ApiSource:
         return price, f"{self.name}: {url.split('?')[0]}"
 
 
+# --------------------------------------------------------------------------------------
+# Международные цены: регионы, валюты, ППС и курсы
+# --------------------------------------------------------------------------------------
+
+REGIONS = ("RU", "US", "EU", "UK", "KZ", "BY")
+REGION_CURRENCY = {"RU": "RUB", "US": "USD", "EU": "EUR", "UK": "GBP", "KZ": "KZT", "BY": "BYN"}
+REGION_DECIMALS = {"RU": 2, "US": 2, "EU": 2, "UK": 2, "KZ": 0, "BY": 2}
+
+INTL_CACHE_PATH = BASE_DIR / "intl_cache.json"
+FX_TTL_HOURS = 24
+PPP_TTL_DAYS = 7
+
+# Аварийные курсы (RUB за 1 единицу валюты) — если все FX-API недоступны.
+FX_FALLBACK = {"USD": 82.79, "EUR": 89.87, "GBP": 107.07, "KZT": 0.1775, "BYN": 27.38}
+
+# Базовые ППС-индексы (во сколько раз продукт дороже в регионе при пересчёте по курсу).
+# Уточняются автоматически по Numbeo/Всемирному банку; это последний резерв.
+PPP_FALLBACK_INDEX = {"US": 1.96, "EU": 1.80, "UK": 1.70, "KZ": 1.05, "BY": 0.80}
+
+# ППС Всемирного банка считается по всей экономике, для продуктов питания берём долю.
+WB_FOOD_FACTOR = 0.70
+
+NUMBEO_COUNTRIES = {
+    "US": ("United States",),
+    "EU": ("Germany", "France", "Spain"),
+    "UK": ("United Kingdom",),
+    "KZ": ("Kazakhstan",),
+    "BY": ("Belarus",),
+}
+NUMBEO_TIMEOUT = 20
+
+# Резервный открытый индекс цен (USD) для регионов, где Numbeo недоступен.
+LIVINGCOST_SLUGS = {"US": "united-states", "UK": "united-kingdom", "EU": "germany", "KZ": "kazakhstan", "BY": "belarus"}
+
+# (ключ, шаблон названия продукта в каталоге, подстрока позиции Numbeo, вес позиции в кг)
+ANCHOR_SPECS = (
+    ("milk", r"^молоко(?!.*(сух|сгущ|кокос|миндал|соев|овсян|коз|топл|безлакт))", "milk (regular", 1.0),
+    ("bread", r"^хлеб", "fresh white bread", 0.5),
+    ("rice", r"^рис", "white rice", 1.0),
+    ("eggs", r"^яйцо куриное", "eggs (12", 0.696),
+    ("cheese", r"^сыр", "local cheese", 1.0),
+    ("chicken", r"^(куриная грудка|куриное филе|курица)", "chicken fillets", 1.0),
+    ("beef", r"^говядина", "beef round", 1.0),
+    ("apples", r"^яблок", "apples", 1.0),
+    ("potato", r"^картофель", "potatoes", 1.0),
+)
+
+WB_PPP_COUNTRY = {"RUS": "RU", "USA": "US", "DEU": "EU", "GBR": "UK", "KAZ": "KZ", "BLR": "BY"}
+
+
+def parse_money(text: str) -> Optional[float]:
+    """«€1,18», «₸5,205.44», «2.71 BYN» → число."""
+    cleaned = re.sub(r"[^\d.,]", "", text or "")
+    if not cleaned:
+        return None
+    if "," in cleaned and "." in cleaned:
+        cleaned = cleaned.replace(",", "")
+    elif "," in cleaned:
+        parts = cleaned.split(",")
+        if len(parts[-1]) == 3 and len(parts) > 1 and 1 <= len(parts[0]) <= 3:
+            cleaned = cleaned.replace(",", "")
+        else:
+            cleaned = cleaned.replace(",", ".")
+    try:
+        return float(cleaned)
+    except ValueError:
+        return None
+
+
+def parse_numbeo_food_prices(html: str) -> Dict[str, float]:
+    """Возвращает цены-якоря за кг в местной валюте (хлеб/яйца нормализуются)."""
+    result: Dict[str, float] = {}
+    if not html:
+        return result
+    soup = BeautifulSoup(html, "html.parser") if BeautifulSoup is not None else None
+    rows = []
+    if soup is not None:
+        for row in soup.select("table.data_wide_table tr"):
+            cells = row.find_all("td")
+            if len(cells) >= 2:
+                rows.append((cells[0].get_text(" ", strip=True), cells[1].get_text(" ", strip=True)))
+    if not rows:
+        for match in re.finditer(
+            r'(?is)<td[^>]*class="[^"]*first_column[^"]*"[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>', html
+        ):
+            rows.append((strip_tags(match.group(1)), strip_tags(match.group(2))))
+
+    for label, price_text in rows:
+        low = label.lower()
+        for key, _, needle, weight_kg in ANCHOR_SPECS:
+            if needle not in low or key in result:
+                continue
+            price = parse_money(price_text)
+            if price is None or price <= 0:
+                continue
+            result[key] = round(price / weight_kg, 4)
+            break
+    return result
+
+
+LIVINGCOST_NEEDLES = {
+    "milk": "milk",
+    "bread": "bread",
+    "rice": "rice",
+    "eggs": "eggs",
+    "cheese": "cheese",
+    "chicken": "chicken",
+    "beef": "steak",
+    "apples": "apples",
+    "potato": "potato",
+}
+
+
+def parse_livingcost_food_prices(html: str) -> Dict[str, float]:
+    """Цены-якоря (USD за кг) с livingcost.org: «Chicken Breast, 1 kg» и т.п."""
+    result: Dict[str, float] = {}
+    if not html or BeautifulSoup is None:
+        return result
+    soup = BeautifulSoup(html, "html.parser")
+    for row in soup.find_all("tr"):
+        name_cell = row.find("th")
+        price_cell = row.find("td")
+        if name_cell is None or price_cell is None:
+            continue
+        label = name_cell.get_text(" ", strip=True).lower()
+        if not (re.search(r"\bkg\b", label) or "x12" in label or re.search(r"\b1\s*l\b", label)):
+            continue
+        price_node = price_cell.find("span", attrs={"data-usd": True})
+        if price_node is None:
+            continue
+        price_usd = as_float(price_node.get("data-usd"))
+        if not price_usd or price_usd <= 0:
+            continue
+        for key, needle in LIVINGCOST_NEEDLES.items():
+            if key in result or not re.search(rf"\b{needle}\b", label):
+                continue
+            weight = 1.0
+            if key == "eggs":
+                weight = 0.696
+            else:
+                weight_match = re.search(r"([\d.]+)\s*kg", label)
+                if weight_match:
+                    weight = as_float(weight_match.group(1)) or 1.0
+            result[key] = round(price_usd / weight, 4)
+            break
+    return result
+
+
+def anchor_for_name(name: str) -> Optional[str]:
+    normalized = _normalize_name(name)
+    for key, pattern, _, _ in ANCHOR_SPECS:
+        if re.search(pattern, normalized):
+            return key
+    return None
+
+
+class InternationalPrices:
+    """Курсы ЦБ/ЕЦБ + ППС-индексы по открытым данным (Numbeo, Всемирный банк)."""
+
+    def __init__(self, http: HttpClient) -> None:
+        self.http = http
+        self.fx: Dict[str, float] = {}
+        self.anchors: Dict[str, Dict[str, float]] = {}
+        self.indices: Dict[str, float] = {}
+        self.fx_updated_at: Optional[str] = None
+        self.ppp_updated_at: Optional[str] = None
+        self._lock = threading.Lock()
+
+    # ---------- курсы ----------
+    @staticmethod
+    def _fresh(updated_at: Optional[str], hours: int = FX_TTL_HOURS) -> bool:
+        if not updated_at:
+            return False
+        try:
+            moment = dt.datetime.fromisoformat(updated_at.replace("Z", "+00:00"))
+        except ValueError:
+            return False
+        return dt.datetime.now(dt.timezone.utc) - moment < dt.timedelta(hours=hours)
+
+    def _fetch_fx_cbr(self) -> Dict[str, float]:
+        payload = self.http.get("https://www.cbr-xml-daily.ru/daily_json.js")
+        if not payload:
+            return {}
+        try:
+            data = json.loads(payload)
+        except Exception:  # noqa: BLE001
+            return {}
+        rates: Dict[str, float] = {}
+        for code in ("USD", "EUR", "GBP", "KZT", "BYN"):
+            value = data.get("Valute", {}).get(code)
+            if not value:
+                continue
+            nominal = as_float(value.get("Nominal")) or 1.0
+            rate = as_float(value.get("Value"))
+            if rate and nominal:
+                rates[code] = round(rate / nominal, 6)
+        return rates
+
+    def _fetch_fx_erapi(self) -> Dict[str, float]:
+        payload = self.http.get("https://open.er-api.com/v6/latest/RUB")
+        if not payload:
+            return {}
+        try:
+            data = json.loads(payload)
+        except Exception:  # noqa: BLE001
+            return {}
+        rates: Dict[str, float] = {}
+        for code in ("USD", "EUR", "GBP", "KZT", "BYN"):
+            rate = as_float((data.get("rates") or {}).get(code))
+            if rate and rate > 0:
+                rates[code] = round(1.0 / rate, 6)
+        return rates
+
+    def refresh_fx(self) -> None:
+        cache = load_json(INTL_CACHE_PATH, default={}) or {}
+        if cache.get("fx") and self._fresh(cache.get("fxUpdatedAt")):
+            self.fx = {k: float(v) for k, v in cache["fx"].items()}
+            self.fx_updated_at = cache.get("fxUpdatedAt")
+            return
+
+        rates = self._fetch_fx_cbr() or self._fetch_fx_erapi()
+        if rates:
+            self.fx = rates
+            self.fx_updated_at = utc_now_iso()
+            log.info(
+                "Курсы валют обновлены: USD %.2f, EUR %.2f, GBP %.2f, KZT %.4f, BYN %.2f",
+                rates.get("USD", 0), rates.get("EUR", 0), rates.get("GBP", 0),
+                rates.get("KZT", 0), rates.get("BYN", 0),
+            )
+        else:
+            self.fx = dict(FX_FALLBACK)
+            self.fx_updated_at = cache.get("fxUpdatedAt") or utc_now_iso()
+            log.warning("Курсы валют недоступны — использую резервные значения")
+
+    # ---------- ППС ----------
+    def _fetch_numbeo(self, country: str) -> Dict[str, float]:
+        url = "https://www.numbeo.com/food-prices/country_result.jsp?country=" + quote_plus(country)
+        for attempt in (1, 2):
+            status, html = self.http.fetch(url)
+            if status == 200 and html:
+                return parse_numbeo_food_prices(html)
+            log.debug("Numbeo (%s): HTTP %s, попытка %d", country, status, attempt)
+            time.sleep(1.0)
+        return {}
+
+    def _fetch_livingcost(self, slug: str) -> Dict[str, float]:
+        status, html = self.http.fetch(f"https://livingcost.org/cost/{slug}")
+        if status == 200 and html:
+            return parse_livingcost_food_prices(html)
+        log.debug("LivingCost (%s): HTTP %s", slug, status)
+        return {}
+
+    def _fetch_wb_ppp(self) -> Dict[str, float]:
+        ppp: Dict[str, float] = {}
+        for country_code, region in WB_PPP_COUNTRY.items():
+            payload = self.http.get(
+                f"https://api.worldbank.org/v2/country/{country_code}/indicator/PA.NUS.PPP"
+                "?format=json&per_page=3"
+            )
+            if not payload:
+                continue
+            try:
+                data = json.loads(payload)
+            except Exception:  # noqa: BLE001
+                continue
+            if not isinstance(data, list) or len(data) < 2:
+                continue
+            for row in data[1] or []:
+                value = as_float(row.get("value"))
+                if value:
+                    ppp[region] = value
+                    break
+        return ppp
+
+    def refresh_ppp(self, force: bool = False) -> None:
+        cache = load_json(INTL_CACHE_PATH, default={}) or {}
+        if not force and cache.get("anchors") and self._fresh(cache.get("pppUpdatedAt"), hours=PPP_TTL_DAYS * 24):
+            self.anchors = {
+                region: {k: float(v) for k, v in values.items()}
+                for region, values in cache["anchors"].items()
+            }
+            self.ppp_updated_at = cache.get("pppUpdatedAt")
+            self.indices = {k: float(v) for k, v in (cache.get("indices") or {}).items()}
+            return
+
+        anchors: Dict[str, Dict[str, float]] = {}
+        for region, countries in NUMBEO_COUNTRIES.items():
+            collected: Dict[str, List[float]] = {}
+            for country in countries:
+                prices = self._fetch_numbeo(country)
+                for key, value in prices.items():
+                    collected.setdefault(key, []).append(value)
+                time.sleep(SLEEP_BETWEEN_REQUESTS)
+            if collected:
+                anchors[region] = {key: round(median(values), 4) for key, values in collected.items()}
+
+        # Резерв для регионов без Numbeo: открытый индекс livingcost.org (USD).
+        for region in ("US", "EU", "UK", "KZ", "BY"):
+            if anchors.get(region):
+                continue
+            slug = LIVINGCOST_SLUGS.get(region)
+            if not slug:
+                continue
+            usd_prices = self._fetch_livingcost(slug)
+            fx_usd = self.fx.get("USD")
+            fx_local = self.fx.get(REGION_CURRENCY[region])
+            if usd_prices and fx_usd and fx_local:
+                anchors[region] = {
+                    key: round(value * fx_usd / fx_local, 4) for key, value in usd_prices.items()
+                }
+                log.info("LivingCost (%s): %d якорей", region, len(usd_prices))
+
+        wb_ppp = self._fetch_wb_ppp()
+        if wb_ppp:
+            rub_ppp = wb_ppp.get("RU")
+            if rub_ppp:
+                for region in ("US", "EU", "UK", "KZ", "BY"):
+                    local_ppp = wb_ppp.get(region)
+                    fx = self.fx.get(REGION_CURRENCY[region])
+                    if local_ppp and fx:
+                        wb_index = (local_ppp / rub_ppp) * fx * WB_FOOD_FACTOR
+                        self.indices[region] = round(wb_index, 3)
+        for region in ("US", "EU", "UK", "KZ", "BY"):
+            self.indices.setdefault(region, PPP_FALLBACK_INDEX[region])
+
+        self.anchors = anchors
+        self.ppp_updated_at = utc_now_iso()
+        log.info(
+            "ППС-индексы: %s",
+            ", ".join(f"{r}={self.indices.get(r, 0):.2f}" for r in ("US", "EU", "UK", "KZ", "BY")),
+        )
+        if anchors:
+            log.info("Numbeo-якоря: %s", ", ".join(f"{r}: {len(v)}" for r, v in anchors.items()))
+
+    def refresh(self, force: bool = False) -> None:
+        with self._lock:
+            self.refresh_fx()
+            self.refresh_ppp(force=force)
+            save_json(INTL_CACHE_PATH, {
+                "fx": self.fx,
+                "fxUpdatedAt": self.fx_updated_at,
+                "anchors": self.anchors,
+                "indices": self.indices,
+                "pppUpdatedAt": self.ppp_updated_at,
+            })
+
+    # ---------- пересчёт ----------
+    def recompute_indices(self, catalog: Dict[str, Any]) -> None:
+        """Уточняет ППС-индекс региона по якорям и текущим ценам RU."""
+        ru_by_anchor: Dict[str, float] = {}
+        for item in catalog.get("ingredients", []):
+            if not isinstance(item, dict):
+                continue
+            key = anchor_for_name(str(item.get("name") or ""))
+            price = as_float(item.get("avgPricePerKg"))
+            if key and price and key not in ru_by_anchor:
+                ru_by_anchor[key] = price
+        for region in ("US", "EU", "UK", "KZ", "BY"):
+            fx = self.fx.get(REGION_CURRENCY[region])
+            if not fx:
+                continue
+            implied = [
+                local * fx / ru_by_anchor[key]
+                for key, local in self.anchors.get(region, {}).items()
+                if key in ru_by_anchor and ru_by_anchor[key] > 0
+            ]
+            if len(implied) >= 3:
+                self.indices[region] = round(median(implied), 3)
+
+    def local_price(self, ingredient: Dict[str, Any], ru_price: float, region: str) -> Optional[float]:
+        if region == "RU":
+            return ru_price
+        fx = self.fx.get(REGION_CURRENCY[region]) or FX_FALLBACK.get(REGION_CURRENCY[region])
+        if not fx or ru_price <= 0:
+            return None
+
+        anchor = anchor_for_name(str(ingredient.get("name") or ""))
+        if anchor:
+            local = self.anchors.get(region, {}).get(anchor)
+            if local:
+                return round(float(local), REGION_DECIMALS[region])
+
+        index = self.indices.get(region) or PPP_FALLBACK_INDEX[region]
+        return round(ru_price / fx * index, REGION_DECIMALS[region])
+
+
+def ensure_regional_prices(catalog: Dict[str, Any], intl: InternationalPrices) -> int:
+    """
+    Добавляет объект prices каждому продукту.
+    Если есть pricesJson (формат приложения v10) — берём его как базовый,
+    чтобы защита ±15% считалась от уже опубликованных цен.
+    """
+    added = 0
+    for item in catalog.get("ingredients", []):
+        if not isinstance(item, dict):
+            continue
+        ru_price = as_float(item.get("avgPricePerKg"))
+        if not ru_price or ru_price <= 0:
+            continue
+        prices = item.get("prices")
+        created = not isinstance(prices, dict)
+        if created:
+            prices = {}
+            baseline = item.get("pricesJson")
+            if isinstance(baseline, str) and baseline.strip():
+                try:
+                    parsed = json.loads(baseline)
+                except Exception:  # noqa: BLE001
+                    parsed = {}
+                if isinstance(parsed, dict):
+                    for region in REGIONS:
+                        value = as_float(parsed.get(region))
+                        if value and value > 0:
+                            prices[region] = round(value, REGION_DECIMALS[region])
+            item["prices"] = prices
+        changed = False
+        for region in REGIONS:
+            if region == "RU":
+                target = round(ru_price, REGION_DECIMALS[region])
+            else:
+                target = intl.local_price(item, ru_price, region)
+            if target is None:
+                continue
+            if prices.get(region) is None:
+                prices[region] = target
+                changed = True
+        if changed:
+            added += 1
+        if created:
+            added += 1
+        item["pricesJson"] = json.dumps(prices, ensure_ascii=False, separators=(",", ":"))
+    return added
+
+
+def update_regional_prices(
+    ingredient: Dict[str, Any],
+    ru_price: float,
+    intl: InternationalPrices,
+    stats: Dict[str, Any],
+    dry_run: bool,
+) -> Dict[str, float]:
+    """Пересчитывает цены по регионам с защитой ±15% относительно прошлого запуска."""
+    previous = ingredient.get("prices")
+    previous = previous if isinstance(previous, dict) else {}
+    prices: Dict[str, float] = {}
+    for region in REGIONS:
+        if region == "RU":
+            target = round(ru_price, REGION_DECIMALS[region])
+        else:
+            target = intl.local_price(ingredient, ru_price, region)
+            if target is None:
+                if previous.get(region) is not None:
+                    prices[region] = previous[region]
+                continue
+            old = as_float(previous.get(region))
+            if old and old > 0:
+                target, clamped = clamp_price(old, target)
+                if clamped:
+                    stats["regions_clamped"][region] += 1
+        old_value = as_float(previous.get(region))
+        if old_value is None or abs(target - old_value) >= 0.01:
+            stats["regions_updated"][region] += 1
+        prices[region] = target
+
+    if not dry_run:
+        ingredient["prices"] = prices
+        ingredient["pricesJson"] = json.dumps(prices, ensure_ascii=False, separators=(",", ":"))
+    return prices
+
+
+# --------------------------------------------------------------------------------------
+# Оркестратор источников
+# --------------------------------------------------------------------------------------
+
 class PriceResolver:
     """Цепочка источников: первый, давший цену, побеждает."""
 
@@ -1898,6 +2372,7 @@ def update_prices(
     dry_run: bool = False,
     workers: int = DEFAULT_WORKERS,
     offline: bool = False,
+    intl: Optional[InternationalPrices] = None,
 ) -> Dict[str, Any]:
     today = dt.date.today().isoformat()
     stats: Dict[str, Any] = {
@@ -1909,6 +2384,9 @@ def update_prices(
         "kept": 0,
         "changes": [],
         "network": 0,
+        "regions_updated": collections.Counter(),
+        "regions_clamped": collections.Counter(),
+        "sample": None,
     }
     if not targets:
         return stats
@@ -1936,6 +2414,14 @@ def update_prices(
         log.warning("Ни один источник не вернул цен — включена плавная микро-индексация")
 
     total = len(targets)
+
+    def refresh_regions(ingredient: Dict[str, Any], ru_price: float) -> None:
+        if intl is None:
+            return
+        prices = update_regional_prices(ingredient, ru_price, intl, stats, dry_run)
+        if dry_run and stats["sample"] is None:
+            stats["sample"] = (str(ingredient.get("name") or ""), dict(prices))
+
     for position, (ingredient, (new_price, source)) in enumerate(zip(targets, resolved), start=1):
         name = str(ingredient.get("name") or ingredient.get("id") or "?")
         old_price = as_float(ingredient.get("avgPricePerKg"))
@@ -1955,6 +2441,7 @@ def update_prices(
             if new_price is None:
                 stats["kept"] += 1
                 log.info("[%d/%d] %s: %s — цена оставлена %.2f ₽/кг", position, total, name, source, old_price)
+                refresh_regions(ingredient, old_price)
                 continue
         else:
             growth_limit = initial_price * (1.0 + MAX_GROWTH_FROM_INITIAL)
@@ -1967,11 +2454,13 @@ def update_prices(
         if new_price is None:
             stats["kept"] += 1
             log.info("[%d/%d] %s: кандидат вне разумных границ — цена оставлена %.2f ₽/кг", position, total, name, old_price)
+            refresh_regions(ingredient, old_price)
             continue
 
         if abs(new_price - old_price) < 0.01:
             stats["kept"] += 1
             log.debug("[%d/%d] %s: без изменений (%.2f ₽/кг, %s)", position, total, name, old_price, source or "источник")
+            refresh_regions(ingredient, old_price)
             continue
 
         if capped_total:
@@ -2006,6 +2495,7 @@ def update_prices(
             "new": new_price,
             "source": source,
         })
+        refresh_regions(ingredient, new_price)
 
     return stats
 
@@ -2196,7 +2686,24 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             start_index + 1, last_position, total, start_index,
         )
 
-    # 3. Цены
+    # 3. Международные цены: курсы, ППС, структура prices
+    log.info("Подготовка международных цен (RU, US, EU, UK, KZ, BY)…")
+    intl = InternationalPrices(HttpClient())
+    if not args.offline:
+        intl.refresh()
+    else:
+        intl.fx = dict(FX_FALLBACK)
+        intl.indices = dict(PPP_FALLBACK_INDEX)
+    intl.recompute_indices(catalog)
+    prices_added = ensure_regional_prices(catalog, intl)
+    if prices_added:
+        log.info(
+            "%s объект prices для %d продуктов",
+            "[dry-run] добавил бы" if dry_run else "Добавлен",
+            prices_added,
+        )
+
+    # 4. Цены RU
     resolver = PriceResolver(offline=args.offline)
     resolver.probe()
     stats = update_prices(
@@ -2205,6 +2712,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         dry_run=dry_run,
         workers=max(1, args.workers),
         offline=args.offline,
+        intl=intl,
     )
 
     log_separator(
@@ -2219,8 +2727,25 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             "Ни один источник не вернул цену — применена плавная микро-индексация, "
             "данные каталога не повреждены"
         )
+    regional_updates = {region: count for region, count in stats["regions_updated"].items() if count}
+    if regional_updates:
+        log.info(
+            "Региональные цены обновлены: %s",
+            ", ".join(f"{region}: {count}" for region, count in sorted(regional_updates.items())),
+        )
+    if stats["regions_clamped"]:
+        log.info(
+            "Регионы, ограниченные ±15%%: %s",
+            ", ".join(f"{region}: {count}" for region, count in sorted(stats["regions_clamped"].items())),
+        )
 
-    catalog_changed = bool(stats["updated"] or incoming["ingredients_added"] or incoming["dishes_added"])
+    catalog_changed = bool(
+        stats["updated"]
+        or regional_updates
+        or prices_added
+        or incoming["ingredients_added"]
+        or incoming["dishes_added"]
+    )
     counts_changed = (
         len(catalog["ingredients"]) != int(manifest.get("ingredientsCount") or 0)
         or len(catalog["dishes"]) != int(manifest.get("dishesCount") or 0)
@@ -2231,6 +2756,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             log.info(
                 "[dry-run] изменилось бы: %s — %.2f → %.2f ₽/кг (%s)",
                 change["name"], change["old"], change["new"], change["source"],
+            )
+        if stats.get("sample"):
+            sample_name, sample_prices = stats["sample"]
+            log.info(
+                "[dry-run] пример prices для «%s»: %s",
+                sample_name, json.dumps(sample_prices, ensure_ascii=False),
             )
         log.info("[dry-run] файлы не записаны, git не тронут, manifest не изменён")
         log.info("[dry-run] длительность: %.1f с", time.time() - started)
