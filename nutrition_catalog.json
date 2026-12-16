@@ -8008,7 +8008,7 @@
       "id": "cornmeal",
       "name": "Кукурузная крупа",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 90.0,
+      "avgPricePerKg": 103.5,
       "calories": 330.0,
       "protein": 7.0,
       "fat": 3.0,
@@ -8047,21 +8047,21 @@
       "nameEs": "Sémola de maíz",
       "nameDe": "Maisgrieß",
       "nameFr": "Gruau de maïs",
-      "pricesJson": "{\"RU\":90.0,\"US\":2.23,\"EU\":1.85,\"UK\":1.44,\"KZ\":442.85,\"BY\":2.55}",
+      "pricesJson": "{\"RU\":103.5,\"US\":2.56,\"EU\":2.13,\"UK\":1.66,\"KZ\":507.0,\"BY\":2.93}",
       "prices": {
-        "RU": 90.0,
-        "US": 2.23,
-        "EU": 1.85,
-        "UK": 1.44,
-        "KZ": 442.85,
-        "BY": 2.55
+        "RU": 103.5,
+        "US": 2.56,
+        "EU": 2.13,
+        "UK": 1.66,
+        "KZ": 507.0,
+        "BY": 2.93
       }
     },
     {
       "id": "beans_red",
       "name": "Фасоль красная",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 150.0,
+      "avgPricePerKg": 172.5,
       "calories": 333.0,
       "protein": 23.0,
       "fat": 1.2,
@@ -8100,21 +8100,21 @@
       "nameEs": "Frijoles rojos",
       "nameDe": "Rote Bohnen",
       "nameFr": "Haricots rouges",
-      "pricesJson": "{\"RU\":150.0,\"US\":3.71,\"EU\":3.09,\"UK\":2.4,\"KZ\":737.8,\"BY\":4.25}",
+      "pricesJson": "{\"RU\":172.5,\"US\":4.26,\"EU\":3.55,\"UK\":2.76,\"KZ\":845.0,\"BY\":4.89}",
       "prices": {
-        "RU": 150.0,
-        "US": 3.71,
-        "EU": 3.09,
-        "UK": 2.4,
-        "KZ": 737.8,
-        "BY": 4.25
+        "RU": 172.5,
+        "US": 4.26,
+        "EU": 3.55,
+        "UK": 2.76,
+        "KZ": 845.0,
+        "BY": 4.89
       }
     },
     {
       "id": "beans_white",
       "name": "Фасоль белая",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 160.0,
+      "avgPricePerKg": 184.0,
       "calories": 340.0,
       "protein": 22.0,
       "fat": 1.5,
@@ -8153,21 +8153,21 @@
       "nameEs": "Frijoles blancos",
       "nameDe": "Weiße Bohnen",
       "nameFr": "Haricots blancs",
-      "pricesJson": "{\"RU\":160.0,\"US\":3.96,\"EU\":3.3,\"UK\":2.56,\"KZ\":787.1,\"BY\":4.54}",
+      "pricesJson": "{\"RU\":184.0,\"US\":4.55,\"EU\":3.79,\"UK\":2.94,\"KZ\":901.0,\"BY\":5.21}",
       "prices": {
-        "RU": 160.0,
-        "US": 3.96,
-        "EU": 3.3,
-        "UK": 2.56,
-        "KZ": 787.1,
-        "BY": 4.54
+        "RU": 184.0,
+        "US": 4.55,
+        "EU": 3.79,
+        "UK": 2.94,
+        "KZ": 901.0,
+        "BY": 5.21
       }
     },
     {
       "id": "peas_dry",
       "name": "Горох сушёный",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 120.0,
+      "avgPricePerKg": 121.0,
       "calories": 340.0,
       "protein": 23.0,
       "fat": 1.6,
@@ -8206,14 +8206,14 @@
       "nameEs": "Guisantes secos",
       "nameDe": "Getrocknete Erbsen",
       "nameFr": "Pois secs",
-      "pricesJson": "{\"RU\":120.0,\"US\":2.97,\"EU\":2.47,\"UK\":1.92,\"KZ\":589.9,\"BY\":3.4}",
+      "pricesJson": "{\"RU\":121.0,\"US\":2.99,\"EU\":2.49,\"UK\":1.94,\"KZ\":593.0,\"BY\":3.43}",
       "prices": {
-        "RU": 120.0,
-        "US": 2.97,
-        "EU": 2.47,
-        "UK": 1.92,
-        "KZ": 589.9,
-        "BY": 3.4
+        "RU": 121.0,
+        "US": 2.99,
+        "EU": 2.49,
+        "UK": 1.94,
+        "KZ": 593.0,
+        "BY": 3.43
       }
     },
     {
@@ -8259,14 +8259,14 @@
       "nameEs": "Mezcla",
       "nameDe": "Maische",
       "nameFr": "Écraser",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1225.0,\"BY\":7.08}",
       "prices": {
         "RU": 250.0,
         "US": 6.18,
         "EU": 5.15,
         "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "KZ": 1225.0,
+        "BY": 7.08
       }
     },
     {
@@ -8312,21 +8312,21 @@
       "nameEs": "Soja",
       "nameDe": "Sojabohnen",
       "nameFr": "Soja",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1225.0,\"BY\":7.08}",
       "prices": {
         "RU": 250.0,
         "US": 6.18,
         "EU": 5.15,
         "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "KZ": 1225.0,
+        "BY": 7.08
       }
     },
     {
       "id": "oatmeal_instant",
       "name": "Овсянка быстрого приготовления",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 150.0,
+      "avgPricePerKg": 172.5,
       "calories": 380.0,
       "protein": 12.0,
       "fat": 7.0,
@@ -8365,21 +8365,21 @@
       "nameEs": "Avena instantánea",
       "nameDe": "Instant-Haferflocken",
       "nameFr": "Gruau instantané",
-      "pricesJson": "{\"RU\":150.0,\"US\":3.71,\"EU\":3.09,\"UK\":2.4,\"KZ\":737.8,\"BY\":4.25}",
+      "pricesJson": "{\"RU\":172.5,\"US\":4.26,\"EU\":3.55,\"UK\":2.76,\"KZ\":845.0,\"BY\":4.89}",
       "prices": {
-        "RU": 150.0,
-        "US": 3.71,
-        "EU": 3.09,
-        "UK": 2.4,
-        "KZ": 737.8,
-        "BY": 4.25
+        "RU": 172.5,
+        "US": 4.26,
+        "EU": 3.55,
+        "UK": 2.76,
+        "KZ": 845.0,
+        "BY": 4.89
       }
     },
     {
       "id": "corn_flakes",
       "name": "Кукурузные хлопья",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 120.0,
+      "avgPricePerKg": 138.0,
       "calories": 360.0,
       "protein": 7.0,
       "fat": 1.0,
@@ -8418,21 +8418,21 @@
       "nameEs": "Copos de maíz",
       "nameDe": "Cornflakes",
       "nameFr": "Corn flakes",
-      "pricesJson": "{\"RU\":120.0,\"US\":2.97,\"EU\":2.47,\"UK\":1.92,\"KZ\":589.9,\"BY\":3.4}",
+      "pricesJson": "{\"RU\":138.0,\"US\":3.41,\"EU\":2.84,\"UK\":2.21,\"KZ\":676.0,\"BY\":3.91}",
       "prices": {
-        "RU": 120.0,
-        "US": 2.97,
-        "EU": 2.47,
-        "UK": 1.92,
-        "KZ": 589.9,
-        "BY": 3.4
+        "RU": 138.0,
+        "US": 3.41,
+        "EU": 2.84,
+        "UK": 2.21,
+        "KZ": 676.0,
+        "BY": 3.91
       }
     },
     {
       "id": "amaranth",
       "name": "Амарант",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 345.0,
       "calories": 371.0,
       "protein": 14.0,
       "fat": 7.0,
@@ -8471,21 +8471,21 @@
       "nameEs": "Amaranto",
       "nameDe": "Amarant",
       "nameFr": "Amarante",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":345.0,\"US\":8.53,\"EU\":7.1,\"UK\":5.53,\"KZ\":1690.0,\"BY\":9.77}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 345.0,
+        "US": 8.53,
+        "EU": 7.1,
+        "UK": 5.53,
+        "KZ": 1690.0,
+        "BY": 9.77
       }
     },
     {
       "id": "spelt",
       "name": "Полба",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 180.0,
+      "avgPricePerKg": 207.0,
       "calories": 338.0,
       "protein": 15.0,
       "fat": 2.5,
@@ -8524,21 +8524,21 @@
       "nameEs": "Espelta",
       "nameDe": "Dinkel",
       "nameFr": "Épeautre",
-      "pricesJson": "{\"RU\":180.0,\"US\":4.45,\"EU\":3.71,\"UK\":2.88,\"KZ\":884.85,\"BY\":5.1}",
+      "pricesJson": "{\"RU\":207.0,\"US\":5.12,\"EU\":4.26,\"UK\":3.31,\"KZ\":1014.0,\"BY\":5.86}",
       "prices": {
-        "RU": 180.0,
-        "US": 4.45,
-        "EU": 3.71,
-        "UK": 2.88,
-        "KZ": 884.85,
-        "BY": 5.1
+        "RU": 207.0,
+        "US": 5.12,
+        "EU": 4.26,
+        "UK": 3.31,
+        "KZ": 1014.0,
+        "BY": 5.86
       }
     },
     {
       "id": "rye_flour",
       "name": "Мука ржаная",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 90.0,
+      "avgPricePerKg": 100.5,
       "calories": 350.0,
       "protein": 10.0,
       "fat": 2.0,
@@ -8577,21 +8577,21 @@
       "nameEs": "Harina de centeno",
       "nameDe": "Roggenmehl",
       "nameFr": "Farine de seigle",
-      "pricesJson": "{\"RU\":90.0,\"US\":2.23,\"EU\":1.85,\"UK\":1.44,\"KZ\":442.85,\"BY\":2.55}",
+      "pricesJson": "{\"RU\":100.5,\"US\":2.48,\"EU\":2.07,\"UK\":1.61,\"KZ\":492.0,\"BY\":2.85}",
       "prices": {
-        "RU": 90.0,
-        "US": 2.23,
-        "EU": 1.85,
-        "UK": 1.44,
-        "KZ": 442.85,
-        "BY": 2.55
+        "RU": 100.5,
+        "US": 2.48,
+        "EU": 2.07,
+        "UK": 1.61,
+        "KZ": 492.0,
+        "BY": 2.85
       }
     },
     {
       "id": "wheat_flour",
       "name": "Мука пшеничная",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 80.0,
+      "avgPricePerKg": 68.0,
       "calories": 342.0,
       "protein": 10.0,
       "fat": 1.0,
@@ -8630,21 +8630,21 @@
       "nameEs": "Harina de trigo",
       "nameDe": "Weizenmehl",
       "nameFr": "Farine de blé",
-      "pricesJson": "{\"RU\":80.0,\"US\":1.98,\"EU\":1.65,\"UK\":1.28,\"KZ\":393.55,\"BY\":2.27}",
+      "pricesJson": "{\"RU\":68.0,\"US\":1.68,\"EU\":1.4,\"UK\":1.09,\"KZ\":334.52,\"BY\":1.93}",
       "prices": {
-        "RU": 80.0,
-        "US": 1.98,
-        "EU": 1.65,
-        "UK": 1.28,
-        "KZ": 393.55,
-        "BY": 2.27
+        "RU": 68.0,
+        "US": 1.68,
+        "EU": 1.4,
+        "UK": 1.09,
+        "KZ": 334.52,
+        "BY": 1.93
       }
     },
     {
       "id": "oat_bran",
       "name": "Отруби овсяные",
       "category": "Крупы и бобовые",
-      "avgPricePerKg": 150.0,
+      "avgPricePerKg": 172.5,
       "calories": 246.0,
       "protein": 17.0,
       "fat": 7.0,
@@ -8683,21 +8683,21 @@
       "nameEs": "Salvado de avena",
       "nameDe": "Haferkleie",
       "nameFr": "Son d'avoine",
-      "pricesJson": "{\"RU\":150.0,\"US\":3.71,\"EU\":3.09,\"UK\":2.4,\"KZ\":737.8,\"BY\":4.25}",
+      "pricesJson": "{\"RU\":172.5,\"US\":4.26,\"EU\":3.55,\"UK\":2.76,\"KZ\":845.0,\"BY\":4.89}",
       "prices": {
-        "RU": 150.0,
-        "US": 3.71,
-        "EU": 3.09,
-        "UK": 2.4,
-        "KZ": 737.8,
-        "BY": 4.25
+        "RU": 172.5,
+        "US": 4.26,
+        "EU": 3.55,
+        "UK": 2.76,
+        "KZ": 845.0,
+        "BY": 4.89
       }
     },
     {
       "id": "bell_pepper_red",
       "name": "Перец красный",
       "category": "Овощи",
-      "avgPricePerKg": 350.0,
+      "avgPricePerKg": 297.5,
       "calories": 31.0,
       "protein": 1.0,
       "fat": 0.3,
@@ -8736,21 +8736,21 @@
       "nameEs": "Pimiento rojo",
       "nameDe": "Rote Paprika",
       "nameFr": "Poivron rouge",
-      "pricesJson": "{\"RU\":350.0,\"US\":8.65,\"EU\":7.21,\"UK\":5.61,\"KZ\":1721.25,\"BY\":9.92}",
+      "pricesJson": "{\"RU\":297.5,\"US\":7.36,\"EU\":6.13,\"UK\":4.77,\"KZ\":1463.06,\"BY\":8.43}",
       "prices": {
-        "RU": 350.0,
-        "US": 8.65,
-        "EU": 7.21,
-        "UK": 5.61,
-        "KZ": 1721.25,
-        "BY": 9.92
+        "RU": 297.5,
+        "US": 7.36,
+        "EU": 6.13,
+        "UK": 4.77,
+        "KZ": 1463.06,
+        "BY": 8.43
       }
     },
     {
       "id": "bell_pepper_green",
       "name": "Перец зелёный",
       "category": "Овощи",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 345.0,
       "calories": 20.0,
       "protein": 0.9,
       "fat": 0.2,
@@ -8789,21 +8789,21 @@
       "nameEs": "Pimiento verde",
       "nameDe": "Grüner Pfeffer",
       "nameFr": "Poivre vert",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":345.0,\"US\":8.53,\"EU\":7.1,\"UK\":5.53,\"KZ\":1690.0,\"BY\":9.77}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 345.0,
+        "US": 8.53,
+        "EU": 7.1,
+        "UK": 5.53,
+        "KZ": 1690.0,
+        "BY": 9.77
       }
     },
     {
       "id": "cabbage_red",
       "name": "Капуста краснокочанная",
       "category": "Овощи",
-      "avgPricePerKg": 80.0,
+      "avgPricePerKg": 92.0,
       "calories": 31.0,
       "protein": 1.4,
       "fat": 0.2,
@@ -8842,21 +8842,21 @@
       "nameEs": "Col lombarda",
       "nameDe": "Rotkohl",
       "nameFr": "Chou rouge",
-      "pricesJson": "{\"RU\":80.0,\"US\":1.98,\"EU\":1.65,\"UK\":1.28,\"KZ\":393.55,\"BY\":2.27}",
+      "pricesJson": "{\"RU\":92.0,\"US\":2.27,\"EU\":1.89,\"UK\":1.47,\"KZ\":451.0,\"BY\":2.61}",
       "prices": {
-        "RU": 80.0,
-        "US": 1.98,
-        "EU": 1.65,
-        "UK": 1.28,
-        "KZ": 393.55,
-        "BY": 2.27
+        "RU": 92.0,
+        "US": 2.27,
+        "EU": 1.89,
+        "UK": 1.47,
+        "KZ": 451.0,
+        "BY": 2.61
       }
     },
     {
       "id": "leek",
       "name": "Лук-порей",
       "category": "Овощи",
-      "avgPricePerKg": 150.0,
+      "avgPricePerKg": 172.5,
       "calories": 61.0,
       "protein": 1.5,
       "fat": 0.3,
@@ -8895,21 +8895,21 @@
       "nameEs": "Puerro",
       "nameDe": "Lauch",
       "nameFr": "Poireau",
-      "pricesJson": "{\"RU\":150.0,\"US\":3.71,\"EU\":3.09,\"UK\":2.4,\"KZ\":737.8,\"BY\":4.25}",
+      "pricesJson": "{\"RU\":172.5,\"US\":4.26,\"EU\":3.55,\"UK\":2.76,\"KZ\":845.0,\"BY\":4.89}",
       "prices": {
-        "RU": 150.0,
-        "US": 3.71,
-        "EU": 3.09,
-        "UK": 2.4,
-        "KZ": 737.8,
-        "BY": 4.25
+        "RU": 172.5,
+        "US": 4.26,
+        "EU": 3.55,
+        "UK": 2.76,
+        "KZ": 845.0,
+        "BY": 4.89
       }
     },
     {
       "id": "radish",
       "name": "Редис",
       "category": "Овощи",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 115.0,
       "calories": 16.0,
       "protein": 0.7,
       "fat": 0.1,
@@ -8948,21 +8948,21 @@
       "nameEs": "Rábano",
       "nameDe": "Rettich",
       "nameFr": "Radis",
-      "pricesJson": "{\"RU\":100.0,\"US\":2.47,\"EU\":2.06,\"UK\":1.6,\"KZ\":492.15,\"BY\":2.83}",
+      "pricesJson": "{\"RU\":115.0,\"US\":2.84,\"EU\":2.37,\"UK\":1.84,\"KZ\":563.0,\"BY\":3.25}",
       "prices": {
-        "RU": 100.0,
-        "US": 2.47,
-        "EU": 2.06,
-        "UK": 1.6,
-        "KZ": 492.15,
-        "BY": 2.83
+        "RU": 115.0,
+        "US": 2.84,
+        "EU": 2.37,
+        "UK": 1.84,
+        "KZ": 563.0,
+        "BY": 3.25
       }
     },
     {
       "id": "turnip",
       "name": "Репа",
       "category": "Овощи",
-      "avgPricePerKg": 80.0,
+      "avgPricePerKg": 92.0,
       "calories": 27.0,
       "protein": 0.9,
       "fat": 0.1,
@@ -9001,14 +9001,14 @@
       "nameEs": "Nabo",
       "nameDe": "Rübe",
       "nameFr": "Navet",
-      "pricesJson": "{\"RU\":80.0,\"US\":1.98,\"EU\":1.65,\"UK\":1.28,\"KZ\":393.55,\"BY\":2.27}",
+      "pricesJson": "{\"RU\":92.0,\"US\":2.27,\"EU\":1.89,\"UK\":1.47,\"KZ\":451.0,\"BY\":2.61}",
       "prices": {
-        "RU": 80.0,
-        "US": 1.98,
-        "EU": 1.65,
-        "UK": 1.28,
-        "KZ": 393.55,
-        "BY": 2.27
+        "RU": 92.0,
+        "US": 2.27,
+        "EU": 1.89,
+        "UK": 1.47,
+        "KZ": 451.0,
+        "BY": 2.61
       }
     },
     {
@@ -9054,13 +9054,13 @@
       "nameEs": "Raíz de apio",
       "nameDe": "Selleriewurzel",
       "nameFr": "Céleri-rave",
-      "pricesJson": "{\"RU\":150.0,\"US\":3.71,\"EU\":3.09,\"UK\":2.4,\"KZ\":737.8,\"BY\":4.25}",
+      "pricesJson": "{\"RU\":150.0,\"US\":3.71,\"EU\":3.09,\"UK\":2.4,\"KZ\":735.0,\"BY\":4.25}",
       "prices": {
         "RU": 150.0,
         "US": 3.71,
         "EU": 3.09,
         "UK": 2.4,
-        "KZ": 737.8,
+        "KZ": 735.0,
         "BY": 4.25
       }
     },
@@ -9107,21 +9107,21 @@
       "nameEs": "Espárragos",
       "nameDe": "Spargel",
       "nameFr": "Asperge",
-      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.54,\"UK\":14.42,\"KZ\":4425.95,\"BY\":25.51}",
+      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.53,\"UK\":14.42,\"KZ\":4408.0,\"BY\":25.49}",
       "prices": {
         "RU": 900.0,
         "US": 22.25,
-        "EU": 18.54,
+        "EU": 18.53,
         "UK": 14.42,
-        "KZ": 4425.95,
-        "BY": 25.51
+        "KZ": 4408.0,
+        "BY": 25.49
       }
     },
     {
       "id": "brussels_sprouts",
       "name": "Брюссельская капуста",
       "category": "Овощи",
-      "avgPricePerKg": 350.0,
+      "avgPricePerKg": 306.0,
       "calories": 43.0,
       "protein": 3.4,
       "fat": 0.3,
@@ -9160,21 +9160,21 @@
       "nameEs": "Coles de Bruselas",
       "nameDe": "Rosenkohl",
       "nameFr": "Choux de Bruxelles",
-      "pricesJson": "{\"RU\":350.0,\"US\":8.65,\"EU\":7.21,\"UK\":5.61,\"KZ\":1721.25,\"BY\":9.92}",
+      "pricesJson": "{\"RU\":306.0,\"US\":7.57,\"EU\":6.3,\"UK\":4.9,\"KZ\":1499.0,\"BY\":8.67}",
       "prices": {
-        "RU": 350.0,
-        "US": 8.65,
-        "EU": 7.21,
-        "UK": 5.61,
-        "KZ": 1721.25,
-        "BY": 9.92
+        "RU": 306.0,
+        "US": 7.57,
+        "EU": 6.3,
+        "UK": 4.9,
+        "KZ": 1499.0,
+        "BY": 8.67
       }
     },
     {
       "id": "artichoke",
       "name": "Артишок",
       "category": "Овощи",
-      "avgPricePerKg": 700.0,
+      "avgPricePerKg": 805.0,
       "calories": 47.0,
       "protein": 3.3,
       "fat": 0.2,
@@ -9213,21 +9213,21 @@
       "nameEs": "Alcachofa",
       "nameDe": "Artischocke",
       "nameFr": "Artichaut",
-      "pricesJson": "{\"RU\":700.0,\"US\":17.31,\"EU\":14.42,\"UK\":11.21,\"KZ\":3442.5,\"BY\":19.84}",
+      "pricesJson": "{\"RU\":805.0,\"US\":19.9,\"EU\":16.58,\"UK\":12.89,\"KZ\":3943.0,\"BY\":22.8}",
       "prices": {
-        "RU": 700.0,
-        "US": 17.31,
-        "EU": 14.42,
-        "UK": 11.21,
-        "KZ": 3442.5,
-        "BY": 19.84
+        "RU": 805.0,
+        "US": 19.9,
+        "EU": 16.58,
+        "UK": 12.89,
+        "KZ": 3943.0,
+        "BY": 22.8
       }
     },
     {
       "id": "pickled_cucumber",
       "name": "Огурец солёный",
       "category": "Овощи",
-      "avgPricePerKg": 180.0,
+      "avgPricePerKg": 207.0,
       "calories": 12.0,
       "protein": 0.6,
       "fat": 0.1,
@@ -9266,21 +9266,21 @@
       "nameEs": "Pepino encurtido",
       "nameDe": "Eingelegte Gurke",
       "nameFr": "Concombre mariné",
-      "pricesJson": "{\"RU\":180.0,\"US\":4.45,\"EU\":3.71,\"UK\":2.88,\"KZ\":884.85,\"BY\":5.1}",
+      "pricesJson": "{\"RU\":207.0,\"US\":5.12,\"EU\":4.26,\"UK\":3.31,\"KZ\":1014.0,\"BY\":5.86}",
       "prices": {
-        "RU": 180.0,
-        "US": 4.45,
-        "EU": 3.71,
-        "UK": 2.88,
-        "KZ": 884.85,
-        "BY": 5.1
+        "RU": 207.0,
+        "US": 5.12,
+        "EU": 4.26,
+        "UK": 3.31,
+        "KZ": 1014.0,
+        "BY": 5.86
       }
     },
     {
       "id": "sauerkraut",
       "name": "Капуста квашеная",
       "category": "Овощи",
-      "avgPricePerKg": 200.0,
+      "avgPricePerKg": 230.0,
       "calories": 19.0,
       "protein": 0.9,
       "fat": 0.1,
@@ -9319,21 +9319,21 @@
       "nameEs": "Chucrut",
       "nameDe": "Sauerkraut",
       "nameFr": "Choucroute",
-      "pricesJson": "{\"RU\":200.0,\"US\":4.94,\"EU\":4.12,\"UK\":3.2,\"KZ\":983.45,\"BY\":5.67}",
+      "pricesJson": "{\"RU\":230.0,\"US\":5.68,\"EU\":4.74,\"UK\":3.68,\"KZ\":1127.0,\"BY\":6.51}",
       "prices": {
-        "RU": 200.0,
-        "US": 4.94,
-        "EU": 4.12,
-        "UK": 3.2,
-        "KZ": 983.45,
-        "BY": 5.67
+        "RU": 230.0,
+        "US": 5.68,
+        "EU": 4.74,
+        "UK": 3.68,
+        "KZ": 1127.0,
+        "BY": 6.51
       }
     },
     {
       "id": "kohlrabi",
       "name": "Кольраби",
       "category": "Овощи",
-      "avgPricePerKg": 120.0,
+      "avgPricePerKg": 138.0,
       "calories": 27.0,
       "protein": 1.7,
       "fat": 0.1,
@@ -9372,14 +9372,14 @@
       "nameEs": "Colinabo",
       "nameDe": "Kohlrabi",
       "nameFr": "Chou-rave",
-      "pricesJson": "{\"RU\":120.0,\"US\":2.97,\"EU\":2.47,\"UK\":1.92,\"KZ\":589.9,\"BY\":3.4}",
+      "pricesJson": "{\"RU\":138.0,\"US\":3.41,\"EU\":2.84,\"UK\":2.21,\"KZ\":676.0,\"BY\":3.91}",
       "prices": {
-        "RU": 120.0,
-        "US": 2.97,
-        "EU": 2.47,
-        "UK": 1.92,
-        "KZ": 589.9,
-        "BY": 3.4
+        "RU": 138.0,
+        "US": 3.41,
+        "EU": 2.84,
+        "UK": 2.21,
+        "KZ": 676.0,
+        "BY": 3.91
       }
     },
     {
@@ -9425,14 +9425,14 @@
       "nameEs": "Hinojo",
       "nameDe": "Fenchel",
       "nameFr": "Fenouil",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1225.0,\"BY\":7.08}",
       "prices": {
         "RU": 250.0,
         "US": 6.18,
         "EU": 5.15,
         "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "KZ": 1225.0,
+        "BY": 7.08
       }
     },
     {
@@ -9478,21 +9478,21 @@
       "nameEs": "Okra",
       "nameDe": "Okra",
       "nameFr": "Gombo",
-      "pricesJson": "{\"RU\":600.0,\"US\":14.83,\"EU\":12.36,\"UK\":9.61,\"KZ\":2950.35,\"BY\":17.01}",
+      "pricesJson": "{\"RU\":600.0,\"US\":14.83,\"EU\":12.36,\"UK\":9.61,\"KZ\":2939.0,\"BY\":16.99}",
       "prices": {
         "RU": 600.0,
         "US": 14.83,
         "EU": 12.36,
         "UK": 9.61,
-        "KZ": 2950.35,
-        "BY": 17.01
+        "KZ": 2939.0,
+        "BY": 16.99
       }
     },
     {
       "id": "corn_canned",
       "name": "Кукуруза консервированная",
       "category": "Овощи",
-      "avgPricePerKg": 250.0,
+      "avgPricePerKg": 287.5,
       "calories": 90.0,
       "protein": 2.5,
       "fat": 1.0,
@@ -9531,21 +9531,21 @@
       "nameEs": "Maíz enlatado",
       "nameDe": "Mais in Dosen",
       "nameFr": "Maïs en conserve",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":287.5,\"US\":7.11,\"EU\":5.92,\"UK\":4.6,\"KZ\":1408.0,\"BY\":8.14}",
       "prices": {
-        "RU": 250.0,
-        "US": 6.18,
-        "EU": 5.15,
-        "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "RU": 287.5,
+        "US": 7.11,
+        "EU": 5.92,
+        "UK": 4.6,
+        "KZ": 1408.0,
+        "BY": 8.14
       }
     },
     {
       "id": "peas_canned",
       "name": "Горошек консервированный",
       "category": "Овощи",
-      "avgPricePerKg": 250.0,
+      "avgPricePerKg": 212.5,
       "calories": 75.0,
       "protein": 5.0,
       "fat": 0.5,
@@ -9584,21 +9584,21 @@
       "nameEs": "Guisantes enlatados",
       "nameDe": "Erbsen aus der Dose",
       "nameFr": "Pois en conserve",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":212.5,\"US\":5.25,\"EU\":4.38,\"UK\":3.4,\"KZ\":1044.73,\"BY\":6.03}",
       "prices": {
-        "RU": 250.0,
-        "US": 6.18,
-        "EU": 5.15,
-        "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "RU": 212.5,
+        "US": 5.25,
+        "EU": 4.38,
+        "UK": 3.4,
+        "KZ": 1044.73,
+        "BY": 6.03
       }
     },
     {
       "id": "tomato_canned",
       "name": "Томаты консервированные",
       "category": "Овощи",
-      "avgPricePerKg": 180.0,
+      "avgPricePerKg": 207.0,
       "calories": 32.0,
       "protein": 1.6,
       "fat": 0.3,
@@ -9637,21 +9637,21 @@
       "nameEs": "Tomates enlatados",
       "nameDe": "Tomaten aus der Dose",
       "nameFr": "Tomates en conserve",
-      "pricesJson": "{\"RU\":180.0,\"US\":4.45,\"EU\":3.71,\"UK\":2.88,\"KZ\":884.85,\"BY\":5.1}",
+      "pricesJson": "{\"RU\":207.0,\"US\":5.12,\"EU\":4.26,\"UK\":3.31,\"KZ\":1014.0,\"BY\":5.86}",
       "prices": {
-        "RU": 180.0,
-        "US": 4.45,
-        "EU": 3.71,
-        "UK": 2.88,
-        "KZ": 884.85,
-        "BY": 5.1
+        "RU": 207.0,
+        "US": 5.12,
+        "EU": 4.26,
+        "UK": 3.31,
+        "KZ": 1014.0,
+        "BY": 5.86
       }
     },
     {
       "id": "parsley",
       "name": "Петрушка",
       "category": "Зелень",
-      "avgPricePerKg": 600.0,
+      "avgPricePerKg": 690.0,
       "calories": 36.0,
       "protein": 3.0,
       "fat": 0.8,
@@ -9690,21 +9690,21 @@
       "nameEs": "Perejil",
       "nameDe": "Petersilie",
       "nameFr": "Persil",
-      "pricesJson": "{\"RU\":600.0,\"US\":14.83,\"EU\":12.36,\"UK\":9.61,\"KZ\":2950.35,\"BY\":17.01}",
+      "pricesJson": "{\"RU\":690.0,\"US\":17.05,\"EU\":14.21,\"UK\":11.05,\"KZ\":3380.0,\"BY\":19.54}",
       "prices": {
-        "RU": 600.0,
-        "US": 14.83,
-        "EU": 12.36,
-        "UK": 9.61,
-        "KZ": 2950.35,
-        "BY": 17.01
+        "RU": 690.0,
+        "US": 17.05,
+        "EU": 14.21,
+        "UK": 11.05,
+        "KZ": 3380.0,
+        "BY": 19.54
       }
     },
     {
       "id": "dill",
       "name": "Укроп",
       "category": "Зелень",
-      "avgPricePerKg": 550.0,
+      "avgPricePerKg": 632.5,
       "calories": 43.0,
       "protein": 3.5,
       "fat": 1.1,
@@ -9743,21 +9743,21 @@
       "nameEs": "Eneldo",
       "nameDe": "Dill",
       "nameFr": "Aneth",
-      "pricesJson": "{\"RU\":550.0,\"US\":13.6,\"EU\":11.33,\"UK\":8.81,\"KZ\":2704.7,\"BY\":15.59}",
+      "pricesJson": "{\"RU\":632.5,\"US\":15.64,\"EU\":13.02,\"UK\":10.13,\"KZ\":3098.0,\"BY\":17.91}",
       "prices": {
-        "RU": 550.0,
-        "US": 13.6,
-        "EU": 11.33,
-        "UK": 8.81,
-        "KZ": 2704.7,
-        "BY": 15.59
+        "RU": 632.5,
+        "US": 15.64,
+        "EU": 13.02,
+        "UK": 10.13,
+        "KZ": 3098.0,
+        "BY": 17.91
       }
     },
     {
       "id": "cilantro",
       "name": "Кинза",
       "category": "Зелень",
-      "avgPricePerKg": 500.0,
+      "avgPricePerKg": 575.0,
       "calories": 23.0,
       "protein": 2.1,
       "fat": 0.5,
@@ -9796,21 +9796,21 @@
       "nameEs": "Cilantro",
       "nameDe": "Koriander",
       "nameFr": "Coriandre",
-      "pricesJson": "{\"RU\":500.0,\"US\":12.36,\"EU\":10.3,\"UK\":8.01,\"KZ\":2459.05,\"BY\":14.17}",
+      "pricesJson": "{\"RU\":575.0,\"US\":14.21,\"EU\":11.84,\"UK\":9.21,\"KZ\":2816.0,\"BY\":16.29}",
       "prices": {
-        "RU": 500.0,
-        "US": 12.36,
-        "EU": 10.3,
-        "UK": 8.01,
-        "KZ": 2459.05,
-        "BY": 14.17
+        "RU": 575.0,
+        "US": 14.21,
+        "EU": 11.84,
+        "UK": 9.21,
+        "KZ": 2816.0,
+        "BY": 16.29
       }
     },
     {
       "id": "basil",
       "name": "Базилик",
       "category": "Зелень",
-      "avgPricePerKg": 1200.0,
+      "avgPricePerKg": 1144.85,
       "calories": 23.0,
       "protein": 3.2,
       "fat": 0.6,
@@ -9849,21 +9849,21 @@
       "nameEs": "Albahaca",
       "nameDe": "Basilikum",
       "nameFr": "Basilic",
-      "pricesJson": "{\"RU\":1200.0,\"US\":29.67,\"EU\":24.71,\"UK\":19.22,\"KZ\":5901.55,\"BY\":34.01}",
+      "pricesJson": "{\"RU\":1144.85,\"US\":28.31,\"EU\":23.57,\"UK\":18.34,\"KZ\":5608.0,\"BY\":32.42}",
       "prices": {
-        "RU": 1200.0,
-        "US": 29.67,
-        "EU": 24.71,
-        "UK": 19.22,
-        "KZ": 5901.55,
-        "BY": 34.01
+        "RU": 1144.85,
+        "US": 28.31,
+        "EU": 23.57,
+        "UK": 18.34,
+        "KZ": 5608.0,
+        "BY": 32.42
       }
     },
     {
       "id": "mint",
       "name": "Мята",
       "category": "Зелень",
-      "avgPricePerKg": 900.0,
+      "avgPricePerKg": 1035.0,
       "calories": 70.0,
       "protein": 3.8,
       "fat": 0.9,
@@ -9902,21 +9902,21 @@
       "nameEs": "Menta",
       "nameDe": "Minze",
       "nameFr": "Menthe",
-      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.54,\"UK\":14.42,\"KZ\":4425.95,\"BY\":25.51}",
+      "pricesJson": "{\"RU\":1035.0,\"US\":25.59,\"EU\":21.31,\"UK\":16.58,\"KZ\":5070.0,\"BY\":29.31}",
       "prices": {
-        "RU": 900.0,
-        "US": 22.25,
-        "EU": 18.54,
-        "UK": 14.42,
-        "KZ": 4425.95,
-        "BY": 25.51
+        "RU": 1035.0,
+        "US": 25.59,
+        "EU": 21.31,
+        "UK": 16.58,
+        "KZ": 5070.0,
+        "BY": 29.31
       }
     },
     {
       "id": "lettuce",
       "name": "Салат листовой",
       "category": "Зелень",
-      "avgPricePerKg": 250.0,
+      "avgPricePerKg": 287.5,
       "calories": 15.0,
       "protein": 1.4,
       "fat": 0.2,
@@ -9955,21 +9955,21 @@
       "nameEs": "Lechuga de hoja",
       "nameDe": "Blattsalat",
       "nameFr": "Laitue frisée",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":287.5,\"US\":7.11,\"EU\":5.92,\"UK\":4.6,\"KZ\":1408.0,\"BY\":8.14}",
       "prices": {
-        "RU": 250.0,
-        "US": 6.18,
-        "EU": 5.15,
-        "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "RU": 287.5,
+        "US": 7.11,
+        "EU": 5.92,
+        "UK": 4.6,
+        "KZ": 1408.0,
+        "BY": 8.14
       }
     },
     {
       "id": "green_onion",
       "name": "Лук зелёный",
       "category": "Зелень",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 345.0,
       "calories": 19.0,
       "protein": 1.8,
       "fat": 0.2,
@@ -10008,21 +10008,21 @@
       "nameEs": "Cebolla verde",
       "nameDe": "Grüne Zwiebel",
       "nameFr": "Oignon vert",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":345.0,\"US\":8.53,\"EU\":7.1,\"UK\":5.53,\"KZ\":1690.0,\"BY\":9.77}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 345.0,
+        "US": 8.53,
+        "EU": 7.1,
+        "UK": 5.53,
+        "KZ": 1690.0,
+        "BY": 9.77
       }
     },
     {
       "id": "rosemary",
       "name": "Розмарин",
       "category": "Зелень",
-      "avgPricePerKg": 1500.0,
+      "avgPricePerKg": 1275.0,
       "calories": 131.0,
       "protein": 3.3,
       "fat": 5.9,
@@ -10061,21 +10061,21 @@
       "nameEs": "Romero",
       "nameDe": "Rosmarin",
       "nameFr": "Romarin",
-      "pricesJson": "{\"RU\":1500.0,\"US\":37.09,\"EU\":30.89,\"UK\":24.03,\"KZ\":7377.15,\"BY\":42.52}",
+      "pricesJson": "{\"RU\":1275.0,\"US\":31.53,\"EU\":26.26,\"UK\":20.43,\"KZ\":6270.58,\"BY\":36.14}",
       "prices": {
-        "RU": 1500.0,
-        "US": 37.09,
-        "EU": 30.89,
-        "UK": 24.03,
-        "KZ": 7377.15,
-        "BY": 42.52
+        "RU": 1275.0,
+        "US": 31.53,
+        "EU": 26.26,
+        "UK": 20.43,
+        "KZ": 6270.58,
+        "BY": 36.14
       }
     },
     {
       "id": "thyme",
       "name": "Тимьян",
       "category": "Зелень",
-      "avgPricePerKg": 1600.0,
+      "avgPricePerKg": 1840.0,
       "calories": 101.0,
       "protein": 5.6,
       "fat": 1.7,
@@ -10114,21 +10114,21 @@
       "nameEs": "Tomillo",
       "nameDe": "Thymian",
       "nameFr": "Thym",
-      "pricesJson": "{\"RU\":1600.0,\"US\":39.56,\"EU\":32.95,\"UK\":25.63,\"KZ\":7868.45,\"BY\":45.35}",
+      "pricesJson": "{\"RU\":1840.0,\"US\":45.49,\"EU\":37.89,\"UK\":29.47,\"KZ\":9013.0,\"BY\":52.11}",
       "prices": {
-        "RU": 1600.0,
-        "US": 39.56,
-        "EU": 32.95,
-        "UK": 25.63,
-        "KZ": 7868.45,
-        "BY": 45.35
+        "RU": 1840.0,
+        "US": 45.49,
+        "EU": 37.89,
+        "UK": 29.47,
+        "KZ": 9013.0,
+        "BY": 52.11
       }
     },
     {
       "id": "mandarin",
       "name": "Мандарин",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 200.0,
+      "avgPricePerKg": 203.81,
       "calories": 53.0,
       "protein": 0.8,
       "fat": 0.3,
@@ -10167,21 +10167,21 @@
       "nameEs": "Mandarín",
       "nameDe": "Mandarin",
       "nameFr": "Mandarin",
-      "pricesJson": "{\"RU\":200.0,\"US\":4.94,\"EU\":4.12,\"UK\":3.2,\"KZ\":983.45,\"BY\":5.67}",
+      "pricesJson": "{\"RU\":203.81,\"US\":5.04,\"EU\":4.2,\"UK\":3.26,\"KZ\":998.0,\"BY\":5.77}",
       "prices": {
-        "RU": 200.0,
-        "US": 4.94,
-        "EU": 4.12,
-        "UK": 3.2,
-        "KZ": 983.45,
-        "BY": 5.67
+        "RU": 203.81,
+        "US": 5.04,
+        "EU": 4.2,
+        "UK": 3.26,
+        "KZ": 998.0,
+        "BY": 5.77
       }
     },
     {
       "id": "grapefruit",
       "name": "Грейпфрут",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 220.0,
+      "avgPricePerKg": 253.0,
       "calories": 42.0,
       "protein": 0.8,
       "fat": 0.1,
@@ -10220,21 +10220,21 @@
       "nameEs": "Pomelo",
       "nameDe": "Grapefruit",
       "nameFr": "Pamplemousse",
-      "pricesJson": "{\"RU\":220.0,\"US\":5.44,\"EU\":4.53,\"UK\":3.52,\"KZ\":1082.05,\"BY\":6.24}",
+      "pricesJson": "{\"RU\":253.0,\"US\":6.26,\"EU\":5.21,\"UK\":4.05,\"KZ\":1239.0,\"BY\":7.17}",
       "prices": {
-        "RU": 220.0,
-        "US": 5.44,
-        "EU": 4.53,
-        "UK": 3.52,
-        "KZ": 1082.05,
-        "BY": 6.24
+        "RU": 253.0,
+        "US": 6.26,
+        "EU": 5.21,
+        "UK": 4.05,
+        "KZ": 1239.0,
+        "BY": 7.17
       }
     },
     {
       "id": "pear",
       "name": "Груша",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 200.0,
+      "avgPricePerKg": 230.0,
       "calories": 57.0,
       "protein": 0.4,
       "fat": 0.1,
@@ -10273,21 +10273,21 @@
       "nameEs": "Pera",
       "nameDe": "Birne",
       "nameFr": "Poire",
-      "pricesJson": "{\"RU\":200.0,\"US\":4.94,\"EU\":4.12,\"UK\":3.2,\"KZ\":983.45,\"BY\":5.67}",
+      "pricesJson": "{\"RU\":230.0,\"US\":5.68,\"EU\":4.74,\"UK\":3.68,\"KZ\":1127.0,\"BY\":6.51}",
       "prices": {
-        "RU": 200.0,
-        "US": 4.94,
-        "EU": 4.12,
-        "UK": 3.2,
-        "KZ": 983.45,
-        "BY": 5.67
+        "RU": 230.0,
+        "US": 5.68,
+        "EU": 4.74,
+        "UK": 3.68,
+        "KZ": 1127.0,
+        "BY": 6.51
       }
     },
     {
       "id": "peach",
       "name": "Персик",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 250.0,
+      "avgPricePerKg": 287.5,
       "calories": 45.0,
       "protein": 0.9,
       "fat": 0.3,
@@ -10326,21 +10326,21 @@
       "nameEs": "Durazno",
       "nameDe": "Pfirsich",
       "nameFr": "Pêche",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":287.5,\"US\":7.11,\"EU\":5.92,\"UK\":4.6,\"KZ\":1408.0,\"BY\":8.14}",
       "prices": {
-        "RU": 250.0,
-        "US": 6.18,
-        "EU": 5.15,
-        "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "RU": 287.5,
+        "US": 7.11,
+        "EU": 5.92,
+        "UK": 4.6,
+        "KZ": 1408.0,
+        "BY": 8.14
       }
     },
     {
       "id": "apricot",
       "name": "Абрикос",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 345.0,
       "calories": 44.0,
       "protein": 1.4,
       "fat": 0.3,
@@ -10379,21 +10379,21 @@
       "nameEs": "Albaricoque",
       "nameDe": "Aprikose",
       "nameFr": "Abricot",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":345.0,\"US\":8.53,\"EU\":7.1,\"UK\":5.53,\"KZ\":1690.0,\"BY\":9.77}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 345.0,
+        "US": 8.53,
+        "EU": 7.1,
+        "UK": 5.53,
+        "KZ": 1690.0,
+        "BY": 9.77
       }
     },
     {
       "id": "plum",
       "name": "Слива",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 250.0,
+      "avgPricePerKg": 287.5,
       "calories": 49.0,
       "protein": 0.8,
       "fat": 0.3,
@@ -10432,21 +10432,21 @@
       "nameEs": "Ciruela",
       "nameDe": "Pflaume",
       "nameFr": "Prune",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":287.5,\"US\":7.11,\"EU\":5.92,\"UK\":4.6,\"KZ\":1408.0,\"BY\":8.14}",
       "prices": {
-        "RU": 250.0,
-        "US": 6.18,
-        "EU": 5.15,
-        "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "RU": 287.5,
+        "US": 7.11,
+        "EU": 5.92,
+        "UK": 4.6,
+        "KZ": 1408.0,
+        "BY": 8.14
       }
     },
     {
       "id": "cherry",
       "name": "Вишня",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 400.0,
+      "avgPricePerKg": 460.0,
       "calories": 52.0,
       "protein": 1.0,
       "fat": 0.2,
@@ -10485,21 +10485,21 @@
       "nameEs": "Cereza",
       "nameDe": "Kirsche",
       "nameFr": "Cerise",
-      "pricesJson": "{\"RU\":400.0,\"US\":9.89,\"EU\":8.24,\"UK\":6.41,\"KZ\":1966.9,\"BY\":11.34}",
+      "pricesJson": "{\"RU\":460.0,\"US\":11.37,\"EU\":9.47,\"UK\":7.37,\"KZ\":2253.0,\"BY\":13.03}",
       "prices": {
-        "RU": 400.0,
-        "US": 9.89,
-        "EU": 8.24,
-        "UK": 6.41,
-        "KZ": 1966.9,
-        "BY": 11.34
+        "RU": 460.0,
+        "US": 11.37,
+        "EU": 9.47,
+        "UK": 7.37,
+        "KZ": 2253.0,
+        "BY": 13.03
       }
     },
     {
       "id": "grapes",
       "name": "Виноград",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 286.12,
       "calories": 69.0,
       "protein": 0.7,
       "fat": 0.2,
@@ -10538,21 +10538,21 @@
       "nameEs": "Uva",
       "nameDe": "Traube",
       "nameFr": "Raisin",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":286.12,\"US\":7.07,\"EU\":5.89,\"UK\":4.58,\"KZ\":1401.0,\"BY\":8.1}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 286.12,
+        "US": 7.07,
+        "EU": 5.89,
+        "UK": 4.58,
+        "KZ": 1401.0,
+        "BY": 8.1
       }
     },
     {
       "id": "watermelon",
       "name": "Арбуз",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 60.0,
+      "avgPricePerKg": 69.0,
       "calories": 30.0,
       "protein": 0.6,
       "fat": 0.2,
@@ -10591,21 +10591,21 @@
       "nameEs": "Sandía",
       "nameDe": "Wassermelone",
       "nameFr": "Pastèque",
-      "pricesJson": "{\"RU\":60.0,\"US\":1.48,\"EU\":1.24,\"UK\":0.96,\"KZ\":294.95,\"BY\":1.7}",
+      "pricesJson": "{\"RU\":69.0,\"US\":1.7,\"EU\":1.42,\"UK\":1.1,\"KZ\":338.0,\"BY\":1.95}",
       "prices": {
-        "RU": 60.0,
-        "US": 1.48,
-        "EU": 1.24,
-        "UK": 0.96,
-        "KZ": 294.95,
-        "BY": 1.7
+        "RU": 69.0,
+        "US": 1.7,
+        "EU": 1.42,
+        "UK": 1.1,
+        "KZ": 338.0,
+        "BY": 1.95
       }
     },
     {
       "id": "melon",
       "name": "Дыня",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 120.0,
+      "avgPricePerKg": 138.0,
       "calories": 33.0,
       "protein": 0.8,
       "fat": 0.2,
@@ -10644,21 +10644,21 @@
       "nameEs": "Melón",
       "nameDe": "Melone",
       "nameFr": "Melon",
-      "pricesJson": "{\"RU\":120.0,\"US\":2.97,\"EU\":2.47,\"UK\":1.92,\"KZ\":589.9,\"BY\":3.4}",
+      "pricesJson": "{\"RU\":138.0,\"US\":3.41,\"EU\":2.84,\"UK\":2.21,\"KZ\":676.0,\"BY\":3.91}",
       "prices": {
-        "RU": 120.0,
-        "US": 2.97,
-        "EU": 2.47,
-        "UK": 1.92,
-        "KZ": 589.9,
-        "BY": 3.4
+        "RU": 138.0,
+        "US": 3.41,
+        "EU": 2.84,
+        "UK": 2.21,
+        "KZ": 676.0,
+        "BY": 3.91
       }
     },
     {
       "id": "pineapple",
       "name": "Ананас",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 250.0,
+      "avgPricePerKg": 287.5,
       "calories": 50.0,
       "protein": 0.5,
       "fat": 0.1,
@@ -10697,21 +10697,21 @@
       "nameEs": "Piña",
       "nameDe": "Ananas",
       "nameFr": "Ananas",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":287.5,\"US\":7.11,\"EU\":5.92,\"UK\":4.6,\"KZ\":1408.0,\"BY\":8.14}",
       "prices": {
-        "RU": 250.0,
-        "US": 6.18,
-        "EU": 5.15,
-        "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "RU": 287.5,
+        "US": 7.11,
+        "EU": 5.92,
+        "UK": 4.6,
+        "KZ": 1408.0,
+        "BY": 8.14
       }
     },
     {
       "id": "kiwi",
       "name": "Киви",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 323.75,
       "calories": 61.0,
       "protein": 1.1,
       "fat": 0.5,
@@ -10750,21 +10750,21 @@
       "nameEs": "Kiwi",
       "nameDe": "Kiwi",
       "nameFr": "Kiwi",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":323.75,\"US\":8.0,\"EU\":6.67,\"UK\":5.19,\"KZ\":1586.0,\"BY\":9.17}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 323.75,
+        "US": 8.0,
+        "EU": 6.67,
+        "UK": 5.19,
+        "KZ": 1586.0,
+        "BY": 9.17
       }
     },
     {
       "id": "mango",
       "name": "Манго",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 400.0,
+      "avgPricePerKg": 340.0,
       "calories": 60.0,
       "protein": 0.8,
       "fat": 0.4,
@@ -10803,21 +10803,21 @@
       "nameEs": "Mango",
       "nameDe": "Mango",
       "nameFr": "Mangue",
-      "pricesJson": "{\"RU\":400.0,\"US\":9.89,\"EU\":8.24,\"UK\":6.41,\"KZ\":1966.9,\"BY\":11.34}",
+      "pricesJson": "{\"RU\":340.0,\"US\":8.41,\"EU\":7.0,\"UK\":5.45,\"KZ\":1671.87,\"BY\":9.64}",
       "prices": {
-        "RU": 400.0,
-        "US": 9.89,
-        "EU": 8.24,
-        "UK": 6.41,
-        "KZ": 1966.9,
-        "BY": 11.34
+        "RU": 340.0,
+        "US": 8.41,
+        "EU": 7.0,
+        "UK": 5.45,
+        "KZ": 1671.87,
+        "BY": 9.64
       }
     },
     {
       "id": "pomegranate",
       "name": "Гранат",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 450.0,
+      "avgPricePerKg": 382.5,
       "calories": 83.0,
       "protein": 1.7,
       "fat": 1.2,
@@ -10856,21 +10856,21 @@
       "nameEs": "Granada",
       "nameDe": "Granatapfel",
       "nameFr": "Grenade",
-      "pricesJson": "{\"RU\":450.0,\"US\":11.13,\"EU\":9.27,\"UK\":7.21,\"KZ\":2213.4,\"BY\":12.75}",
+      "pricesJson": "{\"RU\":382.5,\"US\":9.46,\"EU\":7.88,\"UK\":6.13,\"KZ\":1881.39,\"BY\":10.84}",
       "prices": {
-        "RU": 450.0,
-        "US": 11.13,
-        "EU": 9.27,
-        "UK": 7.21,
-        "KZ": 2213.4,
-        "BY": 12.75
+        "RU": 382.5,
+        "US": 9.46,
+        "EU": 7.88,
+        "UK": 6.13,
+        "KZ": 1881.39,
+        "BY": 10.84
       }
     },
     {
       "id": "persimmon",
       "name": "Хурма",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 350.0,
+      "avgPricePerKg": 297.5,
       "calories": 70.0,
       "protein": 0.6,
       "fat": 0.2,
@@ -10909,21 +10909,21 @@
       "nameEs": "Caqui",
       "nameDe": "Persimmon",
       "nameFr": "Kaki",
-      "pricesJson": "{\"RU\":350.0,\"US\":8.65,\"EU\":7.21,\"UK\":5.61,\"KZ\":1721.25,\"BY\":9.92}",
+      "pricesJson": "{\"RU\":297.5,\"US\":7.36,\"EU\":6.13,\"UK\":4.77,\"KZ\":1463.06,\"BY\":8.43}",
       "prices": {
-        "RU": 350.0,
-        "US": 8.65,
-        "EU": 7.21,
-        "UK": 5.61,
-        "KZ": 1721.25,
-        "BY": 9.92
+        "RU": 297.5,
+        "US": 7.36,
+        "EU": 6.13,
+        "UK": 4.77,
+        "KZ": 1463.06,
+        "BY": 8.43
       }
     },
     {
       "id": "cranberry",
       "name": "Клюква",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 700.0,
+      "avgPricePerKg": 595.0,
       "calories": 46.0,
       "protein": 0.4,
       "fat": 0.1,
@@ -10962,21 +10962,21 @@
       "nameEs": "Arándano",
       "nameDe": "Preiselbeere",
       "nameFr": "Canneberge",
-      "pricesJson": "{\"RU\":700.0,\"US\":17.31,\"EU\":14.42,\"UK\":11.21,\"KZ\":3442.5,\"BY\":19.84}",
+      "pricesJson": "{\"RU\":595.0,\"US\":14.71,\"EU\":12.26,\"UK\":9.53,\"KZ\":2926.12,\"BY\":16.86}",
       "prices": {
-        "RU": 700.0,
-        "US": 17.31,
-        "EU": 14.42,
-        "UK": 11.21,
-        "KZ": 3442.5,
-        "BY": 19.84
+        "RU": 595.0,
+        "US": 14.71,
+        "EU": 12.26,
+        "UK": 9.53,
+        "KZ": 2926.12,
+        "BY": 16.86
       }
     },
     {
       "id": "currant_black",
       "name": "Смородина чёрная",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 600.0,
+      "avgPricePerKg": 510.0,
       "calories": 63.0,
       "protein": 1.0,
       "fat": 0.4,
@@ -11015,21 +11015,21 @@
       "nameEs": "Grosella negra",
       "nameDe": "Schwarze Johannisbeere",
       "nameFr": "Cassis",
-      "pricesJson": "{\"RU\":600.0,\"US\":14.83,\"EU\":12.36,\"UK\":9.61,\"KZ\":2950.35,\"BY\":17.01}",
+      "pricesJson": "{\"RU\":510.0,\"US\":12.61,\"EU\":10.51,\"UK\":8.17,\"KZ\":2507.8,\"BY\":14.46}",
       "prices": {
-        "RU": 600.0,
-        "US": 14.83,
-        "EU": 12.36,
-        "UK": 9.61,
-        "KZ": 2950.35,
-        "BY": 17.01
+        "RU": 510.0,
+        "US": 12.61,
+        "EU": 10.51,
+        "UK": 8.17,
+        "KZ": 2507.8,
+        "BY": 14.46
       }
     },
     {
       "id": "currant_red",
       "name": "Смородина красная",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 500.0,
+      "avgPricePerKg": 425.0,
       "calories": 56.0,
       "protein": 1.4,
       "fat": 0.2,
@@ -11068,21 +11068,21 @@
       "nameEs": "Grosella roja",
       "nameDe": "Rote Johannisbeere",
       "nameFr": "Groseille rouge",
-      "pricesJson": "{\"RU\":500.0,\"US\":12.36,\"EU\":10.3,\"UK\":8.01,\"KZ\":2459.05,\"BY\":14.17}",
+      "pricesJson": "{\"RU\":425.0,\"US\":10.51,\"EU\":8.76,\"UK\":6.81,\"KZ\":2090.19,\"BY\":12.04}",
       "prices": {
-        "RU": 500.0,
-        "US": 12.36,
-        "EU": 10.3,
-        "UK": 8.01,
-        "KZ": 2459.05,
-        "BY": 14.17
+        "RU": 425.0,
+        "US": 10.51,
+        "EU": 8.76,
+        "UK": 6.81,
+        "KZ": 2090.19,
+        "BY": 12.04
       }
     },
     {
       "id": "gooseberry",
       "name": "Крыжовник",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 550.0,
+      "avgPricePerKg": 467.5,
       "calories": 44.0,
       "protein": 0.7,
       "fat": 0.6,
@@ -11121,21 +11121,21 @@
       "nameEs": "Grosella",
       "nameDe": "Stachelbeere",
       "nameFr": "Groseille",
-      "pricesJson": "{\"RU\":550.0,\"US\":13.6,\"EU\":11.33,\"UK\":8.81,\"KZ\":2704.7,\"BY\":15.59}",
+      "pricesJson": "{\"RU\":467.5,\"US\":11.56,\"EU\":9.63,\"UK\":7.49,\"KZ\":2298.99,\"BY\":13.25}",
       "prices": {
-        "RU": 550.0,
-        "US": 13.6,
-        "EU": 11.33,
-        "UK": 8.81,
-        "KZ": 2704.7,
-        "BY": 15.59
+        "RU": 467.5,
+        "US": 11.56,
+        "EU": 9.63,
+        "UK": 7.49,
+        "KZ": 2298.99,
+        "BY": 13.25
       }
     },
     {
       "id": "sea_buckthorn",
       "name": "Облепиха",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 680.0,
       "calories": 82.0,
       "protein": 0.9,
       "fat": 5.4,
@@ -11174,21 +11174,21 @@
       "nameEs": "Espino amarillo",
       "nameDe": "Sanddorn",
       "nameFr": "L'argousier",
-      "pricesJson": "{\"RU\":800.0,\"US\":19.78,\"EU\":16.48,\"UK\":12.81,\"KZ\":3934.65,\"BY\":22.68}",
+      "pricesJson": "{\"RU\":680.0,\"US\":16.81,\"EU\":14.01,\"UK\":10.89,\"KZ\":3344.45,\"BY\":19.28}",
       "prices": {
-        "RU": 800.0,
-        "US": 19.78,
-        "EU": 16.48,
-        "UK": 12.81,
-        "KZ": 3934.65,
-        "BY": 22.68
+        "RU": 680.0,
+        "US": 16.81,
+        "EU": 14.01,
+        "UK": 10.89,
+        "KZ": 3344.45,
+        "BY": 19.28
       }
     },
     {
       "id": "raisins",
       "name": "Изюм",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 400.0,
+      "avgPricePerKg": 460.0,
       "calories": 300.0,
       "protein": 3.0,
       "fat": 0.5,
@@ -11227,21 +11227,21 @@
       "nameEs": "Pasa",
       "nameDe": "Rosine",
       "nameFr": "Raisin",
-      "pricesJson": "{\"RU\":400.0,\"US\":9.89,\"EU\":8.24,\"UK\":6.41,\"KZ\":1966.9,\"BY\":11.34}",
+      "pricesJson": "{\"RU\":460.0,\"US\":11.37,\"EU\":9.47,\"UK\":7.37,\"KZ\":2253.0,\"BY\":13.03}",
       "prices": {
-        "RU": 400.0,
-        "US": 9.89,
-        "EU": 8.24,
-        "UK": 6.41,
-        "KZ": 1966.9,
-        "BY": 11.34
+        "RU": 460.0,
+        "US": 11.37,
+        "EU": 9.47,
+        "UK": 7.37,
+        "KZ": 2253.0,
+        "BY": 13.03
       }
     },
     {
       "id": "dates",
       "name": "Финики",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 500.0,
+      "avgPricePerKg": 575.0,
       "calories": 282.0,
       "protein": 2.5,
       "fat": 0.4,
@@ -11280,21 +11280,21 @@
       "nameEs": "Fechas",
       "nameDe": "Termine",
       "nameFr": "Dates",
-      "pricesJson": "{\"RU\":500.0,\"US\":12.36,\"EU\":10.3,\"UK\":8.01,\"KZ\":2459.05,\"BY\":14.17}",
+      "pricesJson": "{\"RU\":575.0,\"US\":14.21,\"EU\":11.84,\"UK\":9.21,\"KZ\":2816.0,\"BY\":16.29}",
       "prices": {
-        "RU": 500.0,
-        "US": 12.36,
-        "EU": 10.3,
-        "UK": 8.01,
-        "KZ": 2459.05,
-        "BY": 14.17
+        "RU": 575.0,
+        "US": 14.21,
+        "EU": 11.84,
+        "UK": 9.21,
+        "KZ": 2816.0,
+        "BY": 16.29
       }
     },
     {
       "id": "prunes",
       "name": "Чернослив",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 450.0,
+      "avgPricePerKg": 517.5,
       "calories": 240.0,
       "protein": 2.2,
       "fat": 0.4,
@@ -11333,21 +11333,21 @@
       "nameEs": "Ciruelas pasas",
       "nameDe": "Pflaumen",
       "nameFr": "Pruneaux",
-      "pricesJson": "{\"RU\":450.0,\"US\":11.13,\"EU\":9.27,\"UK\":7.21,\"KZ\":2213.4,\"BY\":12.75}",
+      "pricesJson": "{\"RU\":517.5,\"US\":12.79,\"EU\":10.66,\"UK\":8.29,\"KZ\":2535.0,\"BY\":14.66}",
       "prices": {
-        "RU": 450.0,
-        "US": 11.13,
-        "EU": 9.27,
-        "UK": 7.21,
-        "KZ": 2213.4,
-        "BY": 12.75
+        "RU": 517.5,
+        "US": 12.79,
+        "EU": 10.66,
+        "UK": 8.29,
+        "KZ": 2535.0,
+        "BY": 14.66
       }
     },
     {
       "id": "nectarine",
       "name": "Нектарин",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 345.0,
       "calories": 48.0,
       "protein": 1.1,
       "fat": 0.3,
@@ -11386,21 +11386,21 @@
       "nameEs": "Nectarina",
       "nameDe": "Nektarine",
       "nameFr": "Nectarine",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":345.0,\"US\":8.53,\"EU\":7.1,\"UK\":5.53,\"KZ\":1690.0,\"BY\":9.77}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 345.0,
+        "US": 8.53,
+        "EU": 7.1,
+        "UK": 5.53,
+        "KZ": 1690.0,
+        "BY": 9.77
       }
     },
     {
       "id": "fig",
       "name": "Инжир",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 900.0,
+      "avgPricePerKg": 975.0,
       "calories": 74.0,
       "protein": 0.8,
       "fat": 0.3,
@@ -11439,14 +11439,14 @@
       "nameEs": "Higos",
       "nameDe": "Feigen",
       "nameFr": "Figues",
-      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.54,\"UK\":14.42,\"KZ\":4425.95,\"BY\":25.51}",
+      "pricesJson": "{\"RU\":975.0,\"US\":24.11,\"EU\":20.08,\"UK\":15.62,\"KZ\":4776.0,\"BY\":27.61}",
       "prices": {
-        "RU": 900.0,
-        "US": 22.25,
-        "EU": 18.54,
-        "UK": 14.42,
-        "KZ": 4425.95,
-        "BY": 25.51
+        "RU": 975.0,
+        "US": 24.11,
+        "EU": 20.08,
+        "UK": 15.62,
+        "KZ": 4776.0,
+        "BY": 27.61
       }
     },
     {
