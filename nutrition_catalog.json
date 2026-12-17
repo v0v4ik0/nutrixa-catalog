@@ -11453,7 +11453,7 @@
       "id": "hazelnut",
       "name": "Фундук",
       "category": "Орехи и семена",
-      "avgPricePerKg": 1400.0,
+      "avgPricePerKg": 1610.0,
       "calories": 628.0,
       "protein": 15.0,
       "fat": 61.0,
@@ -11492,21 +11492,21 @@
       "nameEs": "Avellana",
       "nameDe": "Haselnuss",
       "nameFr": "Noisette",
-      "pricesJson": "{\"RU\":1400.0,\"US\":34.61,\"EU\":28.83,\"UK\":22.42,\"KZ\":6885.0,\"BY\":39.68}",
+      "pricesJson": "{\"RU\":1610.0,\"US\":39.8,\"EU\":33.15,\"UK\":25.78,\"KZ\":7886.0,\"BY\":45.6}",
       "prices": {
-        "RU": 1400.0,
-        "US": 34.61,
-        "EU": 28.83,
-        "UK": 22.42,
-        "KZ": 6885.0,
-        "BY": 39.68
+        "RU": 1610.0,
+        "US": 39.8,
+        "EU": 33.15,
+        "UK": 25.78,
+        "KZ": 7886.0,
+        "BY": 45.6
       }
     },
     {
       "id": "cashew",
       "name": "Кешью",
       "category": "Орехи и семена",
-      "avgPricePerKg": 1100.0,
+      "avgPricePerKg": 1265.0,
       "calories": 553.0,
       "protein": 18.0,
       "fat": 44.0,
@@ -11545,21 +11545,21 @@
       "nameEs": "Anacardo",
       "nameDe": "Cashew",
       "nameFr": "Anacardier",
-      "pricesJson": "{\"RU\":1100.0,\"US\":27.2,\"EU\":22.66,\"UK\":17.62,\"KZ\":5409.4,\"BY\":31.18}",
+      "pricesJson": "{\"RU\":1265.0,\"US\":31.28,\"EU\":26.05,\"UK\":20.26,\"KZ\":6196.0,\"BY\":35.83}",
       "prices": {
-        "RU": 1100.0,
-        "US": 27.2,
-        "EU": 22.66,
-        "UK": 17.62,
-        "KZ": 5409.4,
-        "BY": 31.18
+        "RU": 1265.0,
+        "US": 31.28,
+        "EU": 26.05,
+        "UK": 20.26,
+        "KZ": 6196.0,
+        "BY": 35.83
       }
     },
     {
       "id": "pistachio",
       "name": "Фисташки",
       "category": "Орехи и семена",
-      "avgPricePerKg": 1600.0,
+      "avgPricePerKg": 1840.0,
       "calories": 560.0,
       "protein": 20.0,
       "fat": 45.0,
@@ -11598,21 +11598,21 @@
       "nameEs": "Pistachos",
       "nameDe": "Pistazien",
       "nameFr": "Pistaches",
-      "pricesJson": "{\"RU\":1600.0,\"US\":39.56,\"EU\":32.95,\"UK\":25.63,\"KZ\":7868.45,\"BY\":45.35}",
+      "pricesJson": "{\"RU\":1840.0,\"US\":45.49,\"EU\":37.89,\"UK\":29.47,\"KZ\":9013.0,\"BY\":52.11}",
       "prices": {
-        "RU": 1600.0,
-        "US": 39.56,
-        "EU": 32.95,
-        "UK": 25.63,
-        "KZ": 7868.45,
-        "BY": 45.35
+        "RU": 1840.0,
+        "US": 45.49,
+        "EU": 37.89,
+        "UK": 29.47,
+        "KZ": 9013.0,
+        "BY": 52.11
       }
     },
     {
       "id": "pecan",
       "name": "Пекан",
       "category": "Орехи и семена",
-      "avgPricePerKg": 1800.0,
+      "avgPricePerKg": 2070.0,
       "calories": 691.0,
       "protein": 9.0,
       "fat": 72.0,
@@ -11651,21 +11651,21 @@
       "nameEs": "Pacana",
       "nameDe": "Pekannuss",
       "nameFr": "Noix de pécan",
-      "pricesJson": "{\"RU\":1800.0,\"US\":44.5,\"EU\":37.07,\"UK\":28.83,\"KZ\":8851.9,\"BY\":51.02}",
+      "pricesJson": "{\"RU\":2070.0,\"US\":51.17,\"EU\":42.63,\"UK\":33.15,\"KZ\":10139.0,\"BY\":58.63}",
       "prices": {
-        "RU": 1800.0,
-        "US": 44.5,
-        "EU": 37.07,
-        "UK": 28.83,
-        "KZ": 8851.9,
-        "BY": 51.02
+        "RU": 2070.0,
+        "US": 51.17,
+        "EU": 42.63,
+        "UK": 33.15,
+        "KZ": 10139.0,
+        "BY": 58.63
       }
     },
     {
       "id": "brazil_nut",
       "name": "Бразильский орех",
       "category": "Орехи и семена",
-      "avgPricePerKg": 2000.0,
+      "avgPricePerKg": 1700.0,
       "calories": 659.0,
       "protein": 14.0,
       "fat": 67.0,
@@ -11704,21 +11704,21 @@
       "nameEs": "Nuez de Brasil",
       "nameDe": "Paranuss",
       "nameFr": "Noix du Brésil",
-      "pricesJson": "{\"RU\":2000.0,\"US\":49.45,\"EU\":41.19,\"UK\":32.04,\"KZ\":9836.2,\"BY\":56.69}",
+      "pricesJson": "{\"RU\":1700.0,\"US\":42.03,\"EU\":35.01,\"UK\":27.23,\"KZ\":8360.77,\"BY\":48.19}",
       "prices": {
-        "RU": 2000.0,
-        "US": 49.45,
-        "EU": 41.19,
-        "UK": 32.04,
-        "KZ": 9836.2,
-        "BY": 56.69
+        "RU": 1700.0,
+        "US": 42.03,
+        "EU": 35.01,
+        "UK": 27.23,
+        "KZ": 8360.77,
+        "BY": 48.19
       }
     },
     {
       "id": "pine_nut",
       "name": "Кедровый орех",
       "category": "Орехи и семена",
-      "avgPricePerKg": 2500.0,
+      "avgPricePerKg": 2875.0,
       "calories": 673.0,
       "protein": 14.0,
       "fat": 68.0,
@@ -11757,21 +11757,21 @@
       "nameEs": "Piñones",
       "nameDe": "Pinienkerne",
       "nameFr": "Pignon de pin",
-      "pricesJson": "{\"RU\":2500.0,\"US\":61.81,\"EU\":51.49,\"UK\":40.04,\"KZ\":12294.4,\"BY\":70.86}",
+      "pricesJson": "{\"RU\":2875.0,\"US\":71.08,\"EU\":59.2,\"UK\":46.05,\"KZ\":14082.0,\"BY\":81.43}",
       "prices": {
-        "RU": 2500.0,
-        "US": 61.81,
-        "EU": 51.49,
-        "UK": 40.04,
-        "KZ": 12294.4,
-        "BY": 70.86
+        "RU": 2875.0,
+        "US": 71.08,
+        "EU": 59.2,
+        "UK": 46.05,
+        "KZ": 14082.0,
+        "BY": 81.43
       }
     },
     {
       "id": "sunflower_seed",
       "name": "Семечки подсолнечника",
       "category": "Орехи и семена",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 345.0,
       "calories": 584.0,
       "protein": 21.0,
       "fat": 51.0,
@@ -11810,21 +11810,21 @@
       "nameEs": "Semillas de girasol",
       "nameDe": "Sonnenblumenkerne",
       "nameFr": "Graines de tournesol",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":345.0,\"US\":8.53,\"EU\":7.1,\"UK\":5.53,\"KZ\":1690.0,\"BY\":9.77}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 345.0,
+        "US": 8.53,
+        "EU": 7.1,
+        "UK": 5.53,
+        "KZ": 1690.0,
+        "BY": 9.77
       }
     },
     {
       "id": "sesame",
       "name": "Кунжут",
       "category": "Орехи и семена",
-      "avgPricePerKg": 700.0,
+      "avgPricePerKg": 654.05,
       "calories": 573.0,
       "protein": 17.0,
       "fat": 50.0,
@@ -11863,21 +11863,21 @@
       "nameEs": "Sésamo",
       "nameDe": "Sesam",
       "nameFr": "Sésame",
-      "pricesJson": "{\"RU\":700.0,\"US\":17.31,\"EU\":14.42,\"UK\":11.21,\"KZ\":3442.5,\"BY\":19.84}",
+      "pricesJson": "{\"RU\":654.05,\"US\":16.17,\"EU\":13.47,\"UK\":10.48,\"KZ\":3204.0,\"BY\":18.52}",
       "prices": {
-        "RU": 700.0,
-        "US": 17.31,
-        "EU": 14.42,
-        "UK": 11.21,
-        "KZ": 3442.5,
-        "BY": 19.84
+        "RU": 654.05,
+        "US": 16.17,
+        "EU": 13.47,
+        "UK": 10.48,
+        "KZ": 3204.0,
+        "BY": 18.52
       }
     },
     {
       "id": "hemp_seed",
       "name": "Семена конопли",
       "category": "Орехи и семена",
-      "avgPricePerKg": 1000.0,
+      "avgPricePerKg": 969.75,
       "calories": 553.0,
       "protein": 32.0,
       "fat": 49.0,
@@ -11916,14 +11916,14 @@
       "nameEs": "Semillas de cáñamo",
       "nameDe": "Hanfsamen",
       "nameFr": "Graines de chanvre",
-      "pricesJson": "{\"RU\":1000.0,\"US\":24.72,\"EU\":20.6,\"UK\":16.02,\"KZ\":4918.1,\"BY\":28.34}",
+      "pricesJson": "{\"RU\":969.75,\"US\":23.98,\"EU\":19.97,\"UK\":15.53,\"KZ\":4750.0,\"BY\":27.47}",
       "prices": {
-        "RU": 1000.0,
-        "US": 24.72,
-        "EU": 20.6,
-        "UK": 16.02,
-        "KZ": 4918.1,
-        "BY": 28.34
+        "RU": 969.75,
+        "US": 23.98,
+        "EU": 19.97,
+        "UK": 15.53,
+        "KZ": 4750.0,
+        "BY": 27.47
       }
     },
     {
@@ -11969,21 +11969,21 @@
       "nameEs": "Amapola",
       "nameDe": "Mohn",
       "nameFr": "Pavot",
-      "pricesJson": "{\"RU\":800.0,\"US\":19.78,\"EU\":16.48,\"UK\":12.81,\"KZ\":3934.65,\"BY\":22.68}",
+      "pricesJson": "{\"RU\":800.0,\"US\":19.78,\"EU\":16.47,\"UK\":12.81,\"KZ\":3919.0,\"BY\":22.66}",
       "prices": {
         "RU": 800.0,
         "US": 19.78,
-        "EU": 16.48,
+        "EU": 16.47,
         "UK": 12.81,
-        "KZ": 3934.65,
-        "BY": 22.68
+        "KZ": 3919.0,
+        "BY": 22.66
       }
     },
     {
       "id": "coconut",
       "name": "Кокос",
       "category": "Орехи и семена",
-      "avgPricePerKg": 450.0,
+      "avgPricePerKg": 510.75,
       "calories": 354.0,
       "protein": 3.0,
       "fat": 33.0,
@@ -12022,21 +12022,21 @@
       "nameEs": "Coco",
       "nameDe": "Kokosnuss",
       "nameFr": "Noix de coco",
-      "pricesJson": "{\"RU\":450.0,\"US\":11.13,\"EU\":9.27,\"UK\":7.21,\"KZ\":2213.4,\"BY\":12.75}",
+      "pricesJson": "{\"RU\":510.75,\"US\":12.63,\"EU\":10.52,\"UK\":8.18,\"KZ\":2502.0,\"BY\":14.47}",
       "prices": {
-        "RU": 450.0,
-        "US": 11.13,
-        "EU": 9.27,
-        "UK": 7.21,
-        "KZ": 2213.4,
-        "BY": 12.75
+        "RU": 510.75,
+        "US": 12.63,
+        "EU": 10.52,
+        "UK": 8.18,
+        "KZ": 2502.0,
+        "BY": 14.47
       }
     },
     {
       "id": "sunflower_oil",
       "name": "Масло подсолнечное",
       "category": "Масла и жиры",
-      "avgPricePerKg": 250.0,
+      "avgPricePerKg": 212.5,
       "calories": 884.0,
       "protein": 0.0,
       "fat": 100.0,
@@ -12075,21 +12075,21 @@
       "nameEs": "Aceite de girasol",
       "nameDe": "Sonnenblumenöl",
       "nameFr": "Huile de tournesol",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":212.5,\"US\":5.25,\"EU\":4.38,\"UK\":3.4,\"KZ\":1044.73,\"BY\":6.03}",
       "prices": {
-        "RU": 250.0,
-        "US": 6.18,
-        "EU": 5.15,
-        "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "RU": 212.5,
+        "US": 5.25,
+        "EU": 4.38,
+        "UK": 3.4,
+        "KZ": 1044.73,
+        "BY": 6.03
       }
     },
     {
       "id": "ghee",
       "name": "Топлёное масло",
       "category": "Масла и жиры",
-      "avgPricePerKg": 1500.0,
+      "avgPricePerKg": 1698.21,
       "calories": 900.0,
       "protein": 0.0,
       "fat": 100.0,
@@ -12128,21 +12128,21 @@
       "nameEs": "Mantequilla derretida",
       "nameDe": "Geschmolzene Butter",
       "nameFr": "Beurre fondu",
-      "pricesJson": "{\"RU\":1500.0,\"US\":37.09,\"EU\":30.89,\"UK\":24.03,\"KZ\":7377.15,\"BY\":42.52}",
+      "pricesJson": "{\"RU\":1698.21,\"US\":41.99,\"EU\":34.97,\"UK\":27.2,\"KZ\":8318.0,\"BY\":48.1}",
       "prices": {
-        "RU": 1500.0,
-        "US": 37.09,
-        "EU": 30.89,
-        "UK": 24.03,
-        "KZ": 7377.15,
-        "BY": 42.52
+        "RU": 1698.21,
+        "US": 41.99,
+        "EU": 34.97,
+        "UK": 27.2,
+        "KZ": 8318.0,
+        "BY": 48.1
       }
     },
     {
       "id": "sesame_oil",
       "name": "Масло кунжутное",
       "category": "Масла и жиры",
-      "avgPricePerKg": 900.0,
+      "avgPricePerKg": 1035.0,
       "calories": 884.0,
       "protein": 0.0,
       "fat": 100.0,
@@ -12181,21 +12181,21 @@
       "nameEs": "Aceite de sésamo",
       "nameDe": "Sesamöl",
       "nameFr": "Huile de sésame",
-      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.54,\"UK\":14.42,\"KZ\":4425.95,\"BY\":25.51}",
+      "pricesJson": "{\"RU\":1035.0,\"US\":25.59,\"EU\":21.31,\"UK\":16.58,\"KZ\":5070.0,\"BY\":29.31}",
       "prices": {
-        "RU": 900.0,
-        "US": 22.25,
-        "EU": 18.54,
-        "UK": 14.42,
-        "KZ": 4425.95,
-        "BY": 25.51
+        "RU": 1035.0,
+        "US": 25.59,
+        "EU": 21.31,
+        "UK": 16.58,
+        "KZ": 5070.0,
+        "BY": 29.31
       }
     },
     {
       "id": "avocado_oil",
       "name": "Масло авокадо",
       "category": "Масла и жиры",
-      "avgPricePerKg": 1300.0,
+      "avgPricePerKg": 1494.0,
       "calories": 884.0,
       "protein": 0.0,
       "fat": 100.0,
@@ -12234,21 +12234,21 @@
       "nameEs": "Aceite de aguacate",
       "nameDe": "Avocadoöl",
       "nameFr": "Huile d'avocat",
-      "pricesJson": "{\"RU\":1300.0,\"US\":32.14,\"EU\":26.77,\"UK\":20.82,\"KZ\":6392.85,\"BY\":36.85}",
+      "pricesJson": "{\"RU\":1494.0,\"US\":36.94,\"EU\":30.76,\"UK\":23.93,\"KZ\":7318.0,\"BY\":42.31}",
       "prices": {
-        "RU": 1300.0,
-        "US": 32.14,
-        "EU": 26.77,
-        "UK": 20.82,
-        "KZ": 6392.85,
-        "BY": 36.85
+        "RU": 1494.0,
+        "US": 36.94,
+        "EU": 30.76,
+        "UK": 23.93,
+        "KZ": 7318.0,
+        "BY": 42.31
       }
     },
     {
       "id": "flax_oil",
       "name": "Масло льняное",
       "category": "Масла и жиры",
-      "avgPricePerKg": 700.0,
+      "avgPricePerKg": 805.0,
       "calories": 884.0,
       "protein": 0.0,
       "fat": 100.0,
@@ -12287,21 +12287,21 @@
       "nameEs": "Aceite de linaza",
       "nameDe": "Leinsamenöl",
       "nameFr": "Huile de lin",
-      "pricesJson": "{\"RU\":700.0,\"US\":17.31,\"EU\":14.42,\"UK\":11.21,\"KZ\":3442.5,\"BY\":19.84}",
+      "pricesJson": "{\"RU\":805.0,\"US\":19.9,\"EU\":16.58,\"UK\":12.89,\"KZ\":3943.0,\"BY\":22.8}",
       "prices": {
-        "RU": 700.0,
-        "US": 17.31,
-        "EU": 14.42,
-        "UK": 11.21,
-        "KZ": 3442.5,
-        "BY": 19.84
+        "RU": 805.0,
+        "US": 19.9,
+        "EU": 16.58,
+        "UK": 12.89,
+        "KZ": 3943.0,
+        "BY": 22.8
       }
     },
     {
       "id": "mayonnaise",
       "name": "Майонез",
       "category": "Масла и жиры",
-      "avgPricePerKg": 350.0,
+      "avgPricePerKg": 297.5,
       "calories": 680.0,
       "protein": 1.0,
       "fat": 75.0,
@@ -12340,21 +12340,21 @@
       "nameEs": "Mayonesa",
       "nameDe": "Mayonnaise",
       "nameFr": "Mayonnaise",
-      "pricesJson": "{\"RU\":350.0,\"US\":8.65,\"EU\":7.21,\"UK\":5.61,\"KZ\":1721.25,\"BY\":9.92}",
+      "pricesJson": "{\"RU\":297.5,\"US\":7.36,\"EU\":6.13,\"UK\":4.77,\"KZ\":1463.06,\"BY\":8.43}",
       "prices": {
-        "RU": 350.0,
-        "US": 8.65,
-        "EU": 7.21,
-        "UK": 5.61,
-        "KZ": 1721.25,
-        "BY": 9.92
+        "RU": 297.5,
+        "US": 7.36,
+        "EU": 6.13,
+        "UK": 4.77,
+        "KZ": 1463.06,
+        "BY": 8.43
       }
     },
     {
       "id": "oyster_mushroom",
       "name": "Вешенки",
       "category": "Грибы",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 345.0,
       "calories": 33.0,
       "protein": 3.3,
       "fat": 0.4,
@@ -12393,14 +12393,14 @@
       "nameEs": "Hongos ostra",
       "nameDe": "Austernpilze",
       "nameFr": "Pleurotes",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":345.0,\"US\":8.53,\"EU\":7.1,\"UK\":5.53,\"KZ\":1690.0,\"BY\":9.77}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 345.0,
+        "US": 8.53,
+        "EU": 7.1,
+        "UK": 5.53,
+        "KZ": 1690.0,
+        "BY": 9.77
       }
     },
     {
@@ -12446,21 +12446,21 @@
       "nameEs": "Shiitake",
       "nameDe": "Shiitake",
       "nameFr": "Shiitaké",
-      "pricesJson": "{\"RU\":1200.0,\"US\":29.67,\"EU\":24.71,\"UK\":19.22,\"KZ\":5901.55,\"BY\":34.01}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":29.67,\"EU\":24.71,\"UK\":19.22,\"KZ\":5878.0,\"BY\":33.99}",
       "prices": {
         "RU": 1200.0,
         "US": 29.67,
         "EU": 24.71,
         "UK": 19.22,
-        "KZ": 5901.55,
-        "BY": 34.01
+        "KZ": 5878.0,
+        "BY": 33.99
       }
     },
     {
       "id": "porcini",
       "name": "Белые грибы",
       "category": "Грибы",
-      "avgPricePerKg": 2500.0,
+      "avgPricePerKg": 2125.0,
       "calories": 30.0,
       "protein": 3.5,
       "fat": 0.8,
@@ -12499,21 +12499,21 @@
       "nameEs": "Hongos porcini",
       "nameDe": "Steinpilze",
       "nameFr": "Cèpes",
-      "pricesJson": "{\"RU\":2500.0,\"US\":61.81,\"EU\":51.49,\"UK\":40.04,\"KZ\":12294.4,\"BY\":70.86}",
+      "pricesJson": "{\"RU\":2125.0,\"US\":52.54,\"EU\":43.77,\"UK\":34.04,\"KZ\":10450.24,\"BY\":60.23}",
       "prices": {
-        "RU": 2500.0,
-        "US": 61.81,
-        "EU": 51.49,
-        "UK": 40.04,
-        "KZ": 12294.4,
-        "BY": 70.86
+        "RU": 2125.0,
+        "US": 52.54,
+        "EU": 43.77,
+        "UK": 34.04,
+        "KZ": 10450.24,
+        "BY": 60.23
       }
     },
     {
       "id": "chanterelle",
       "name": "Лисички",
       "category": "Грибы",
-      "avgPricePerKg": 1800.0,
+      "avgPricePerKg": 1530.0,
       "calories": 32.0,
       "protein": 1.5,
       "fat": 0.5,
@@ -12552,14 +12552,14 @@
       "nameEs": "Rebozuelos",
       "nameDe": "Pfifferlinge",
       "nameFr": "Chanterelles",
-      "pricesJson": "{\"RU\":1800.0,\"US\":44.5,\"EU\":37.07,\"UK\":28.83,\"KZ\":8851.9,\"BY\":51.02}",
+      "pricesJson": "{\"RU\":1530.0,\"US\":37.83,\"EU\":31.51,\"UK\":24.51,\"KZ\":7524.11,\"BY\":43.37}",
       "prices": {
-        "RU": 1800.0,
-        "US": 44.5,
-        "EU": 37.07,
-        "UK": 28.83,
-        "KZ": 8851.9,
-        "BY": 51.02
+        "RU": 1530.0,
+        "US": 37.83,
+        "EU": 31.51,
+        "UK": 24.51,
+        "KZ": 7524.11,
+        "BY": 43.37
       }
     },
     {
@@ -12605,14 +12605,14 @@
       "nameEs": "Enoki",
       "nameDe": "Enoki",
       "nameFr": "Enoki",
-      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.54,\"UK\":14.42,\"KZ\":4425.95,\"BY\":25.51}",
+      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.53,\"UK\":14.42,\"KZ\":4408.0,\"BY\":25.49}",
       "prices": {
         "RU": 900.0,
         "US": 22.25,
-        "EU": 18.54,
+        "EU": 18.53,
         "UK": 14.42,
-        "KZ": 4425.95,
-        "BY": 25.51
+        "KZ": 4408.0,
+        "BY": 25.49
       }
     },
     {
@@ -12658,21 +12658,21 @@
       "nameEs": "Champiñones con leche",
       "nameDe": "Milchpilze",
       "nameFr": "Champignons de lait",
-      "pricesJson": "{\"RU\":600.0,\"US\":14.83,\"EU\":12.36,\"UK\":9.61,\"KZ\":2950.35,\"BY\":17.01}",
+      "pricesJson": "{\"RU\":600.0,\"US\":14.83,\"EU\":12.36,\"UK\":9.61,\"KZ\":2939.0,\"BY\":16.99}",
       "prices": {
         "RU": 600.0,
         "US": 14.83,
         "EU": 12.36,
         "UK": 9.61,
-        "KZ": 2950.35,
-        "BY": 17.01
+        "KZ": 2939.0,
+        "BY": 16.99
       }
     },
     {
       "id": "bread_rye",
       "name": "Хлеб ржаной",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 150.0,
+      "avgPricePerKg": 127.5,
       "calories": 259.0,
       "protein": 8.5,
       "fat": 3.3,
@@ -12711,13 +12711,13 @@
       "nameEs": "Pan de centeno",
       "nameDe": "Roggenbrot",
       "nameFr": "Pain de seigle",
-      "pricesJson": "{\"RU\":150.0,\"US\":3.93,\"EU\":3.61,\"UK\":2.31,\"KZ\":602.56,\"BY\":4.29}",
+      "pricesJson": "{\"RU\":127.5,\"US\":4.52,\"EU\":4.05,\"UK\":2.66,\"KZ\":512.18,\"BY\":4.29}",
       "prices": {
-        "RU": 150.0,
-        "US": 3.93,
-        "EU": 3.61,
-        "UK": 2.31,
-        "KZ": 602.56,
+        "RU": 127.5,
+        "US": 4.52,
+        "EU": 4.05,
+        "UK": 2.66,
+        "KZ": 512.18,
         "BY": 4.29
       }
     },
@@ -12725,7 +12725,7 @@
       "id": "bread_borodino",
       "name": "Хлеб «Бородинский»",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 160.0,
+      "avgPricePerKg": 136.0,
       "calories": 208.0,
       "protein": 6.8,
       "fat": 1.3,
@@ -12764,13 +12764,13 @@
       "nameEs": "Pan \"Borodinsky\"",
       "nameDe": "Brot \"Borodinsky\"",
       "nameFr": "Pain \"Borodinsky\"",
-      "pricesJson": "{\"RU\":160.0,\"US\":4.2,\"EU\":3.75,\"UK\":2.47,\"KZ\":643.02,\"BY\":4.29}",
+      "pricesJson": "{\"RU\":136.0,\"US\":4.83,\"EU\":4.05,\"UK\":2.72,\"KZ\":546.57,\"BY\":4.29}",
       "prices": {
-        "RU": 160.0,
-        "US": 4.2,
-        "EU": 3.75,
-        "UK": 2.47,
-        "KZ": 643.02,
+        "RU": 136.0,
+        "US": 4.83,
+        "EU": 4.05,
+        "UK": 2.72,
+        "KZ": 546.57,
         "BY": 4.29
       }
     },
@@ -12778,7 +12778,7 @@
       "id": "baguette",
       "name": "Багет",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 220.0,
+      "avgPricePerKg": 253.0,
       "calories": 270.0,
       "protein": 9.0,
       "fat": 2.0,
@@ -12817,14 +12817,14 @@
       "nameEs": "Junquillo",
       "nameDe": "Baguette",
       "nameFr": "Baguettes",
-      "pricesJson": "{\"RU\":220.0,\"US\":5.44,\"EU\":4.53,\"UK\":3.52,\"KZ\":1082.05,\"BY\":6.24}",
+      "pricesJson": "{\"RU\":253.0,\"US\":6.26,\"EU\":5.21,\"UK\":4.05,\"KZ\":1239.0,\"BY\":7.17}",
       "prices": {
-        "RU": 220.0,
-        "US": 5.44,
-        "EU": 4.53,
-        "UK": 3.52,
-        "KZ": 1082.05,
-        "BY": 6.24
+        "RU": 253.0,
+        "US": 6.26,
+        "EU": 5.21,
+        "UK": 4.05,
+        "KZ": 1239.0,
+        "BY": 7.17
       }
     },
     {
@@ -12870,21 +12870,21 @@
       "nameEs": "Pete",
       "nameDe": "Pete",
       "nameFr": "Pierre",
-      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1229.1,\"BY\":7.09}",
+      "pricesJson": "{\"RU\":250.0,\"US\":6.18,\"EU\":5.15,\"UK\":4.0,\"KZ\":1225.0,\"BY\":7.08}",
       "prices": {
         "RU": 250.0,
         "US": 6.18,
         "EU": 5.15,
         "UK": 4.0,
-        "KZ": 1229.1,
-        "BY": 7.09
+        "KZ": 1225.0,
+        "BY": 7.08
       }
     },
     {
       "id": "lavash",
       "name": "Лаваш",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 200.0,
+      "avgPricePerKg": 230.0,
       "calories": 275.0,
       "protein": 8.0,
       "fat": 1.0,
@@ -12923,21 +12923,21 @@
       "nameEs": "Agave",
       "nameDe": "Pita",
       "nameFr": "Pita",
-      "pricesJson": "{\"RU\":200.0,\"US\":4.94,\"EU\":4.12,\"UK\":3.2,\"KZ\":983.45,\"BY\":5.67}",
+      "pricesJson": "{\"RU\":230.0,\"US\":5.68,\"EU\":4.74,\"UK\":3.68,\"KZ\":1127.0,\"BY\":6.51}",
       "prices": {
-        "RU": 200.0,
-        "US": 4.94,
-        "EU": 4.12,
-        "UK": 3.2,
-        "KZ": 983.45,
-        "BY": 5.67
+        "RU": 230.0,
+        "US": 5.68,
+        "EU": 4.74,
+        "UK": 3.68,
+        "KZ": 1127.0,
+        "BY": 6.51
       }
     },
     {
       "id": "crispbread",
       "name": "Хлебцы",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 400.0,
+      "avgPricePerKg": 340.0,
       "calories": 380.0,
       "protein": 10.0,
       "fat": 6.0,
@@ -12976,21 +12976,21 @@
       "nameEs": "Pan",
       "nameDe": "Brot",
       "nameFr": "Pain",
-      "pricesJson": "{\"RU\":400.0,\"US\":7.74,\"EU\":5.26,\"UK\":4.56,\"KZ\":1606.84,\"BY\":9.77}",
+      "pricesJson": "{\"RU\":340.0,\"US\":7.16,\"EU\":4.47,\"UK\":3.88,\"KZ\":1365.81,\"BY\":8.3}",
       "prices": {
-        "RU": 400.0,
-        "US": 7.74,
-        "EU": 5.26,
-        "UK": 4.56,
-        "KZ": 1606.84,
-        "BY": 9.77
+        "RU": 340.0,
+        "US": 7.16,
+        "EU": 4.47,
+        "UK": 3.88,
+        "KZ": 1365.81,
+        "BY": 8.3
       }
     },
     {
       "id": "bread_bran",
       "name": "Хлеб с отрубями",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 200.0,
+      "avgPricePerKg": 225.18,
       "calories": 220.0,
       "protein": 9.0,
       "fat": 3.0,
@@ -13029,21 +13029,21 @@
       "nameEs": "Pan de salvado",
       "nameDe": "Kleiebrot",
       "nameFr": "Pain au son",
-      "pricesJson": "{\"RU\":200.0,\"US\":5.23,\"EU\":3.75,\"UK\":2.72,\"KZ\":803.42,\"BY\":4.89}",
+      "pricesJson": "{\"RU\":225.18,\"US\":6.01,\"EU\":4.05,\"UK\":2.72,\"KZ\":682.91,\"BY\":4.29}",
       "prices": {
-        "RU": 200.0,
-        "US": 5.23,
-        "EU": 3.75,
+        "RU": 225.18,
+        "US": 6.01,
+        "EU": 4.05,
         "UK": 2.72,
-        "KZ": 803.42,
-        "BY": 4.89
+        "KZ": 682.91,
+        "BY": 4.29
       }
     },
     {
       "id": "tortilla_wheat",
       "name": "Тортилья пшеничная",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 350.0,
+      "avgPricePerKg": 402.5,
       "calories": 300.0,
       "protein": 8.0,
       "fat": 7.0,
@@ -13082,21 +13082,21 @@
       "nameEs": "Tortilla de trigo",
       "nameDe": "Weizentortilla",
       "nameFr": "Tortilla de blé",
-      "pricesJson": "{\"RU\":350.0,\"US\":8.65,\"EU\":7.21,\"UK\":5.61,\"KZ\":1721.25,\"BY\":9.92}",
+      "pricesJson": "{\"RU\":402.5,\"US\":9.95,\"EU\":8.29,\"UK\":6.45,\"KZ\":1972.0,\"BY\":11.4}",
       "prices": {
-        "RU": 350.0,
-        "US": 8.65,
-        "EU": 7.21,
-        "UK": 5.61,
-        "KZ": 1721.25,
-        "BY": 9.92
+        "RU": 402.5,
+        "US": 9.95,
+        "EU": 8.29,
+        "UK": 6.45,
+        "KZ": 1972.0,
+        "BY": 11.4
       }
     },
     {
       "id": "croissant",
       "name": "Круассан",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 500.0,
+      "avgPricePerKg": 575.0,
       "calories": 406.0,
       "protein": 8.0,
       "fat": 21.0,
@@ -13135,21 +13135,21 @@
       "nameEs": "Cuerno",
       "nameDe": "Croissant",
       "nameFr": "Croissant",
-      "pricesJson": "{\"RU\":500.0,\"US\":12.36,\"EU\":10.3,\"UK\":8.01,\"KZ\":2459.05,\"BY\":14.17}",
+      "pricesJson": "{\"RU\":575.0,\"US\":14.21,\"EU\":11.84,\"UK\":9.21,\"KZ\":2816.0,\"BY\":16.29}",
       "prices": {
-        "RU": 500.0,
-        "US": 12.36,
-        "EU": 10.3,
-        "UK": 8.01,
-        "KZ": 2459.05,
-        "BY": 14.17
+        "RU": 575.0,
+        "US": 14.21,
+        "EU": 11.84,
+        "UK": 9.21,
+        "KZ": 2816.0,
+        "BY": 16.29
       }
     },
     {
       "id": "bread_white",
       "name": "Хлеб белый",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 130.0,
+      "avgPricePerKg": 128.63,
       "calories": 265.0,
       "protein": 8.0,
       "fat": 3.0,
@@ -13188,13 +13188,13 @@
       "nameEs": "Pan blanco",
       "nameDe": "Weißbrot",
       "nameFr": "Pain blanc",
-      "pricesJson": "{\"RU\":130.0,\"US\":3.4,\"EU\":3.14,\"UK\":2.28,\"KZ\":522.37,\"BY\":4.29}",
+      "pricesJson": "{\"RU\":128.63,\"US\":3.91,\"EU\":3.61,\"UK\":2.62,\"KZ\":457.0,\"BY\":4.29}",
       "prices": {
-        "RU": 130.0,
-        "US": 3.4,
-        "EU": 3.14,
-        "UK": 2.28,
-        "KZ": 522.37,
+        "RU": 128.63,
+        "US": 3.91,
+        "EU": 3.61,
+        "UK": 2.62,
+        "KZ": 457.0,
         "BY": 4.29
       }
     },
@@ -13202,7 +13202,7 @@
       "id": "green_tea",
       "name": "Зелёный чай",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 115.0,
       "calories": 1.0,
       "protein": 0.0,
       "fat": 0.0,
@@ -13241,21 +13241,21 @@
       "nameEs": "Té verde",
       "nameDe": "Grüner Tee",
       "nameFr": "Thé vert",
-      "pricesJson": "{\"RU\":100.0,\"US\":2.47,\"EU\":2.06,\"UK\":1.6,\"KZ\":492.15,\"BY\":2.83}",
+      "pricesJson": "{\"RU\":115.0,\"US\":2.84,\"EU\":2.37,\"UK\":1.84,\"KZ\":563.0,\"BY\":3.25}",
       "prices": {
-        "RU": 100.0,
-        "US": 2.47,
-        "EU": 2.06,
-        "UK": 1.6,
-        "KZ": 492.15,
-        "BY": 2.83
+        "RU": 115.0,
+        "US": 2.84,
+        "EU": 2.37,
+        "UK": 1.84,
+        "KZ": 563.0,
+        "BY": 3.25
       }
     },
     {
       "id": "black_tea",
       "name": "Чёрный чай",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 115.0,
       "calories": 1.0,
       "protein": 0.0,
       "fat": 0.0,
@@ -13294,21 +13294,21 @@
       "nameEs": "Té negro",
       "nameDe": "Schwarzer Tee",
       "nameFr": "Thé noir",
-      "pricesJson": "{\"RU\":100.0,\"US\":2.47,\"EU\":2.06,\"UK\":1.6,\"KZ\":492.15,\"BY\":2.83}",
+      "pricesJson": "{\"RU\":115.0,\"US\":2.84,\"EU\":2.37,\"UK\":1.84,\"KZ\":563.0,\"BY\":3.25}",
       "prices": {
-        "RU": 100.0,
-        "US": 2.47,
-        "EU": 2.06,
-        "UK": 1.6,
-        "KZ": 492.15,
-        "BY": 2.83
+        "RU": 115.0,
+        "US": 2.84,
+        "EU": 2.37,
+        "UK": 1.84,
+        "KZ": 563.0,
+        "BY": 3.25
       }
     },
     {
       "id": "coffee_black",
       "name": "Кофе чёрный",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 345.0,
       "calories": 2.0,
       "protein": 0.1,
       "fat": 0.0,
@@ -13347,21 +13347,21 @@
       "nameEs": "Cafe negro",
       "nameDe": "Kaffee schwarz",
       "nameFr": "Café noir",
-      "pricesJson": "{\"RU\":300.0,\"US\":7.42,\"EU\":6.18,\"UK\":4.81,\"KZ\":1475.6,\"BY\":8.5}",
+      "pricesJson": "{\"RU\":345.0,\"US\":8.53,\"EU\":7.1,\"UK\":5.53,\"KZ\":1690.0,\"BY\":9.77}",
       "prices": {
-        "RU": 300.0,
-        "US": 7.42,
-        "EU": 6.18,
-        "UK": 4.81,
-        "KZ": 1475.6,
-        "BY": 8.5
+        "RU": 345.0,
+        "US": 8.53,
+        "EU": 7.1,
+        "UK": 5.53,
+        "KZ": 1690.0,
+        "BY": 9.77
       }
     },
     {
       "id": "cocoa_powder",
       "name": "Какао-порошок",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 1500.0,
+      "avgPricePerKg": 1725.0,
       "calories": 228.0,
       "protein": 20.0,
       "fat": 14.0,
@@ -13400,14 +13400,14 @@
       "nameEs": "Cacao en polvo",
       "nameDe": "Kakaopulver",
       "nameFr": "Poudre de cacao",
-      "pricesJson": "{\"RU\":1500.0,\"US\":37.09,\"EU\":30.89,\"UK\":24.03,\"KZ\":7377.15,\"BY\":42.52}",
+      "pricesJson": "{\"RU\":1725.0,\"US\":42.65,\"EU\":35.52,\"UK\":27.63,\"KZ\":8449.0,\"BY\":48.86}",
       "prices": {
-        "RU": 1500.0,
-        "US": 37.09,
-        "EU": 30.89,
-        "UK": 24.03,
-        "KZ": 7377.15,
-        "BY": 42.52
+        "RU": 1725.0,
+        "US": 42.65,
+        "EU": 35.52,
+        "UK": 27.63,
+        "KZ": 8449.0,
+        "BY": 48.86
       }
     },
     {
@@ -13453,21 +13453,21 @@
       "nameEs": "Matcha",
       "nameDe": "Matcha",
       "nameFr": "Matcha",
-      "pricesJson": "{\"RU\":4000.0,\"US\":98.9,\"EU\":82.38,\"UK\":64.07,\"KZ\":19671.55,\"BY\":113.38}",
+      "pricesJson": "{\"RU\":4000.0,\"US\":98.9,\"EU\":82.37,\"UK\":64.07,\"KZ\":19593.0,\"BY\":113.29}",
       "prices": {
         "RU": 4000.0,
         "US": 98.9,
-        "EU": 82.38,
+        "EU": 82.37,
         "UK": 64.07,
-        "KZ": 19671.55,
-        "BY": 113.38
+        "KZ": 19593.0,
+        "BY": 113.29
       }
     },
     {
       "id": "spirulina",
       "name": "Спирулина",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 3500.0,
+      "avgPricePerKg": 2975.0,
       "calories": 290.0,
       "protein": 57.0,
       "fat": 8.0,
@@ -13506,21 +13506,21 @@
       "nameEs": "Espirulina",
       "nameDe": "Spirulina",
       "nameFr": "Spiruline",
-      "pricesJson": "{\"RU\":3500.0,\"US\":86.53,\"EU\":72.09,\"UK\":56.06,\"KZ\":17212.5,\"BY\":99.2}",
+      "pricesJson": "{\"RU\":2975.0,\"US\":73.55,\"EU\":61.28,\"UK\":47.65,\"KZ\":14630.62,\"BY\":84.32}",
       "prices": {
-        "RU": 3500.0,
-        "US": 86.53,
-        "EU": 72.09,
-        "UK": 56.06,
-        "KZ": 17212.5,
-        "BY": 99.2
+        "RU": 2975.0,
+        "US": 73.55,
+        "EU": 61.28,
+        "UK": 47.65,
+        "KZ": 14630.62,
+        "BY": 84.32
       }
     },
     {
       "id": "kombucha",
       "name": "Комбуча",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 400.0,
+      "avgPricePerKg": 340.0,
       "calories": 30.0,
       "protein": 0.0,
       "fat": 0.0,
@@ -13559,14 +13559,14 @@
       "nameEs": "Kombucha",
       "nameDe": "Kombucha",
       "nameFr": "Kombucha",
-      "pricesJson": "{\"RU\":400.0,\"US\":9.89,\"EU\":8.24,\"UK\":6.41,\"KZ\":1966.9,\"BY\":11.34}",
+      "pricesJson": "{\"RU\":340.0,\"US\":8.41,\"EU\":7.0,\"UK\":5.45,\"KZ\":1671.87,\"BY\":9.64}",
       "prices": {
-        "RU": 400.0,
-        "US": 9.89,
-        "EU": 8.24,
-        "UK": 6.41,
-        "KZ": 1966.9,
-        "BY": 11.34
+        "RU": 340.0,
+        "US": 8.41,
+        "EU": 7.0,
+        "UK": 5.45,
+        "KZ": 1671.87,
+        "BY": 9.64
       }
     },
     {
@@ -13612,14 +13612,14 @@
       "nameEs": "Leche de soja",
       "nameDe": "Sojamilch",
       "nameFr": "Lait de soja",
-      "pricesJson": "{\"RU\":200.0,\"US\":4.94,\"EU\":4.12,\"UK\":3.2,\"KZ\":983.45,\"BY\":5.67}",
+      "pricesJson": "{\"RU\":200.0,\"US\":4.94,\"EU\":4.12,\"UK\":3.2,\"KZ\":980.0,\"BY\":5.66}",
       "prices": {
         "RU": 200.0,
         "US": 4.94,
         "EU": 4.12,
         "UK": 3.2,
-        "KZ": 983.45,
-        "BY": 5.67
+        "KZ": 980.0,
+        "BY": 5.66
       }
     },
     {
@@ -13665,13 +13665,13 @@
       "nameEs": "Leche de avena",
       "nameDe": "Hafermilch",
       "nameFr": "Lait d'avoine",
-      "pricesJson": "{\"RU\":180.0,\"US\":4.45,\"EU\":3.71,\"UK\":2.88,\"KZ\":884.85,\"BY\":5.1}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.45,\"EU\":3.71,\"UK\":2.88,\"KZ\":882.0,\"BY\":5.1}",
       "prices": {
         "RU": 180.0,
         "US": 4.45,
         "EU": 3.71,
         "UK": 2.88,
-        "KZ": 884.85,
+        "KZ": 882.0,
         "BY": 5.1
       }
     },
@@ -13679,7 +13679,7 @@
       "id": "apple_juice",
       "name": "Сок яблочный",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 150.0,
+      "avgPricePerKg": 135.22,
       "calories": 46.0,
       "protein": 0.1,
       "fat": 0.1,
@@ -13718,21 +13718,21 @@
       "nameEs": "Zumo de manzana",
       "nameDe": "Apfelsaft",
       "nameFr": "Jus de pomme",
-      "pricesJson": "{\"RU\":150.0,\"US\":3.71,\"EU\":3.09,\"UK\":2.4,\"KZ\":737.8,\"BY\":4.25}",
+      "pricesJson": "{\"RU\":135.22,\"US\":3.34,\"EU\":2.78,\"UK\":2.17,\"KZ\":662.0,\"BY\":3.83}",
       "prices": {
-        "RU": 150.0,
-        "US": 3.71,
-        "EU": 3.09,
-        "UK": 2.4,
-        "KZ": 737.8,
-        "BY": 4.25
+        "RU": 135.22,
+        "US": 3.34,
+        "EU": 2.78,
+        "UK": 2.17,
+        "KZ": 662.0,
+        "BY": 3.83
       }
     },
     {
       "id": "orange_juice",
       "name": "Сок апельсиновый",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 180.0,
+      "avgPricePerKg": 207.0,
       "calories": 45.0,
       "protein": 0.7,
       "fat": 0.2,
@@ -13771,21 +13771,21 @@
       "nameEs": "Zumo de naranja",
       "nameDe": "Orangensaft",
       "nameFr": "Du jus d'orange",
-      "pricesJson": "{\"RU\":180.0,\"US\":4.45,\"EU\":3.71,\"UK\":2.88,\"KZ\":884.85,\"BY\":5.1}",
+      "pricesJson": "{\"RU\":207.0,\"US\":5.12,\"EU\":4.26,\"UK\":3.31,\"KZ\":1014.0,\"BY\":5.86}",
       "prices": {
-        "RU": 180.0,
-        "US": 4.45,
-        "EU": 3.71,
-        "UK": 2.88,
-        "KZ": 884.85,
-        "BY": 5.1
+        "RU": 207.0,
+        "US": 5.12,
+        "EU": 4.26,
+        "UK": 3.31,
+        "KZ": 1014.0,
+        "BY": 5.86
       }
     },
     {
       "id": "tomato_juice",
       "name": "Сок томатный",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 160.0,
+      "avgPricePerKg": 148.31,
       "calories": 17.0,
       "protein": 0.8,
       "fat": 0.1,
@@ -13824,21 +13824,21 @@
       "nameEs": "Jugo de tomate",
       "nameDe": "Tomatensaft",
       "nameFr": "Jus de tomate",
-      "pricesJson": "{\"RU\":160.0,\"US\":3.96,\"EU\":3.3,\"UK\":2.56,\"KZ\":787.1,\"BY\":4.54}",
+      "pricesJson": "{\"RU\":148.31,\"US\":3.67,\"EU\":3.05,\"UK\":2.38,\"KZ\":726.0,\"BY\":4.2}",
       "prices": {
-        "RU": 160.0,
-        "US": 3.96,
-        "EU": 3.3,
-        "UK": 2.56,
-        "KZ": 787.1,
-        "BY": 4.54
+        "RU": 148.31,
+        "US": 3.67,
+        "EU": 3.05,
+        "UK": 2.38,
+        "KZ": 726.0,
+        "BY": 4.2
       }
     },
     {
       "id": "carrot_juice",
       "name": "Сок морковный",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 200.0,
+      "avgPricePerKg": 170.0,
       "calories": 40.0,
       "protein": 0.9,
       "fat": 0.1,
@@ -13877,21 +13877,21 @@
       "nameEs": "Jugo de zanahoria",
       "nameDe": "Karottensaft",
       "nameFr": "Jus de carotte",
-      "pricesJson": "{\"RU\":200.0,\"US\":4.94,\"EU\":4.12,\"UK\":3.2,\"KZ\":983.45,\"BY\":5.67}",
+      "pricesJson": "{\"RU\":170.0,\"US\":4.2,\"EU\":3.5,\"UK\":2.72,\"KZ\":835.93,\"BY\":4.82}",
       "prices": {
-        "RU": 200.0,
-        "US": 4.94,
-        "EU": 4.12,
-        "UK": 3.2,
-        "KZ": 983.45,
-        "BY": 5.67
+        "RU": 170.0,
+        "US": 4.2,
+        "EU": 3.5,
+        "UK": 2.72,
+        "KZ": 835.93,
+        "BY": 4.82
       }
     },
     {
       "id": "turmeric",
       "name": "Куркума",
       "category": "Специи и приправы",
-      "avgPricePerKg": 2500.0,
+      "avgPricePerKg": 2125.0,
       "calories": 312.0,
       "protein": 9.7,
       "fat": 3.3,
@@ -13930,21 +13930,21 @@
       "nameEs": "Cúrcuma",
       "nameDe": "Kurkuma",
       "nameFr": "Curcuma",
-      "pricesJson": "{\"RU\":2500.0,\"US\":61.81,\"EU\":51.49,\"UK\":40.04,\"KZ\":12294.4,\"BY\":70.86}",
+      "pricesJson": "{\"RU\":2125.0,\"US\":52.54,\"EU\":43.77,\"UK\":34.04,\"KZ\":10450.24,\"BY\":60.23}",
       "prices": {
-        "RU": 2500.0,
-        "US": 61.81,
-        "EU": 51.49,
-        "UK": 40.04,
-        "KZ": 12294.4,
-        "BY": 70.86
+        "RU": 2125.0,
+        "US": 52.54,
+        "EU": 43.77,
+        "UK": 34.04,
+        "KZ": 10450.24,
+        "BY": 60.23
       }
     },
     {
       "id": "ginger",
       "name": "Имбирь",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 80.0,
       "protein": 1.8,
       "fat": 0.8,
@@ -13983,21 +13983,21 @@
       "nameEs": "Jengibre",
       "nameDe": "Ingwer",
       "nameFr": "Gingembre",
-      "pricesJson": "{\"RU\":800.0,\"US\":19.78,\"EU\":16.48,\"UK\":12.81,\"KZ\":3934.65,\"BY\":22.68}",
+      "pricesJson": "{\"RU\":920.0,\"US\":22.75,\"EU\":18.94,\"UK\":14.73,\"KZ\":4506.0,\"BY\":26.06}",
       "prices": {
-        "RU": 800.0,
-        "US": 19.78,
-        "EU": 16.48,
-        "UK": 12.81,
-        "KZ": 3934.65,
-        "BY": 22.68
+        "RU": 920.0,
+        "US": 22.75,
+        "EU": 18.94,
+        "UK": 14.73,
+        "KZ": 4506.0,
+        "BY": 26.06
       }
     },
     {
       "id": "cinnamon",
       "name": "Корица",
       "category": "Специи и приправы",
-      "avgPricePerKg": 2000.0,
+      "avgPricePerKg": 2300.0,
       "calories": 247.0,
       "protein": 4.0,
       "fat": 1.2,
@@ -14036,14 +14036,14 @@
       "nameEs": "Canela",
       "nameDe": "Zimt",
       "nameFr": "Cannelle",
-      "pricesJson": "{\"RU\":2000.0,\"US\":49.45,\"EU\":41.19,\"UK\":32.04,\"KZ\":9836.2,\"BY\":56.69}",
+      "pricesJson": "{\"RU\":2300.0,\"US\":56.87,\"EU\":47.36,\"UK\":36.84,\"KZ\":11266.0,\"BY\":65.14}",
       "prices": {
-        "RU": 2000.0,
-        "US": 49.45,
-        "EU": 41.19,
-        "UK": 32.04,
-        "KZ": 9836.2,
-        "BY": 56.69
+        "RU": 2300.0,
+        "US": 56.87,
+        "EU": 47.36,
+        "UK": 36.84,
+        "KZ": 11266.0,
+        "BY": 65.14
       }
     },
     {
@@ -14089,14 +14089,14 @@
       "nameEs": "Levadura nutricional",
       "nameDe": "Nährhefe",
       "nameFr": "Levure nutritionnelle",
-      "pricesJson": "{\"RU\":3000.0,\"US\":74.17,\"EU\":61.79,\"UK\":48.05,\"KZ\":14753.45,\"BY\":85.03}",
+      "pricesJson": "{\"RU\":3000.0,\"US\":74.17,\"EU\":61.78,\"UK\":48.05,\"KZ\":14695.0,\"BY\":84.97}",
       "prices": {
         "RU": 3000.0,
         "US": 74.17,
-        "EU": 61.79,
+        "EU": 61.78,
         "UK": 48.05,
-        "KZ": 14753.45,
-        "BY": 85.03
+        "KZ": 14695.0,
+        "BY": 84.97
       }
     },
     {
@@ -14142,14 +14142,14 @@
       "nameEs": "Psilio",
       "nameDe": "Flohsamen",
       "nameFr": "Psyllium",
-      "pricesJson": "{\"RU\":1500.0,\"US\":37.09,\"EU\":30.89,\"UK\":24.03,\"KZ\":7377.15,\"BY\":42.52}",
+      "pricesJson": "{\"RU\":1500.0,\"US\":37.09,\"EU\":30.89,\"UK\":24.03,\"KZ\":7347.0,\"BY\":42.48}",
       "prices": {
         "RU": 1500.0,
         "US": 37.09,
         "EU": 30.89,
         "UK": 24.03,
-        "KZ": 7377.15,
-        "BY": 42.52
+        "KZ": 7347.0,
+        "BY": 42.48
       }
     },
     {
@@ -14195,21 +14195,21 @@
       "nameEs": "Semillas de cacao",
       "nameDe": "Kakaonibs",
       "nameFr": "Grué de cacao",
-      "pricesJson": "{\"RU\":2000.0,\"US\":49.45,\"EU\":41.19,\"UK\":32.04,\"KZ\":9836.2,\"BY\":56.69}",
+      "pricesJson": "{\"RU\":2000.0,\"US\":49.45,\"EU\":41.18,\"UK\":32.04,\"KZ\":9796.0,\"BY\":56.64}",
       "prices": {
         "RU": 2000.0,
         "US": 49.45,
-        "EU": 41.19,
+        "EU": 41.18,
         "UK": 32.04,
-        "KZ": 9836.2,
-        "BY": 56.69
+        "KZ": 9796.0,
+        "BY": 56.64
       }
     },
     {
       "id": "salt",
       "name": "Соль поваренная",
       "category": "Специи и приправы",
-      "avgPricePerKg": 30.0,
+      "avgPricePerKg": 25.5,
       "calories": 0.0,
       "protein": 0.0,
       "fat": 0.0,
@@ -14248,21 +14248,21 @@
       "nameEs": "Sal de mesa",
       "nameDe": "Speisesalz",
       "nameFr": "Sel de table",
-      "pricesJson": "{\"RU\":30.0,\"US\":0.74,\"EU\":0.62,\"UK\":0.48,\"KZ\":147.9,\"BY\":0.85}",
+      "pricesJson": "{\"RU\":25.5,\"US\":0.63,\"EU\":0.53,\"UK\":0.41,\"KZ\":125.72,\"BY\":0.72}",
       "prices": {
-        "RU": 30.0,
-        "US": 0.74,
-        "EU": 0.62,
-        "UK": 0.48,
-        "KZ": 147.9,
-        "BY": 0.85
+        "RU": 25.5,
+        "US": 0.63,
+        "EU": 0.53,
+        "UK": 0.41,
+        "KZ": 125.72,
+        "BY": 0.72
       }
     },
     {
       "id": "sea_salt",
       "name": "Соль морская",
       "category": "Специи и приправы",
-      "avgPricePerKg": 150.0,
+      "avgPricePerKg": 172.5,
       "calories": 0.0,
       "protein": 0.0,
       "fat": 0.0,
@@ -14301,21 +14301,21 @@
       "nameEs": "Sal marina",
       "nameDe": "Meersalz",
       "nameFr": "Sel de mer",
-      "pricesJson": "{\"RU\":150.0,\"US\":3.71,\"EU\":3.09,\"UK\":2.4,\"KZ\":737.8,\"BY\":4.25}",
+      "pricesJson": "{\"RU\":172.5,\"US\":4.26,\"EU\":3.55,\"UK\":2.76,\"KZ\":845.0,\"BY\":4.89}",
       "prices": {
-        "RU": 150.0,
-        "US": 3.71,
-        "EU": 3.09,
-        "UK": 2.4,
-        "KZ": 737.8,
-        "BY": 4.25
+        "RU": 172.5,
+        "US": 4.26,
+        "EU": 3.55,
+        "UK": 2.76,
+        "KZ": 845.0,
+        "BY": 4.89
       }
     },
     {
       "id": "iodized_salt",
       "name": "Соль йодированная",
       "category": "Специи и приправы",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 115.0,
       "calories": 0.0,
       "protein": 0.0,
       "fat": 0.0,
@@ -14354,21 +14354,21 @@
       "nameEs": "Sal yodada",
       "nameDe": "Jodiertes Salz",
       "nameFr": "Sel iodé",
-      "pricesJson": "{\"RU\":100.0,\"US\":2.47,\"EU\":2.06,\"UK\":1.6,\"KZ\":492.15,\"BY\":2.83}",
+      "pricesJson": "{\"RU\":115.0,\"US\":2.84,\"EU\":2.37,\"UK\":1.84,\"KZ\":563.0,\"BY\":3.25}",
       "prices": {
-        "RU": 100.0,
-        "US": 2.47,
-        "EU": 2.06,
-        "UK": 1.6,
-        "KZ": 492.15,
-        "BY": 2.83
+        "RU": 115.0,
+        "US": 2.84,
+        "EU": 2.37,
+        "UK": 1.84,
+        "KZ": 563.0,
+        "BY": 3.25
       }
     },
     {
       "id": "black_pepper",
       "name": "Перец чёрный молотый",
       "category": "Специи и приправы",
-      "avgPricePerKg": 2500.0,
+      "avgPricePerKg": 2875.0,
       "calories": 251.0,
       "protein": 10.0,
       "fat": 3.3,
@@ -14407,21 +14407,21 @@
       "nameEs": "Pimienta negra molida",
       "nameDe": "Gemahlener schwarzer Pfeffer",
       "nameFr": "Poivre noir moulu",
-      "pricesJson": "{\"RU\":2500.0,\"US\":61.81,\"EU\":51.49,\"UK\":40.04,\"KZ\":12294.4,\"BY\":70.86}",
+      "pricesJson": "{\"RU\":2875.0,\"US\":71.08,\"EU\":59.2,\"UK\":46.05,\"KZ\":14082.0,\"BY\":81.43}",
       "prices": {
-        "RU": 2500.0,
-        "US": 61.81,
-        "EU": 51.49,
-        "UK": 40.04,
-        "KZ": 12294.4,
-        "BY": 70.86
+        "RU": 2875.0,
+        "US": 71.08,
+        "EU": 59.2,
+        "UK": 46.05,
+        "KZ": 14082.0,
+        "BY": 81.43
       }
     },
     {
       "id": "paprika",
       "name": "Паприка",
       "category": "Специи и приправы",
-      "avgPricePerKg": 1800.0,
+      "avgPricePerKg": 2070.0,
       "calories": 282.0,
       "protein": 14.0,
       "fat": 13.0,
@@ -14460,21 +14460,21 @@
       "nameEs": "Paprika",
       "nameDe": "Paprika",
       "nameFr": "Paprika",
-      "pricesJson": "{\"RU\":1800.0,\"US\":44.5,\"EU\":37.07,\"UK\":28.83,\"KZ\":8851.9,\"BY\":51.02}",
+      "pricesJson": "{\"RU\":2070.0,\"US\":51.17,\"EU\":42.63,\"UK\":33.15,\"KZ\":10139.0,\"BY\":58.63}",
       "prices": {
-        "RU": 1800.0,
-        "US": 44.5,
-        "EU": 37.07,
-        "UK": 28.83,
-        "KZ": 8851.9,
-        "BY": 51.02
+        "RU": 2070.0,
+        "US": 51.17,
+        "EU": 42.63,
+        "UK": 33.15,
+        "KZ": 10139.0,
+        "BY": 58.63
       }
     },
     {
       "id": "smoked_paprika",
       "name": "Паприка копчёная",
       "category": "Специи и приправы",
-      "avgPricePerKg": 2000.0,
+      "avgPricePerKg": 2300.0,
       "calories": 282.0,
       "protein": 14.0,
       "fat": 13.0,
@@ -14513,21 +14513,21 @@
       "nameEs": "Pimentón ahumado",
       "nameDe": "Geräucherter Paprika",
       "nameFr": "Paprika fumé",
-      "pricesJson": "{\"RU\":2000.0,\"US\":49.45,\"EU\":41.19,\"UK\":32.04,\"KZ\":9836.2,\"BY\":56.69}",
+      "pricesJson": "{\"RU\":2300.0,\"US\":56.87,\"EU\":47.36,\"UK\":36.84,\"KZ\":11266.0,\"BY\":65.14}",
       "prices": {
-        "RU": 2000.0,
-        "US": 49.45,
-        "EU": 41.19,
-        "UK": 32.04,
-        "KZ": 9836.2,
-        "BY": 56.69
+        "RU": 2300.0,
+        "US": 56.87,
+        "EU": 47.36,
+        "UK": 36.84,
+        "KZ": 11266.0,
+        "BY": 65.14
       }
     },
     {
       "id": "dried_garlic",
       "name": "Чеснок сушёный",
       "category": "Специи и приправы",
-      "avgPricePerKg": 1500.0,
+      "avgPricePerKg": 1725.0,
       "calories": 331.0,
       "protein": 17.0,
       "fat": 0.7,
@@ -14566,21 +14566,21 @@
       "nameEs": "Ajo seco",
       "nameDe": "Getrockneter Knoblauch",
       "nameFr": "Ail séché",
-      "pricesJson": "{\"RU\":1500.0,\"US\":37.09,\"EU\":30.89,\"UK\":24.03,\"KZ\":7377.15,\"BY\":42.52}",
+      "pricesJson": "{\"RU\":1725.0,\"US\":42.65,\"EU\":35.52,\"UK\":27.63,\"KZ\":8449.0,\"BY\":48.86}",
       "prices": {
-        "RU": 1500.0,
-        "US": 37.09,
-        "EU": 30.89,
-        "UK": 24.03,
-        "KZ": 7377.15,
-        "BY": 42.52
+        "RU": 1725.0,
+        "US": 42.65,
+        "EU": 35.52,
+        "UK": 27.63,
+        "KZ": 8449.0,
+        "BY": 48.86
       }
     },
     {
       "id": "provence_herbs",
       "name": "Прованские травы",
       "category": "Специи и приправы",
-      "avgPricePerKg": 2000.0,
+      "avgPricePerKg": 2300.0,
       "calories": 250.0,
       "protein": 10.0,
       "fat": 5.0,
@@ -14619,14 +14619,14 @@
       "nameEs": "Hierbas provenzales",
       "nameDe": "Provenzalische Kräuter",
       "nameFr": "Herbes provençales",
-      "pricesJson": "{\"RU\":2000.0,\"US\":49.45,\"EU\":41.19,\"UK\":32.04,\"KZ\":9836.2,\"BY\":56.69}",
+      "pricesJson": "{\"RU\":2300.0,\"US\":56.87,\"EU\":47.36,\"UK\":36.84,\"KZ\":11266.0,\"BY\":65.14}",
       "prices": {
-        "RU": 2000.0,
-        "US": 49.45,
-        "EU": 41.19,
-        "UK": 32.04,
-        "KZ": 9836.2,
-        "BY": 56.69
+        "RU": 2300.0,
+        "US": 56.87,
+        "EU": 47.36,
+        "UK": 36.84,
+        "KZ": 11266.0,
+        "BY": 65.14
       }
     },
     {
@@ -14672,14 +14672,14 @@
       "nameEs": "Jengibre molido",
       "nameDe": "Gemahlener Ingwer",
       "nameFr": "Gingembre moulu",
-      "pricesJson": "{\"RU\":1200.0,\"US\":29.67,\"EU\":24.71,\"UK\":19.22,\"KZ\":5901.55,\"BY\":34.01}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":29.67,\"EU\":24.71,\"UK\":19.22,\"KZ\":5878.0,\"BY\":33.99}",
       "prices": {
         "RU": 1200.0,
         "US": 29.67,
         "EU": 24.71,
         "UK": 19.22,
-        "KZ": 5901.55,
-        "BY": 34.01
+        "KZ": 5878.0,
+        "BY": 33.99
       }
     },
     {
@@ -14725,14 +14725,14 @@
       "nameEs": "Hoja de laurel",
       "nameDe": "Lorbeerblatt",
       "nameFr": "Feuille de laurier",
-      "pricesJson": "{\"RU\":1800.0,\"US\":44.5,\"EU\":37.07,\"UK\":28.83,\"KZ\":8851.9,\"BY\":51.02}",
+      "pricesJson": "{\"RU\":1800.0,\"US\":44.5,\"EU\":37.07,\"UK\":28.83,\"KZ\":8817.0,\"BY\":50.98}",
       "prices": {
         "RU": 1800.0,
         "US": 44.5,
         "EU": 37.07,
         "UK": 28.83,
-        "KZ": 8851.9,
-        "BY": 51.02
+        "KZ": 8817.0,
+        "BY": 50.98
       }
     },
     {
@@ -14778,14 +14778,14 @@
       "nameEs": "Cilantro molido",
       "nameDe": "Gemahlener Koriander",
       "nameFr": "Coriandre moulue",
-      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.54,\"UK\":14.42,\"KZ\":4425.95,\"BY\":25.51}",
+      "pricesJson": "{\"RU\":900.0,\"US\":22.25,\"EU\":18.53,\"UK\":14.42,\"KZ\":4408.0,\"BY\":25.49}",
       "prices": {
         "RU": 900.0,
         "US": 22.25,
-        "EU": 18.54,
+        "EU": 18.53,
         "UK": 14.42,
-        "KZ": 4425.95,
-        "BY": 25.51
+        "KZ": 4408.0,
+        "BY": 25.49
       }
     },
     {
@@ -14831,14 +14831,14 @@
       "nameEs": "Comino (jeera)",
       "nameDe": "Kreuzkümmel (Jeera)",
       "nameFr": "Cumin (jeera)",
-      "pricesJson": "{\"RU\":1200.0,\"US\":29.67,\"EU\":24.71,\"UK\":19.22,\"KZ\":5901.55,\"BY\":34.01}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":29.67,\"EU\":24.71,\"UK\":19.22,\"KZ\":5878.0,\"BY\":33.99}",
       "prices": {
         "RU": 1200.0,
         "US": 29.67,
         "EU": 24.71,
         "UK": 19.22,
-        "KZ": 5901.55,
-        "BY": 34.01
+        "KZ": 5878.0,
+        "BY": 33.99
       }
     },
     {
@@ -14884,14 +14884,14 @@
       "nameEs": "Semillas de hinojo",
       "nameDe": "Fenchelsamen",
       "nameFr": "Graines de fenouil",
-      "pricesJson": "{\"RU\":800.0,\"US\":19.78,\"EU\":16.48,\"UK\":12.81,\"KZ\":3934.65,\"BY\":22.68}",
+      "pricesJson": "{\"RU\":800.0,\"US\":19.78,\"EU\":16.47,\"UK\":12.81,\"KZ\":3919.0,\"BY\":22.66}",
       "prices": {
         "RU": 800.0,
         "US": 19.78,
-        "EU": 16.48,
+        "EU": 16.47,
         "UK": 12.81,
-        "KZ": 3934.65,
-        "BY": 22.68
+        "KZ": 3919.0,
+        "BY": 22.66
       }
     },
     {
