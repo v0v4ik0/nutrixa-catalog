@@ -18,8 +18,9 @@ Nutrixa Catalog Price Agent
   4. Ценомер — https://tsenomer.ru/produkti/<продукт>/ (открытый мониторинг цен РФ);
   5. поисковая выдача Яндекса / Mail.ru (браузерные заголовки, обработка редиректов);
   6. опциональный свой источник через переменную окружения NUTRIXA_PRICE_API;
-  7. если ни один источник не дал цену — текущая цена сохраняется без изменений
-     (плавная микро-индексация включается только при полной недоступности сети).
+  7. международные регионы (US/EU/UK/KZ/BY): Open Prices API (prices.openfoodfacts.org)
+     → якоря Numbeo/LivingCost → ППС Всемирного банка × курс валют ЦБ РФ;
+     статистика источников пишется в agent.log и manifest.json -> lastRunStats.
 
 Работает на стандартной библиотеке Python 3.
 `requests` и `beautifulsoup4` используются, если установлены (мягкая зависимость);
@@ -53,7 +54,7 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
-from urllib.parse import quote_plus
+from urllib.parse import quote_plus, urlencode
 
 # --------------------------------------------------------------------------------------
 # Пути и константы
@@ -290,17 +291,23 @@ class HttpClient:
             headers.update(extra)
         return headers
 
-    def fetch(self, url: str, extra_headers: Optional[Dict[str, str]] = None) -> Tuple[int, Optional[str]]:
+    def fetch(
+        self,
+        url: str,
+        extra_headers: Optional[Dict[str, str]] = None,
+        timeout: Optional[float] = None,
+    ) -> Tuple[int, Optional[str]]:
         """GET → (HTTP-статус, текст). 0 — сетевая ошибка. Никогда не бросает исключений."""
         with _HTTP_LOCK:
             _HTTP_STATS["requests"] += 1
+        request_timeout = timeout or self.timeout
 
         if requests is not None:
             try:
                 response = self._session().get(
                     url,
                     headers=self._headers(extra_headers),
-                    timeout=self.timeout,
+                    timeout=request_timeout,
                     allow_redirects=True,
                 )
                 if response.status_code == 200:
@@ -319,7 +326,7 @@ class HttpClient:
 
         request = urllib.request.Request(url, headers=self._headers(extra_headers))
         try:
-            with urllib.request.urlopen(request, timeout=self.timeout) as response:  # noqa: S310
+            with urllib.request.urlopen(request, timeout=request_timeout) as response:  # noqa: S310
                 charset = response.headers.get_content_charset() or "utf-8"
                 return response.status, response.read().decode(charset, errors="replace")
         except urllib.error.HTTPError as exc:
@@ -328,9 +335,14 @@ class HttpClient:
             log.debug("urllib ошибка (%s): %s", type(exc).__name__, url[:120])
             return 0, None
 
-    def get(self, url: str, extra_headers: Optional[Dict[str, str]] = None) -> Optional[str]:
+    def get(
+        self,
+        url: str,
+        extra_headers: Optional[Dict[str, str]] = None,
+        timeout: Optional[float] = None,
+    ) -> Optional[str]:
         """Текст ответа при HTTP 200, иначе None."""
-        status, text = self.fetch(url, extra_headers)
+        status, text = self.fetch(url, extra_headers, timeout=timeout)
         return text if status == 200 else None
 
     def get_bytes(self, url: str, insecure_ok: bool = True) -> Optional[bytes]:
@@ -792,7 +804,7 @@ ROSSTAT_MATCHERS: Tuple[Tuple[str, str], ...] = (
     (r"^сметана", "сметана"),
     (r"^творог(?!.*зернист)", "творог"),
     (r"^кефир", "кефир"),
-    (r"^сыр(?!.*(козий|плесен|плавлен|творож))", "сыры твердые"),
+    (r"^сыр\b(?!.*(козий|плесен|плавлен|творож))", "сыры твердые"),
     (r"^яйцо куриное", "яйца куриные"),
     (r"^сахар", "сахар-песок"),
     (r"^соль поваренная", "соль поваренная"),
@@ -802,7 +814,7 @@ ROSSTAT_MATCHERS: Tuple[Tuple[str, str], ...] = (
     (r"^пшено", "пшено"),
     (r"^макарон", "макаронные изделия"),
     (r"^вермишель", "вермишель"),
-    (r"^картофель", "картофель"),
+    (r"^картофель\b", "картофель"),
     (r"^капуста белокочанная", "капуста белокочанная"),
     (r"^лук репчатый", "лук репчатый"),
     (r"^морковь", "морковь"),
@@ -1483,17 +1495,111 @@ NUMBEO_TIMEOUT = 20
 # Резервный открытый индекс цен (USD) для регионов, где Numbeo недоступен.
 LIVINGCOST_SLUGS = {"US": "united-states", "UK": "united-kingdom", "EU": "germany", "KZ": "kazakhstan", "BY": "belarus"}
 
+# Open Prices API (Open Food Facts): открытая база чеков и цен супермаркетов.
+OPENPRICES_CACHE_PATH = BASE_DIR / "openprices_cache.json"
+OPENPRICES_TTL_HOURS = 24
+OPENPRICES_API = "https://prices.openfoodfacts.org/api/v1/prices"
+OPENPRICES_PRODUCTS_API = "https://prices.openfoodfacts.org/api/v1/products"
+OPENPRICES_USER_AGENT = "NutrixaCatalogPriceAgent/1.0 (https://github.com/v0v4ik0/nutrixa-catalog)"
+OPENPRICES_REGIONS = {"US": ("US",), "EU": ("DE",), "UK": ("GB",), "KZ": ("KZ",), "BY": ("BY",)}
+OPENPRICES_CURRENCY = {"US": "USD", "EU": "EUR", "UK": "GBP", "KZ": "KZT", "BY": "BYN"}
+OPENPRICES_RECENT_DAYS = 730
+OPENPRICES_SLEEP = 0.4  # лимит API: 2 запроса/сек
+OPENPRICES_PAGE_SIZE = 25
+OPENPRICES_REQUEST_TIMEOUT = 8.0
+OPENPRICES_BUDGET_SECONDS = 30.0  # максимум сетевого времени Open Prices за один запуск
+
+# nameEn → теги категорий Open Food Facts (Open Prices). Порядок важен: частное раньше общего.
+OPENPRICES_CATEGORY_RULES: Tuple[Tuple[str, Tuple[str, ...]], ...] = (
+    (r"\bchicken breast\b|\bchicken fillet\b|\bchicken filet\b", ("en:chicken-breasts", "en:chickens")),
+    (r"\beggplant\b|\baubagine\b", ()),
+    (r"\begg\b|\beggs\b", ("en:eggs",)),
+    (r"\bchicken\b", ("en:chickens",)),
+    (r"\bturkey\b", ("en:turkeys",)),
+    (r"\bduck\b", ("en:ducks",)),
+    (r"\bmilk chocolate\b|\bchocolate\b", ("en:chocolates",)),
+    (r"\bcoconut milk\b", ("en:coconut-milks",)),
+    (r"\b(almond|soy|soya|oat|rice|hemp|cashew|pea) milk\b|\bplant[- ]based milk\b", ()),
+    (r"\bmilk\b", ("en:milks",)),
+    (r"\bpeanut butter\b", ("en:peanut-butters",)),
+    (r"\bbutter\b", ("en:butters",)),
+    (r"\bsour cream\b", ("en:sour-creams",)),
+    (r"\bice cream\b", ()),
+    (r"\bcream\b", ("en:creams",)),
+    (r"\bcottage cheese\b|\bcurd\b|\btvorog\b", ("en:cottage-cheeses",)),
+    (r"\bcheesecake\b", ()),
+    (r"\bcheese\b", ("en:cheeses",)),
+    (r"\byogurt\b|\byoghurt\b", ("en:yogurts",)),
+    (r"\bkefir\b", ()),
+    (r"\bwhite rice\b", ("en:white-rices", "en:rices")),
+    (r"\brice\b", ("en:rices",)),
+    (r"\bbuckwheat\b|\boat\b|\boatmeal\b", ()),
+    (r"\btomato paste\b|\btomato sauce\b|\bketchup\b", ("en:tomato-pastes",)),
+    (r"\btomato\b", ("en:tomatoes",)),
+    (r"\bbread\b|\bbaguette\b|\bloaf\b|\bsourdough\b|\bciabatta\b|\bfocaccia\b|\bbrioche\b|\bpita\b|\blavash\b|\btortilla\b",
+     ("en:breads",)),
+    (r"\bpasta\b|\bspaghetti\b|\bmacaroni\b|\bnoodles?\b|\bvermicelli\b", ("en:pastas", "en:noodles")),
+    (r"\bflour\b", ("en:flours",)),
+    (r"\bbeef\b|\bveal\b|\bsteak\b|\bribeye\b|\bbrisket\b|\bmince\b", ("en:beef",)),
+    (r"\bpork\b|\bham\b|\bbacon\b", ("en:pork",)),
+    (r"\bsalmon\b", ("en:salmons",)),
+    (r"\btuna\b", ("en:tunas",)),
+    (r"\bcod\b|\bpollock\b|\bfish\b|\bherring\b|\bmackerel\b|\btrout\b|\btilapia\b|\bhalibut\b|\bsea bass\b|\bcarp\b",
+     ("en:fishes",)),
+    (r"\bshrimp\b|\bprawn\b", ("en:shrimps",)),
+    (r"\bolive oil\b", ("en:olive-oils",)),
+    (r"\bsunflower oil\b", ("en:sunflower-oils",)),
+    (r"\boil\b", ("en:vegetable-oils",)),
+    (r"\bpeanut\b|\balmond\b|\bwalnut\b|\bhazelnut\b|\bcashew\b|\bpistachio\b|\bnuts?\b", ("en:nuts",)),
+    (r"\bpotato\b", ("en:potatoes",)),
+    (r"\bcucumber\b|\bpickle", ("en:cucumbers",)),
+    (r"\bonion\b", ("en:onions",)),
+    (r"\bcarrot\b", ("en:carrots",)),
+    (r"\bcabbage\b", ("en:cabbages",)),
+    (r"\bapples?\b", ("en:apples",)),
+    (r"\bbanana\b|\bbananas\b", ("en:bananas",)),
+    (r"\boranges?\b", ("en:oranges",)),
+    (r"\bmandarin\b|\btangerine\b", ("en:mandarins",)),
+    (r"\blemons?\b", ("en:lemons",)),
+    (r"\blime\b", ("en:limes",)),
+    (r"\bgrapes?\b", ("en:grapes",)),
+    (r"\bstrawberr", ("en:strawberries",)),
+    (r"\bblueberr", ("en:blueberries",)),
+    (r"\braspberr", ("en:raspberries",)),
+    (r"\bpeach\b|\bnectarine\b", ("en:peaches",)),
+    (r"\bpears?\b", ("en:pears",)),
+    (r"\bavocado\b", ("en:avocados",)),
+    (r"\bsugar\b", ("en:sugars",)),
+    (r"\bsalt\b", ("en:salts",)),
+    (r"\bhoney\b", ("en:honeys",)),
+    (r"\bcoffee\b", ("en:coffees",)),
+    (r"\btea\b", ("en:teas",)),
+    (r"\bwater\b", ("en:waters",)),
+    (r"\blentil", ("en:lentils",)),
+    (r"\bchickpea", ("en:chickpeas",)),
+    (r"\bbeans?\b", ("en:beans",)),
+    (r"\bmushroom", ("en:mushrooms",)),
+    (r"\blettuce\b", ("en:lettuces",)),
+    (r"\bcoconut\b", ("en:coconuts",)),
+)
+OPENPRICES_EXTRA_EXCLUDES = {
+    "en:milks": r"chocolate|shake|smoothie|candy|bar\b",
+    "en:cheeses": r"cake\b",
+    "en:butters": r"cookie|biscuit|candy|toffee|scotch",
+    "en:creams": r"ice cream|cheese",
+}
+
 # (ключ, шаблон названия продукта в каталоге, подстрока позиции Numbeo, вес позиции в кг)
 ANCHOR_SPECS = (
     ("milk", r"^молоко(?!.*(сух|сгущ|кокос|миндал|соев|овсян|коз|топл|безлакт))", "milk (regular", 1.0),
-    ("bread", r"^хлеб", "fresh white bread", 0.5),
-    ("rice", r"^рис", "white rice", 1.0),
+    ("bread", r"^хлеб\b", "fresh white bread", 0.5),
+    ("rice", r"^рис\b", "white rice", 1.0),
     ("eggs", r"^яйцо куриное", "eggs (12", 0.696),
-    ("cheese", r"^сыр", "local cheese", 1.0),
+    ("cheese", r"^сыр\b(?!.*(козий|плесен|плавлен|творож))", "local cheese", 1.0),
     ("chicken", r"^(куриная грудка|куриное филе|курица)", "chicken fillets", 1.0),
     ("beef", r"^говядина", "beef round", 1.0),
-    ("apples", r"^яблок", "apples", 1.0),
-    ("potato", r"^картофель", "potatoes", 1.0),
+    ("apples", r"^яблоко\b|^яблоки\b", "apples", 1.0),
+    ("potato", r"^картофель\b", "potatoes", 1.0),
 )
 
 WB_PPP_COUNTRY = {"RUS": "RU", "USA": "US", "DEU": "EU", "GBR": "UK", "KAZ": "KZ", "BLR": "BY"}
@@ -1605,6 +1711,449 @@ def anchor_for_name(name: str) -> Optional[str]:
     return None
 
 
+# --------------------------------------------------------------------------------------
+# Open Prices API (prices.openfoodfacts.org) — открытая база цен супермаркетов
+# --------------------------------------------------------------------------------------
+
+_QTY_UNITS = {
+    "kg": 1.0, "kilogram": 1.0, "kilograms": 1.0,
+    "g": 0.001, "gr": 0.001, "gram": 0.001, "grams": 0.001, "г": 0.001, "гр": 0.001,
+    "l": 1.0, "liter": 1.0, "litre": 1.0, "liters": 1.0, "litres": 1.0, "л": 1.0,
+    "ml": 0.001, "milliliter": 0.001, "millilitre": 0.001, "мл": 0.001,
+    "cl": 0.01, "dl": 0.1,
+    "lb": 0.45359237, "lbs": 0.45359237, "pound": 0.45359237, "pounds": 0.45359237,
+    "oz": 0.0283495, "ounce": 0.0283495, "ounces": 0.0283495,
+    "fl oz": 0.0295735, "floz": 0.0295735, "fl. oz": 0.0295735,
+    "gal": 3.78541, "gallon": 3.78541, "gallons": 3.78541,
+    "qt": 0.946353, "quart": 0.946353, "quarts": 0.946353,
+    "pt": 0.473176, "pint": 0.473176, "pints": 0.473176,
+}
+_QTY_UNIT_ALT = (
+    r"fl\.?\s*oz|fluid\s+ounces?|kilograms?|kg|grams?|gr\b|g\b|litres?|liters?|l\b|"
+    r"millilitres?|milliliters?|ml\b|cl\b|dl\b|lbs?|pounds?|ounces?|oz\b|"
+    r"gallons?|gal\b|quarts?|qt\b|pints?|pt\b|гр\b|г\b|мл\b|л\b"
+)
+_QTY_MULTI_RE = re.compile(
+    r"(\d+)\s*[xх×*]\s*(\d+(?:\.\d+)?)\s*(" + _QTY_UNIT_ALT + r")(?![a-zа-я])", re.I
+)
+_QTY_SINGLE_RE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*(" + _QTY_UNIT_ALT + r")(?![a-zа-я])", re.I
+)
+
+
+def _unit_key(raw: str) -> str:
+    return re.sub(r"\s+", " ", raw.lower().replace(".", " ")).strip()
+
+
+def _qty_unit_factor(raw: str) -> Optional[float]:
+    key = _unit_key(raw)
+    key = re.sub(r"\s+", " ", key).strip()
+    if key in _QTY_UNITS:
+        return _QTY_UNITS[key]
+    compact = key.replace(" ", "")
+    if compact in ("floz", "floz"):
+        return 0.0295735
+    if key.startswith("fl") and "oz" in key:
+        return 0.0295735
+    return _QTY_UNITS.get(compact)
+
+
+def parse_product_quantity_kg(text: Any, eggs: bool = False) -> Optional[float]:
+    """«1 l», «500 g», «12 x 33 cl», «1/2 gallon», «10 pcs» (яйца) → килограммы."""
+    if text is None:
+        return None
+    raw = str(text).lower().replace(",", ".").replace("\u00a0", " ")
+    raw = re.sub(r"(\d+)\s*/\s*(\d+)", lambda m: f"{int(m.group(1)) / int(m.group(2)):.4f}", raw)
+    raw = raw.strip()
+    if not raw:
+        return None
+    multi = _QTY_MULTI_RE.search(raw)
+    if multi:
+        factor = _qty_unit_factor(multi.group(3))
+        if factor:
+            return int(multi.group(1)) * float(multi.group(2)) * factor
+    single = _QTY_SINGLE_RE.search(raw)
+    if single:
+        factor = _qty_unit_factor(single.group(2))
+        if factor:
+            return float(single.group(1)) * factor
+    if eggs:
+        count_match = re.fullmatch(r"\s*(\d+)\s*(pcs|pieces|eggs|units|oeufs|stück|stk|шт\.?|x)?\s*", raw)
+        if count_match:
+            count = int(count_match.group(1))
+            if 1 <= count <= 60:
+                return count * 0.058
+    return None
+
+
+def openprices_tags(name_en: str) -> Tuple[str, ...]:
+    low = _normalize_name(name_en)
+    if not low:
+        return ()
+    for pattern, tags in OPENPRICES_CATEGORY_RULES:
+        if re.search(pattern, low):
+            if not tags:
+                return ()
+            first = tags[0]
+            exclude = OPENPRICES_EXTRA_EXCLUDES.get(first)
+            if exclude and re.search(exclude, low):
+                continue
+            return tags
+    return ()
+
+
+def openprices_search_term(name_en: str) -> str:
+    tokens = [
+        token for token in re.findall(r"[a-z]+", (name_en or "").lower())
+        if len(token) >= 3 and token not in {
+            "fresh", "raw", "dried", "frozen", "cooked", "smoked", "salted", "whole",
+            "organic", "ground", "powder", "powdered", "black", "red", "green", "yellow",
+            "large", "small", "medium", "lean", "natural", "classic", "extra", "dry",
+            "boiled", "canned", "pickled", "white", "brown", "sweet", "and", "the", "with",
+            "pcs", "pack", "packed", "food", "product",
+        }
+    ]
+    if not tokens:
+        return ""
+    tokens.sort(key=len, reverse=True)
+    return tokens[0]
+
+
+class OpenPricesSource:
+    """Open Prices API: реальные цены чеков по категориям/названиям, с кэшем 24 часа."""
+
+    name = "Open Prices API"
+
+    def __init__(self, http: HttpClient) -> None:
+        self.http = http
+        self.lock = threading.Lock()
+        self.force_refresh = False
+        self.budget_seconds = OPENPRICES_BUDGET_SECONDS
+        self._run_started: Optional[float] = None
+        self._failed_keys: set = set()
+        self._budget_logged = False
+        self.entries: Dict[str, Any] = {}
+        self.products: Dict[str, Any] = {}
+        self.last_status: Dict[str, int] = {}
+        self.stats: collections.Counter = collections.Counter()
+        self._load()
+
+    def _budget_left(self) -> bool:
+        if self._run_started is None:
+            self._run_started = time.monotonic()
+            return True
+        if time.monotonic() - self._run_started <= self.budget_seconds:
+            return True
+        if not self._budget_logged:
+            self._budget_logged = True
+            log.warning(
+                "Open Prices API: исчерпан бюджет времени %.0f с на запуск — "
+                "оставшиеся продукты считаются через резервный PPP/FX",
+                self.budget_seconds,
+            )
+        return False
+
+    def _load(self) -> None:
+        data = load_json(OPENPRICES_CACHE_PATH, default={}) or {}
+        if isinstance(data.get("entries"), dict):
+            self.entries = data["entries"]
+        if isinstance(data.get("products"), dict):
+            self.products = data["products"]
+
+    def save(self) -> None:
+        with self.lock:
+            entries = dict(self.entries)
+            products = dict(self.products)
+        try:
+            save_json(OPENPRICES_CACHE_PATH, {
+                "updatedAt": utc_now_iso(),
+                "entries": entries,
+                "products": products,
+            })
+        except OSError as exc:
+            log.debug("Open Prices: не удалось сохранить кэш: %s", exc)
+
+    @staticmethod
+    def _fresh(entry: Any, hours: int) -> bool:
+        if not isinstance(entry, dict) or int(entry.get("status") or 0) != 200:
+            return False
+        stamp = entry.get("fetchedAt")
+        if not stamp:
+            return False
+        try:
+            moment = dt.datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+        except ValueError:
+            return False
+        return dt.datetime.now(dt.timezone.utc) - moment < dt.timedelta(hours=hours)
+
+    def _http_json(self, url: str) -> Tuple[Optional[Dict[str, Any]], int]:
+        headers = {
+            "User-Agent": OPENPRICES_USER_AGENT,
+            "Accept": "application/json",
+            "Accept-Language": "en-US,en;q=0.9,ru;q=0.6",
+        }
+        status, text = self.http.fetch(url, extra_headers=headers, timeout=OPENPRICES_REQUEST_TIMEOUT)
+        host_key = "prices.openfoodfacts.org"
+        self.last_status[host_key] = status
+        if status != 200 or not text:
+            self.stats[f"http_{status}"] += 1
+            return None, status
+        try:
+            data = json.loads(text)
+        except Exception as exc:  # noqa: BLE001
+            log.debug("Open Prices: невалидный JSON (%s)", exc)
+            return None, status
+        if not isinstance(data, dict):
+            return None, status
+        return data, status
+
+    @staticmethod
+    def _parse_price_items(data: Dict[str, Any], currency: str, eggs: bool) -> List[float]:
+        values: List[float] = []
+        dated: List[Tuple[str, float]] = []
+        cutoff = (dt.date.today() - dt.timedelta(days=OPENPRICES_RECENT_DAYS)).isoformat()
+        for item in data.get("items") or []:
+            if not isinstance(item, dict):
+                continue
+            price = as_float(item.get("price"))
+            if price is None or price <= 0:
+                continue
+            item_currency = item.get("currency")
+            if item_currency and str(item_currency).upper() != currency:
+                continue
+            if item.get("price_is_discounted"):
+                continue
+            product = item.get("product") if isinstance(item.get("product"), dict) else {}
+            price_per = str(item.get("price_per") or "").upper()
+            if price_per in ("KILOGRAM", "KILOGRAMS", "LITER", "LITRE", "LITERS", "LITRES"):
+                per_kg = price
+            else:
+                quantity = product.get("quantity")
+                if not quantity and product.get("product_quantity") not in (None, ""):
+                    quantity = f"{product.get('product_quantity')} {product.get('product_quantity_unit') or ''}".strip()
+                if not quantity:
+                    quantity = item.get("product_quantity")
+                kg = parse_product_quantity_kg(quantity, eggs=eggs)
+                if not kg or kg <= 0:
+                    continue
+                per_kg = price / kg
+            if not (0.02 <= per_kg <= 100000.0):
+                continue
+            item_date = str(item.get("date") or "")
+            dated.append((item_date, round(per_kg, 2)))
+
+        if not dated:
+            return values
+        fresh = [value for date, value in dated if date and date >= cutoff]
+        chosen = fresh if len(fresh) >= 3 else [value for _, value in dated]
+        return chosen
+
+    def _fetch_json_with_retry(self, url: str) -> Tuple[Optional[Dict[str, Any]], int]:
+        last_status = 0
+        for attempt in (1, 2):
+            data, status = self._http_json(url)
+            last_status = status
+            if status == 200 and data is not None:
+                return data, status
+            if status in (429, 500, 502, 503, 504, 0) and attempt < 2:
+                time.sleep(0.8)
+                continue
+            break
+        return None, last_status
+
+    def _entry(self, key: str, url: str, parser) -> Dict[str, Any]:
+        with self.lock:
+            cached = self.entries.get(key)
+            if cached and not self.force_refresh and self._fresh(cached, OPENPRICES_TTL_HOURS):
+                self.stats["cache_hits"] += 1
+                return cached
+            if key in self._failed_keys:
+                return {"values": [], "url": url, "status": 0, "error": "failed_this_run"}
+
+        if not self._budget_left():
+            self.stats["budget_skips"] += 1
+            return {"values": [], "url": url, "status": 0, "error": "time_budget"}
+
+        data, status = self._fetch_json_with_retry(url)
+        values = parser(data) if data is not None else []
+        if data is None:
+            with self.lock:
+                self._failed_keys.add(key)
+            # Не затираем прошлый удачный кэш сетевой ошибкой.
+            old = self.entries.get(key)
+            if isinstance(old, dict) and old.get("values"):
+                failed = dict(old)
+                failed["lastError"] = f"HTTP {status or 'ERR'}"
+                failed["lastAttemptAt"] = utc_now_iso()
+                self.stats["stale_fallbacks"] += 1
+                return failed
+        entry = {
+            "fetchedAt": utc_now_iso(),
+            "url": url,
+            "status": status,
+            "values": values,
+            "total": (data or {}).get("total") if isinstance(data, dict) else None,
+        }
+        with self.lock:
+            self.entries[key] = entry
+            self.stats["fetched"] += 1
+        self.save()
+        if status:
+            time.sleep(OPENPRICES_SLEEP)
+        return entry
+
+    def _product_codes(self, term: str) -> List[str]:
+        term = term.strip().lower()
+        if not term:
+            return []
+        with self.lock:
+            cached = self.products.get(term)
+            if cached and not self.force_refresh and self._fresh(cached, OPENPRICES_TTL_HOURS):
+                return list(cached.get("codes") or [])
+            if f"products|{term}" in self._failed_keys:
+                return []
+        if not self._budget_left():
+            self.stats["budget_skips"] += 1
+            return []
+        params = {
+            "product_name__like": term,
+            "price_count__gte": 1,
+            "size": 20,
+            "order_by": "-price_count",
+        }
+        url = OPENPRICES_PRODUCTS_API + "?" + urlencode(params)
+        data, status = self._fetch_json_with_retry(url)
+        if data is None:
+            with self.lock:
+                self._failed_keys.add(f"products|{term}")
+            return []
+        codes: List[str] = []
+        for item in (data or {}).get("items") or []:
+            if not isinstance(item, dict):
+                continue
+            name = str(item.get("product_name") or "").lower()
+            code = str(item.get("code") or "").strip()
+            if not code or not name:
+                continue
+            if re.search(rf"\b{re.escape(term)}\b", name):
+                codes.append(code)
+            if len(codes) >= 15:
+                break
+        with self.lock:
+            self.products[term] = {
+                "fetchedAt": utc_now_iso(),
+                "status": status,
+                "codes": codes,
+            }
+        self.save()
+        if status:
+            time.sleep(OPENPRICES_SLEEP)
+        return codes
+
+    @staticmethod
+    def _robust_values(values: List[float]) -> List[float]:
+        if not values:
+            return []
+        med = median(values)
+        if med <= 0:
+            return values
+        filtered = [value for value in values if med / 3.0 <= value <= med * 3.0]
+        return filtered or values
+
+    def lookup(self, ingredient: Dict[str, Any], region: str) -> Tuple[Optional[float], Dict[str, Any]]:
+        if region not in OPENPRICES_REGIONS:
+            return None, {"detail": "Open Prices: регион не поддерживается", "url": ""}
+        currency = OPENPRICES_CURRENCY[region]
+        countries = OPENPRICES_REGIONS[region]
+        name_en = str(ingredient.get("nameEn") or ingredient.get("name") or "")
+        tags = openprices_tags(name_en)
+        tried: List[str] = []
+
+        def fetch_category(tag: str) -> Tuple[List[float], List[str], List[str]]:
+            values: List[float] = []
+            urls: List[str] = []
+            notes: List[str] = []
+            eggs = "egg" in tag
+            date_from = (dt.date.today() - dt.timedelta(days=OPENPRICES_RECENT_DAYS)).isoformat()
+            for cc in countries:
+                params = {
+                    "size": OPENPRICES_PAGE_SIZE,
+                    "product__categories_tags__contains": tag,
+                    "location__osm_address_country_code": cc,
+                    "duplicate_of__isnull": "true",
+                    "date__gte": date_from,
+                    "order_by": "-date",
+                }
+                url = OPENPRICES_API + "?" + urlencode(params)
+                entry = self._entry(
+                    f"cat|{tag}|{cc}|{currency}",
+                    url,
+                    lambda data, cur=currency, is_eggs=eggs: self._parse_price_items(data, cur, is_eggs),
+                )
+                vals = entry.get("values") or []
+                err = entry.get("error") or entry.get("lastError") or ""
+                notes.append(f"{tag}/{cc}: HTTP {entry.get('status')}, n={len(vals)}" + (f" [{err}]" if err else ""))
+                if vals:
+                    values.extend(vals)
+                    urls.append(url)
+            return values, urls, notes
+
+        chosen_values: List[float] = []
+        chosen_urls: List[str] = []
+        tag_used = ""
+        for tag in tags:
+            values, urls, notes = fetch_category(tag)
+            tried.extend(notes)
+            if values:
+                chosen_values, chosen_urls, tag_used = values, urls, tag
+                break
+
+        if not chosen_values and region not in ("KZ", "BY"):
+            term = openprices_search_term(name_en)
+            if term:
+                codes = self._product_codes(term)
+                if not codes:
+                    tried.append(f"поиск '{term}': товаров не найдено")
+                else:
+                    date_from = (dt.date.today() - dt.timedelta(days=OPENPRICES_RECENT_DAYS)).isoformat()
+                    for cc in countries:
+                        params = {
+                            "size": OPENPRICES_PAGE_SIZE,
+                            "product_code__in": ",".join(codes),
+                            "location__osm_address_country_code": cc,
+                            "duplicate_of__isnull": "true",
+                            "date__gte": date_from,
+                            "order_by": "-date",
+                        }
+                        url = OPENPRICES_API + "?" + urlencode(params)
+                        entry = self._entry(
+                            f"name|{term}|{cc}|{currency}",
+                            url,
+                            lambda data, cur=currency: self._parse_price_items(data, cur, False),
+                        )
+                        vals = entry.get("values") or []
+                        err = entry.get("error") or entry.get("lastError") or ""
+                        tried.append(f"поиск '{term}'/{cc}: HTTP {entry.get('status')}, n={len(vals)}" + (f" [{err}]" if err else ""))
+                        if vals:
+                            chosen_values.extend(vals)
+                            chosen_urls.append(url)
+                    if chosen_values:
+                        tag_used = f"name:{term}"
+
+        if not chosen_values:
+            reason = "; ".join(tried[-5:]) if tried else "категория не сопоставлена"
+            return None, {"detail": f"Open Prices API: {reason}", "url": ""}
+
+        clean = self._robust_values(chosen_values)
+        price = round(lower_quartile(clean), 2)
+        detail = (
+            f"Open Prices API ({tag_used}; {','.join(countries)}; "
+            f"{len(clean)} цен; {currency})"
+        )
+        return price, {"detail": detail, "url": chosen_urls[0] if chosen_urls else OPENPRICES_API,
+                       "count": len(clean), "sample": sorted(clean)[:12]}
+
+
 class InternationalPrices:
     """Курсы ЦБ/ЕЦБ + ППС-индексы по открытым данным (Numbeo, Всемирный банк)."""
 
@@ -1612,9 +2161,14 @@ class InternationalPrices:
         self.http = http
         self.fx: Dict[str, float] = {}
         self.anchors: Dict[str, Dict[str, float]] = {}
+        self.anchor_sources: Dict[str, Dict[str, str]] = {}
+        self.anchor_urls: Dict[str, str] = {}
         self.indices: Dict[str, float] = {}
         self.fx_updated_at: Optional[str] = None
         self.ppp_updated_at: Optional[str] = None
+        self.openprices = OpenPricesSource(http)
+        self.offline = False
+        self.health: Dict[str, str] = {}
         self._lock = threading.Lock()
 
     # ---------- курсы ----------
@@ -1667,9 +2221,16 @@ class InternationalPrices:
         if cache.get("fx") and self._fresh(cache.get("fxUpdatedAt")):
             self.fx = {k: float(v) for k, v in cache["fx"].items()}
             self.fx_updated_at = cache.get("fxUpdatedAt")
+            self.health["cbr-xml-daily.ru"] = "кэш актуален"
             return
 
-        rates = self._fetch_fx_cbr() or self._fetch_fx_erapi()
+        rates = self._fetch_fx_cbr()
+        if rates:
+            self.health["cbr-xml-daily.ru"] = "HTTP 200"
+        else:
+            self.health["cbr-xml-daily.ru"] = "недоступен (HTTP/SSL)"
+            rates = self._fetch_fx_erapi()
+            self.health["open.er-api.com"] = "HTTP 200" if rates else "недоступен"
         if rates:
             self.fx = rates
             self.fx_updated_at = utc_now_iso()
@@ -1686,23 +2247,28 @@ class InternationalPrices:
     # ---------- ППС ----------
     def _fetch_numbeo(self, country: str) -> Dict[str, float]:
         url = "https://www.numbeo.com/food-prices/country_result.jsp?country=" + quote_plus(country)
-        for attempt in (1, 2):
-            status, html = self.http.fetch(url)
-            if status == 200 and html:
-                return parse_numbeo_food_prices(html)
-            log.debug("Numbeo (%s): HTTP %s, попытка %d", country, status, attempt)
-            time.sleep(1.0)
+        status, html = self.http.fetch(url, timeout=15.0)
+        if status == 200 and html:
+            parsed = parse_numbeo_food_prices(html)
+            self.health[f"numbeo.com/{country}"] = f"HTTP 200, {len(parsed)} якорей"
+            return parsed
+        self.health[f"numbeo.com/{country}"] = f"HTTP {status or 'ERR'}/timeout"
+        log.debug("Numbeo (%s): HTTP %s", country, status)
         return {}
 
     def _fetch_livingcost(self, slug: str) -> Dict[str, float]:
         status, html = self.http.fetch(f"https://livingcost.org/cost/{slug}")
         if status == 200 and html:
-            return parse_livingcost_food_prices(html)
+            parsed = parse_livingcost_food_prices(html)
+            self.health[f"livingcost.org/{slug}"] = f"HTTP 200, {len(parsed)} якорей"
+            return parsed
+        self.health[f"livingcost.org/{slug}"] = f"HTTP {status or 'ERR'}"
         log.debug("LivingCost (%s): HTTP %s", slug, status)
         return {}
 
     def _fetch_wb_ppp(self) -> Dict[str, float]:
         ppp: Dict[str, float] = {}
+        ok = 0
         for country_code, region in WB_PPP_COUNTRY.items():
             payload = self.http.get(
                 f"https://api.worldbank.org/v2/country/{country_code}/indicator/PA.NUS.PPP"
@@ -1720,30 +2286,53 @@ class InternationalPrices:
                 value = as_float(row.get("value"))
                 if value:
                     ppp[region] = value
+                    ok += 1
                     break
+        self.health["api.worldbank.org"] = f"HTTP 200, {ok}/{len(WB_PPP_COUNTRY)} стран" if ok else "недоступен"
         return ppp
 
     def refresh_ppp(self, force: bool = False) -> None:
         cache = load_json(INTL_CACHE_PATH, default={}) or {}
-        if not force and cache.get("anchors") and self._fresh(cache.get("pppUpdatedAt"), hours=PPP_TTL_DAYS * 24):
+        if (
+            not force
+            and cache.get("anchors")
+            and cache.get("anchorSources")
+            and self._fresh(cache.get("pppUpdatedAt"), hours=PPP_TTL_DAYS * 24)
+        ):
             self.anchors = {
                 region: {k: float(v) for k, v in values.items()}
                 for region, values in cache["anchors"].items()
             }
+            self.anchor_sources = {
+                region: {k: str(v) for k, v in values.items()}
+                for region, values in (cache.get("anchorSources") or {}).items()
+            }
+            self.anchor_urls = {k: str(v) for k, v in (cache.get("anchorUrls") or {}).items()}
             self.ppp_updated_at = cache.get("pppUpdatedAt")
             self.indices = {k: float(v) for k, v in (cache.get("indices") or {}).items()}
+            self.health["anchors"] = f"кэш от {self.ppp_updated_at}"
             return
 
         anchors: Dict[str, Dict[str, float]] = {}
+        anchor_sources: Dict[str, Dict[str, str]] = {}
+        anchor_urls: Dict[str, str] = {}
         for region, countries in NUMBEO_COUNTRIES.items():
             collected: Dict[str, List[float]] = {}
+            used_countries: List[str] = []
             for country in countries:
                 prices = self._fetch_numbeo(country)
+                if prices:
+                    used_countries.append(country)
                 for key, value in prices.items():
                     collected.setdefault(key, []).append(value)
                 time.sleep(SLEEP_BETWEEN_REQUESTS)
             if collected:
                 anchors[region] = {key: round(median(values), 4) for key, values in collected.items()}
+                anchor_sources[region] = {key: "numbeo.com" for key in anchors[region]}
+                first_country = used_countries[0] if used_countries else countries[0]
+                anchor_urls[region] = (
+                    "https://www.numbeo.com/food-prices/country_result.jsp?country=" + quote_plus(first_country)
+                )
 
         # Резерв для регионов без Numbeo: открытый индекс livingcost.org (USD).
         for region in ("US", "EU", "UK", "KZ", "BY"):
@@ -1759,6 +2348,8 @@ class InternationalPrices:
                 anchors[region] = {
                     key: round(value * fx_usd / fx_local, 4) for key, value in usd_prices.items()
                 }
+                anchor_sources[region] = {key: "livingcost.org" for key in usd_prices}
+                anchor_urls[region] = f"https://livingcost.org/cost/{slug}"
                 log.info("LivingCost (%s): %d якорей", region, len(usd_prices))
 
         wb_ppp = self._fetch_wb_ppp()
@@ -1775,13 +2366,15 @@ class InternationalPrices:
             self.indices.setdefault(region, PPP_FALLBACK_INDEX[region])
 
         self.anchors = anchors
+        self.anchor_sources = anchor_sources
+        self.anchor_urls = anchor_urls
         self.ppp_updated_at = utc_now_iso()
         log.info(
             "ППС-индексы: %s",
             ", ".join(f"{r}={self.indices.get(r, 0):.2f}" for r in ("US", "EU", "UK", "KZ", "BY")),
         )
         if anchors:
-            log.info("Numbeo-якоря: %s", ", ".join(f"{r}: {len(v)}" for r, v in anchors.items()))
+            log.info("Якоря: %s", ", ".join(f"{r}: {len(v)}" for r, v in anchors.items()))
 
     def refresh(self, force: bool = False) -> None:
         with self._lock:
@@ -1791,6 +2384,8 @@ class InternationalPrices:
                 "fx": self.fx,
                 "fxUpdatedAt": self.fx_updated_at,
                 "anchors": self.anchors,
+                "anchorSources": self.anchor_sources,
+                "anchorUrls": self.anchor_urls,
                 "indices": self.indices,
                 "pppUpdatedAt": self.ppp_updated_at,
             })
@@ -1818,21 +2413,102 @@ class InternationalPrices:
             if len(implied) >= 3:
                 self.indices[region] = round(median(implied), 3)
 
-    def local_price(self, ingredient: Dict[str, Any], ru_price: float, region: str) -> Optional[float]:
+    def resolve_local(self, ingredient: Dict[str, Any], ru_price: float, region: str) -> Tuple[Optional[float], Dict[str, Any]]:
+        """Цена региона + происхождение: Open Prices → якорь Numbeo/LivingCost → PPP/FX."""
         if region == "RU":
-            return ru_price
+            return round(ru_price, 2), {
+                "kind": "live", "source": "RU", "detail": "цена RU", "url": "",
+            }
         fx = self.fx.get(REGION_CURRENCY[region]) or FX_FALLBACK.get(REGION_CURRENCY[region])
         if not fx or ru_price <= 0:
-            return None
+            return None, {
+                "kind": "unchanged", "source": "none",
+                "detail": "нет курса валют или базовой цены", "url": "",
+            }
 
-        anchor = anchor_for_name(str(ingredient.get("name") or ""))
-        if anchor:
-            local = self.anchors.get(region, {}).get(anchor)
-            if local:
-                return round(float(local), REGION_DECIMALS[region])
+        name = str(ingredient.get("name") or "")
+        anchor = anchor_for_name(name)
+        anchor_local = self.anchors.get(region, {}).get(anchor) if anchor else None
 
+        # 1) Open Prices API — реальные цены чеков по категории/названию.
+        if self.offline:
+            op_price, op_info = None, {"detail": "offline-режим", "url": ""}
+        else:
+            op_price, op_info = self.openprices.lookup(ingredient, region)
+        if op_price is not None:
+            outlier = bool(
+                anchor_local and not (0.45 <= float(op_price) / float(anchor_local) <= 2.2)
+            )
+            if not outlier:
+                return round(float(op_price), REGION_DECIMALS[region]), {
+                    "kind": "live",
+                    "source": "prices.openfoodfacts.org",
+                    "detail": str(op_info.get("detail") or "Open Prices API"),
+                    "url": str(op_info.get("url") or OPENPRICES_API),
+                }
+            log.debug(
+                "Open Prices outlier для «%s»/%s: %.2f vs якорь %.2f — берём якорь",
+                name, region, op_price, anchor_local,
+            )
+        else:
+            outlier = False
+
+        # 2) Якорь Numbeo / LivingCost (актуальные локальные цены базовых продуктов).
+        if anchor_local:
+            domain = self.anchor_sources.get(region, {}).get(
+                anchor, "numbeo.com" if region != "US" else "livingcost.org"
+            )
+            url = self.anchor_urls.get(region) or (
+                "https://www.numbeo.com/food-prices/"
+                if domain == "numbeo.com" else f"https://livingcost.org/cost/{LIVINGCOST_SLUGS.get(region, '')}"
+            )
+            detail = f"якорь '{anchor}' ({domain}): {float(anchor_local):g} {REGION_CURRENCY[region]}/кг"
+            if outlier:
+                detail += "; Open Prices отклонён как выброс"
+            return round(float(anchor_local), REGION_DECIMALS[region]), {
+                "kind": "live", "source": domain, "detail": detail, "url": url,
+            }
+
+        # 3) Резервный пересчёт через ППС и курс валют.
         index = self.indices.get(region) or PPP_FALLBACK_INDEX[region]
-        return round(ru_price / fx * index, REGION_DECIMALS[region])
+        price = round(ru_price / fx * index, REGION_DECIMALS[region])
+        op_reason = str(op_info.get("detail") or "нет цены") if op_price is None else "выброс"
+        return price, {
+            "kind": "fallback",
+            "source": "PPP/FX",
+            "reason": "PPP/FX fallback (нет товара в Open Prices/якорях)",
+            "detail": (
+                f"Fallback PPP×FX: {ru_price:.2f} RUB / {fx:.4f} {REGION_CURRENCY[region]} "
+                f"× ППС {index:.3f} ({op_reason})"
+            ),
+            "url": "",
+        }
+
+    def local_price(self, ingredient: Dict[str, Any], ru_price: float, region: str) -> Optional[float]:
+        price, _ = self.resolve_local(ingredient, ru_price, region)
+        return price
+
+    def health_summary(self) -> str:
+        parts: List[str] = []
+        for key in sorted(self.health):
+            if key.startswith("numbeo.com/") or key.startswith("livingcost.org/"):
+                parts.append(f"{key}: {self.health[key]}")
+        for key in ("cbr-xml-daily.ru", "open.er-api.com", "api.worldbank.org", "anchors"):
+            if key in self.health:
+                parts.append(f"{key}: {self.health[key]}")
+        if self.openprices.last_status:
+            statuses = sorted(set(self.openprices.last_status.values()))
+            parts.append(
+                "prices.openfoodfacts.org: "
+                + ", ".join(f"HTTP {code}" for code in statuses)
+                + f" (fetch {self.openprices.stats.get('fetched', 0)}, cache {self.openprices.stats.get('cache_hits', 0)})"
+            )
+        elif self.openprices.entries:
+            parts.append(
+                "prices.openfoodfacts.org: свежий кэш "
+                f"({len(self.openprices.entries)} запросов, TTL {OPENPRICES_TTL_HOURS}ч)"
+            )
+        return "; ".join(parts) if parts else "нет данных о доступности"
 
 
 def ensure_regional_prices(catalog: Dict[str, Any], intl: InternationalPrices) -> int:
@@ -1883,6 +2559,160 @@ def ensure_regional_prices(catalog: Dict[str, Any], intl: InternationalPrices) -
     return added
 
 
+def new_region_stat() -> Dict[str, Any]:
+    return {
+        "checked": 0,
+        "live": 0,
+        "fallback": 0,
+        "unchanged": 0,
+        "changed": 0,
+        "sources": collections.Counter(),
+        "reasons": collections.Counter(),
+    }
+
+
+def ensure_source_stats(stats: Dict[str, Any]) -> Dict[str, Dict[str, Any]]:
+    source_stats = stats.get("source_stats")
+    if not isinstance(source_stats, dict):
+        source_stats = {}
+    for region in REGIONS:
+        current = source_stats.get(region)
+        if not isinstance(current, dict):
+            current = new_region_stat()
+        for key in ("checked", "live", "fallback", "unchanged", "changed"):
+            current.setdefault(key, 0)
+        for key in ("sources", "reasons"):
+            if not isinstance(current.get(key), collections.Counter):
+                current[key] = collections.Counter(current.get(key) or {})
+        source_stats[region] = current
+    stats["source_stats"] = source_stats
+    return source_stats
+
+
+def record_source_stat(
+    stats: Dict[str, Any],
+    region: str,
+    origin: Optional[Dict[str, Any]],
+    changed: bool,
+) -> None:
+    source_stats = ensure_source_stats(stats)
+    bucket = source_stats[region]
+    bucket["checked"] += 1
+    kind = str((origin or {}).get("kind") or "unchanged")
+    if kind == "live":
+        bucket["live"] += 1
+        source = str((origin or {}).get("source") or "unknown")
+        bucket["sources"][source] += 1
+    elif kind == "fallback":
+        bucket["fallback"] += 1
+        reason = str((origin or {}).get("reason") or "PPP/FX fallback")
+        bucket["reasons"][reason] += 1
+    else:
+        bucket["unchanged"] += 1
+        reason = str((origin or {}).get("reason") or (origin or {}).get("detail") or "нет данных")
+        bucket["reasons"][reason[:140]] += 1
+    if changed:
+        bucket["changed"] += 1
+
+
+def record_unchanged_all(stats: Dict[str, Any], reason: str) -> None:
+    for region in REGIONS:
+        record_source_stat(stats, region, {"kind": "unchanged", "reason": reason}, False)
+
+
+def classify_ru_source(source: str, has_price: bool) -> Dict[str, Any]:
+    """Происхождение цены RU: прямой сетевой источник / fallback / без изменений."""
+    src = (source or "").strip()
+    low = src.lower()
+    if not has_price or not src or "нет данных" in low or low in ("offline", "нет названия"):
+        return {"kind": "unchanged", "source": "none", "detail": src or "нет данных", "reason": src or "нет данных", "url": ""}
+    if "индексац" in low:
+        return {"kind": "fallback", "source": "PPP/FX", "detail": src, "reason": "микро-индексация (сеть недоступна)", "url": ""}
+    if "росстат" in low:
+        return {"kind": "live", "source": "rosstat.gov.ru", "detail": src, "url": "https://rosstat.gov.ru/statistics/price"}
+    if "vkusvill" in low:
+        return {"kind": "live", "source": "vkusvill.ru", "detail": src, "url": "https://vkusvill.ru/search/"}
+    if "масс-маркет" in low:
+        if "metro" in low or "метро" in low:
+            return {"kind": "live", "source": "online.metro-cc.ru", "detail": src, "url": "https://online.metro-cc.ru/search"}
+        if "ашан" in low or "auchan" in low:
+            return {"kind": "live", "source": "auchan.ru", "detail": src, "url": "https://www.auchan.ru/search/"}
+        return {"kind": "live", "source": "retail-catalog", "detail": src, "url": ""}
+    if "ценомер" in low:
+        return {"kind": "live", "source": "tsenomer.ru", "detail": src, "url": "https://tsenomer.ru/produkti/"}
+    if "поиск" in low or "яндекс" in low or "mail.ru" in low or "yandex" in low:
+        return {"kind": "live", "source": "yandex.ru/mail.ru", "detail": src, "url": "https://yandex.ru/search/"}
+    if "свой api" in low:
+        return {"kind": "live", "source": "custom-api", "detail": src, "url": ""}
+    return {"kind": "live", "source": src[:60], "detail": src, "url": ""}
+
+
+def finalize_source_stats(
+    stats: Dict[str, Any],
+    resolver: Optional["PriceResolver"] = None,
+    intl: Optional["InternationalPrices"] = None,
+) -> List[str]:
+    """Превращает счётчики в JSON-сводку, логирует и формирует WARNING при низком live-hit-rate."""
+    source_stats = ensure_source_stats(stats)
+    warnings: List[str] = []
+    health_ru = resolver.health_summary() if resolver is not None else "нет данных"
+    health_intl = intl.health_summary() if intl is not None else "нет данных"
+    for region in REGIONS:
+        bucket = source_stats[region]
+        checked = int(bucket["checked"])
+        live = int(bucket["live"])
+        fallback = int(bucket["fallback"])
+        unchanged = int(bucket["unchanged"])
+        rate = (live / checked * 100.0) if checked else 0.0
+        bucket["liveHitRatePct"] = round(rate, 1)
+        bucket["sources"] = dict(bucket["sources"].most_common())
+        bucket["reasons"] = dict(bucket["reasons"].most_common(6))
+        log.info(
+            "source_stats[%s]: checked=%d live_direct=%d (%.1f%%) fallback_coef=%d unchanged=%d changed=%d sources=%s reasons=%s",
+            region, checked, live, rate, fallback, unchanged, bucket["changed"],
+            bucket["sources"], bucket["reasons"],
+        )
+        if checked and rate < 20.0:
+            reasons_text = "; ".join(f"{key} x{value}" for key, value in bucket["reasons"].items()) or "нет данных"
+            health_text = health_ru if region == "RU" else health_intl
+            message = (
+                f"WARNING: Low live-source hit rate for region {region} "
+                f"({rate:.1f}%: {live}/{checked} live, {fallback} fallback, {unchanged} unchanged). "
+                f"Причины: {reasons_text}. Доступность источников: {health_text}"
+            )
+            warnings.append(message)
+            log.warning(message)
+    stats["warnings"] = warnings
+    return warnings
+
+
+def build_last_run_summary(stats: Dict[str, Any]) -> Dict[str, Any]:
+    source_stats = stats.get("source_stats") or {}
+    regions: Dict[str, Any] = {}
+    for region in REGIONS:
+        bucket = source_stats.get(region) or {}
+        checked = int(bucket.get("checked") or 0)
+        live = int(bucket.get("live") or 0)
+        regions[region] = {
+            "checked": checked,
+            "liveDirect": live,
+            "fallbackCoefficient": int(bucket.get("fallback") or 0),
+            "unchanged": int(bucket.get("unchanged") or 0),
+            "changed": int(bucket.get("changed") or 0),
+            "notChanged": max(0, checked - int(bucket.get("changed") or 0)),
+            "liveHitRatePct": round(live / checked * 100.0, 1) if checked else 0.0,
+            "sources": dict(bucket.get("sources") or {}),
+            "reasons": dict(bucket.get("reasons") or {}),
+        }
+    return {
+        "generatedAt": utc_now_iso(),
+        "checked": int(stats.get("checked") or 0),
+        "updated": int(stats.get("updated") or 0),
+        "regions": regions,
+        "warnings": list(stats.get("warnings") or []),
+    }
+
+
 def update_regional_prices(
     ingredient: Dict[str, Any],
     ru_price: float,
@@ -1890,27 +2720,32 @@ def update_regional_prices(
     stats: Dict[str, Any],
     dry_run: bool,
 ) -> Dict[str, float]:
-    """Пересчитывает цены по регионам с защитой ±15% относительно прошлого запуска."""
+    """Пересчитывает цены по регионам с защитой ±15% и учётом происхождения источника."""
     previous = ingredient.get("prices")
     previous = previous if isinstance(previous, dict) else {}
     prices: Dict[str, float] = {}
     for region in REGIONS:
         if region == "RU":
-            target = round(ru_price, REGION_DECIMALS[region])
-        else:
-            target = intl.local_price(ingredient, ru_price, region)
-            if target is None:
-                if previous.get(region) is not None:
-                    prices[region] = previous[region]
-                continue
-            old = as_float(previous.get(region))
-            if old and old > 0:
-                target, clamped = clamp_price(old, target)
-                if clamped:
-                    stats["regions_clamped"][region] += 1
-        old_value = as_float(previous.get(region))
-        if old_value is None or abs(target - old_value) >= 0.01:
+            prices["RU"] = round(ru_price, REGION_DECIMALS["RU"])
+            continue
+        target, origin = intl.resolve_local(ingredient, ru_price, region)
+        old = as_float(previous.get(region))
+        if target is None:
+            if previous.get(region) is not None:
+                prices[region] = previous[region]
+            record_source_stat(stats, region, origin, False)
+            continue
+        target = round(float(target), REGION_DECIMALS[region])
+        clamped = False
+        if old and old > 0:
+            target, clamped = clamp_price(old, target)
+            target = round(float(target), REGION_DECIMALS[region])
+            if clamped:
+                stats["regions_clamped"][region] += 1
+        changed = old is None or abs(target - old) >= 0.01
+        if changed:
             stats["regions_updated"][region] += 1
+        record_source_stat(stats, region, origin, changed)
         prices[region] = target
 
     if not dry_run:
@@ -1953,6 +2788,22 @@ class PriceResolver:
         self.catalog.probe()
         self.tsenomer.probe()
         self.search.probe()
+
+    def health_summary(self) -> str:
+        pairs = (
+            ("rosstat.gov.ru", self.rosstat),
+            ("online.metro-cc.ru/auchan.ru", self.mass_market),
+            ("vkusvill.ru", self.catalog),
+            ("tsenomer.ru", self.tsenomer),
+            ("yandex.ru/mail.ru", self.search),
+            ("custom-api", self.api),
+        )
+        parts: List[str] = []
+        for label, source in pairs:
+            healthy = getattr(source, "healthy", None)
+            status = "OK" if healthy is True else ("недоступен/0" if healthy is False else "не проверялся")
+            parts.append(f"{label}: {status}")
+        return "; ".join(parts)
 
     def resolve(self, ingredient: Dict[str, Any]) -> Tuple[Optional[float], str]:
         if self.offline:
@@ -2386,8 +3237,10 @@ def update_prices(
         "network": 0,
         "regions_updated": collections.Counter(),
         "regions_clamped": collections.Counter(),
+        "source_stats": {},
         "sample": None,
     }
+    ensure_source_stats(stats)
     if not targets:
         return stats
 
@@ -2422,6 +3275,18 @@ def update_prices(
         if dry_run and stats["sample"] is None:
             stats["sample"] = (str(ingredient.get("name") or ""), dict(prices))
 
+    def finish_product(
+        ingredient: Dict[str, Any],
+        ru_price: float,
+        ru_source: str,
+        has_ru_price: bool,
+        ru_changed: bool,
+        override_origin: Optional[Dict[str, Any]] = None,
+    ) -> None:
+        origin = override_origin or classify_ru_source(ru_source, has_ru_price)
+        record_source_stat(stats, "RU", origin, ru_changed)
+        refresh_regions(ingredient, ru_price)
+
     for position, (ingredient, (new_price, source)) in enumerate(zip(targets, resolved), start=1):
         name = str(ingredient.get("name") or ingredient.get("id") or "?")
         old_price = as_float(ingredient.get("avgPricePerKg"))
@@ -2429,6 +3294,7 @@ def update_prices(
         if old_price is None:
             log.warning("[%d/%d] «%s»: нет исходной цены — пропуск", position, total, name)
             stats["kept"] += 1
+            record_unchanged_all(stats, "нет базовой цены")
             continue
 
         clamped = False
@@ -2441,7 +3307,7 @@ def update_prices(
             if new_price is None:
                 stats["kept"] += 1
                 log.info("[%d/%d] %s: %s — цена оставлена %.2f ₽/кг", position, total, name, source, old_price)
-                refresh_regions(ingredient, old_price)
+                finish_product(ingredient, old_price, source, False, False)
                 continue
         else:
             growth_limit = initial_price * (1.0 + MAX_GROWTH_FROM_INITIAL)
@@ -2454,13 +3320,16 @@ def update_prices(
         if new_price is None:
             stats["kept"] += 1
             log.info("[%d/%d] %s: кандидат вне разумных границ — цена оставлена %.2f ₽/кг", position, total, name, old_price)
-            refresh_regions(ingredient, old_price)
+            finish_product(
+                ingredient, old_price, source, False, False,
+                {"kind": "unchanged", "reason": "кандидат вне разумных границ"},
+            )
             continue
 
         if abs(new_price - old_price) < 0.01:
             stats["kept"] += 1
             log.debug("[%d/%d] %s: без изменений (%.2f ₽/кг, %s)", position, total, name, old_price, source or "источник")
-            refresh_regions(ingredient, old_price)
+            finish_product(ingredient, old_price, source, True, False)
             continue
 
         if capped_total:
@@ -2495,8 +3364,9 @@ def update_prices(
             "new": new_price,
             "source": source,
         })
-        refresh_regions(ingredient, new_price)
+        finish_product(ingredient, new_price, source, True, True)
 
+    finalize_source_stats(stats, resolver, intl)
     return stats
 
 
@@ -2504,7 +3374,12 @@ def update_prices(
 # Manifest и git
 # --------------------------------------------------------------------------------------
 
-def build_manifest(manifest: Dict[str, Any], catalog: Dict[str, Any], bump: bool) -> Dict[str, Any]:
+def build_manifest(
+    manifest: Dict[str, Any],
+    catalog: Dict[str, Any],
+    bump: bool,
+    last_run_stats: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
     updated = dict(manifest)
     if bump:
         updated["version"] = int(manifest.get("version") or 0) + 1
@@ -2513,6 +3388,8 @@ def build_manifest(manifest: Dict[str, Any], catalog: Dict[str, Any], bump: bool
     updated["dishesCount"] = len(catalog["dishes"])
     if "catalogUrl" not in updated:
         updated["catalogUrl"] = "https://raw.githubusercontent.com/v0v4ik0/nutrixa-catalog/main/nutrition_catalog.json"
+    if last_run_stats is not None:
+        updated["lastRunStats"] = last_run_stats
     return updated
 
 
@@ -2591,6 +3468,8 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
         description="Агент обновления каталога Nutrixa: цены, новые рецепты, manifest, git.",
     )
     parser.add_argument("--dry-run", action="store_true", help="проверить несколько продуктов, ничего не записывать и не пушить")
+    parser.add_argument("--audit-sources", action="store_true",
+                        help="диагностика: 5 базовых продуктов × 6 регионов, таблица точных источников/URL (без записи)")
     parser.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE,
                         help=f"сколько продуктов проверять за запуск (по умолчанию {DEFAULT_BATCH_SIZE})")
     parser.add_argument("--limit", type=int, default=None, help="явно ограничить число продуктов в этом запуске")
@@ -2606,6 +3485,169 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     return parser.parse_args(argv)
 
 
+AUDIT_PRODUCTS = (
+    "Куриная грудка",
+    "Молоко 2,5%",
+    "Яйцо куриное",
+    "Рис белый",
+    "Яблоко",
+)
+
+
+def find_audit_ingredients(catalog: Dict[str, Any]) -> List[Tuple[str, Optional[Dict[str, Any]]]]:
+    ingredients = [item for item in catalog.get("ingredients", []) if isinstance(item, dict)]
+    result: List[Tuple[str, Optional[Dict[str, Any]]]] = []
+    for query in AUDIT_PRODUCTS:
+        wanted = _normalize_name(query)
+        match = next(
+            (item for item in ingredients if _normalize_name(str(item.get("name") or "")) == wanted),
+            None,
+        )
+        if match is None:
+            match = next(
+                (item for item in ingredients if _normalize_name(str(item.get("name") or "")).startswith(wanted)),
+                None,
+            )
+        if match is None:
+            match = next(
+                (item for item in ingredients if wanted and wanted in _normalize_name(str(item.get("name") or ""))),
+                None,
+            )
+        result.append((query, match))
+    return result
+
+
+def format_region_price(value: Optional[float], region: str) -> str:
+    if value is None:
+        return "—"
+    decimals = int(REGION_DECIMALS.get(region, 2))
+    return f"{float(value):.{decimals}f} {REGION_CURRENCY.get(region, '')}"
+
+
+def audit_origin_label(origin: Dict[str, Any]) -> str:
+    kind = str((origin or {}).get("kind") or "unchanged")
+    if kind == "live":
+        detail = str(origin.get("detail") or origin.get("source") or "live-source")
+        url = str(origin.get("url") or "")
+        return f"{detail} — {url}" if url else detail
+    if kind == "fallback":
+        return str(origin.get("detail") or "Fallback PPP×FX")
+    detail = str(origin.get("detail") or origin.get("reason") or "нет данных")
+    return f"Fallback: нет данных — цена не изменена ({detail})"
+
+
+def print_audit_table(rows: List[Tuple[str, str, str, str, str]]) -> None:
+    headers = ("Продукт", "Регион", "Старая цена", "Новая цена", "Точный источник (URL/API или Fallback)")
+    widths = [max(len(headers[i]), max((len(row[i]) for row in rows), default=0)) for i in range(4)]
+    print()
+    print(" | ".join(headers[i].ljust(widths[i]) for i in range(4)) + " | " + headers[4])
+    print("-+-".join("-" * width for width in widths) + "-+-" + "-" * len(headers[4]))
+    for row in rows:
+        print(" | ".join(str(row[i]).ljust(widths[i]) for i in range(4)) + " | " + str(row[4]))
+    print()
+
+
+def run_audit_sources(catalog: Dict[str, Any], args: argparse.Namespace) -> int:
+    """Диагностика: 5 продуктов × 6 регионов, точный источник/URL каждой цены (без записи файлов)."""
+    log_separator("AUDIT SOURCES: 5 базовых продуктов × 6 регионов (только диагностика, файлы не изменяются)")
+    state = load_state()
+
+    intl = InternationalPrices(HttpClient())
+    if not args.offline:
+        intl.refresh()
+    else:
+        intl.fx = dict(FX_FALLBACK)
+        intl.indices = dict(PPP_FALLBACK_INDEX)
+        intl.offline = True
+    intl.recompute_indices(catalog)
+
+    resolver = PriceResolver(offline=args.offline)
+    resolver.probe()
+
+    stats: Dict[str, Any] = {
+        "checked": 0,
+        "updated": 0,
+        "clamped": 0,
+        "capped_total": 0,
+        "indexed": 0,
+        "kept": 0,
+        "changes": [],
+        "network": 0,
+        "regions_updated": collections.Counter(),
+        "regions_clamped": collections.Counter(),
+        "source_stats": {},
+        "sample": None,
+    }
+    ensure_source_stats(stats)
+    initial_prices = state.get("initialPrices") or {}
+    rows: List[Tuple[str, str, str, str, str]] = []
+
+    for query, item in find_audit_ingredients(catalog):
+        if item is None:
+            rows.append((query, "—", "—", "—", "продукт не найден в каталоге"))
+            continue
+        name = str(item.get("name") or query)
+        old_ru = as_float(item.get("avgPricePerKg")) or 0.0
+
+        # --- RU ---
+        if args.offline:
+            new_ru = old_ru
+            ru_origin = {"kind": "unchanged", "detail": "offline", "reason": "offline"}
+        else:
+            price_ru, ru_source = resolver.resolve(item)
+            if price_ru is None:
+                new_ru = old_ru
+                ru_origin = classify_ru_source(ru_source, False)
+            else:
+                candidate = price_ru
+                initial = as_float(initial_prices.get(str(item.get("id") or ""))) or old_ru
+                if old_ru > 0:
+                    growth_limit = initial * (1.0 + MAX_GROWTH_FROM_INITIAL)
+                    if candidate > growth_limit:
+                        candidate = round(growth_limit, 2)
+                    candidate, _ = clamp_price(old_ru, candidate)
+                new_ru = sanitize_price(candidate) or old_ru
+                ru_origin = classify_ru_source(ru_source, True)
+        changed_ru = abs(new_ru - old_ru) >= 0.01
+        stats["checked"] += 1
+        record_source_stat(stats, "RU", ru_origin, changed_ru)
+        rows.append((
+            name, "RU", format_region_price(old_ru, "RU"),
+            format_region_price(new_ru, "RU"), audit_origin_label(ru_origin),
+        ))
+
+        # --- Остальные регионы ---
+        old_prices = item.get("prices") if isinstance(item.get("prices"), dict) else {}
+        for region in REGIONS[1:]:
+            old_price = as_float(old_prices.get(region))
+            target, origin = intl.resolve_local(item, new_ru, region)
+            if target is None:
+                new_price = old_price
+                changed = False
+            else:
+                target = round(float(target), REGION_DECIMALS[region])
+                if old_price and old_price > 0:
+                    target, clamped = clamp_price(old_price, target)
+                    target = round(float(target), REGION_DECIMALS[region])
+                    if clamped:
+                        stats["regions_clamped"][region] += 1
+                changed = old_price is None or abs(target - old_price) >= 0.01
+                if changed:
+                    stats["regions_updated"][region] += 1
+                new_price = target
+            record_source_stat(stats, region, origin, changed)
+            rows.append((
+                name, region, format_region_price(old_price, region),
+                format_region_price(new_price, region), audit_origin_label(origin),
+            ))
+
+    print_audit_table(rows)
+    finalize_source_stats(stats, resolver, intl)
+    log.info("AUDIT статусы API: RU: %s | INTL: %s", resolver.health_summary(), intl.health_summary())
+    log.info("AUDIT завершён: строк %d, предупреждений %d", len(rows), len(stats.get("warnings") or []))
+    return 0
+
+
 def main(argv: Optional[Sequence[str]] = None) -> int:
     args = parse_args(argv)
     dry_run: bool = bool(args.dry_run)
@@ -2617,7 +3659,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     started = time.time()
     setup_logging(args.verbose)
     log_separator(
-        f"Nutrixa price agent | dry-run={dry_run} | batch={batch_size} | "
+        f"Nutrixa price agent | dry-run={dry_run} | audit={args.audit_sources} | batch={batch_size} | "
         f"workers={args.workers} | offline={args.offline}"
     )
 
@@ -2634,6 +3676,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         log.warning("Модуль requests не найден — используется стандартный urllib")
     if BeautifulSoup is None:
         log.warning("Модуль bs4 не найден — HTML разбирается регулярными выражениями")
+
+    if args.audit_sources:
+        return run_audit_sources(catalog, args)
 
     # 1. Новые продукты и рецепты из incoming_recipes/
     log.info("Проверка папки incoming_recipes/ …")
@@ -2694,6 +3739,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     else:
         intl.fx = dict(FX_FALLBACK)
         intl.indices = dict(PPP_FALLBACK_INDEX)
+        intl.offline = True
     intl.recompute_indices(catalog)
     prices_added = ensure_regional_prices(catalog, intl)
     if prices_added:
@@ -2775,33 +3821,53 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         log.info("Следующий запуск начнётся с индекса last_index=%s", state["last_index"])
     state["lastRunAt"] = utc_now_iso()
 
-    if not catalog_changed and not counts_changed:
+    last_run_summary = build_last_run_summary(stats)
+    new_manifest = build_manifest(
+        manifest, catalog,
+        bump=bool(catalog_changed or counts_changed),
+        last_run_stats=last_run_summary,
+    )
+    manifest_changed = new_manifest != manifest
+    if not catalog_changed and not counts_changed and not manifest_changed:
+        send_manifest = False
+    else:
+        send_manifest = True
+
+    if not send_manifest:
         log.info("Изменений нет — manifest и git не требуются")
         save_json(STATE_PATH, state)
         log.info("Длительность: %.1f с", time.time() - started)
         return 0
 
     # 5. Сохранение каталога и manifest
-    save_json(CATALOG_PATH, catalog)
-    new_manifest = build_manifest(manifest, catalog, bump=True)
+    if catalog_changed or counts_changed:
+        save_json(CATALOG_PATH, catalog)
     save_json(MANIFEST_PATH, new_manifest)
     save_json(STATE_PATH, state)
-    log.info(
-        "manifest обновлён: v%s → v%s, продуктов %d, блюд %d, updatedAt %s",
-        manifest.get("version"), new_manifest["version"],
-        new_manifest["ingredientsCount"], new_manifest["dishesCount"], new_manifest["updatedAt"],
-    )
+    if int(new_manifest.get("version") or 0) != int(manifest.get("version") or 0):
+        log.info(
+            "manifest обновлён: v%s → v%s, продуктов %d, блюд %d, lastRunStats записан, updatedAt %s",
+            manifest.get("version"), new_manifest["version"],
+            new_manifest["ingredientsCount"], new_manifest["dishesCount"], new_manifest["updatedAt"],
+        )
+    else:
+        log.info(
+            "manifest: lastRunStats обновлён (v%s), продуктов %d, блюд %d",
+            new_manifest.get("version"),
+            new_manifest["ingredientsCount"], new_manifest["dishesCount"],
+        )
 
     # 6. Git
     if args.no_git:
         log.info("git пропущен (--no-git)")
         log.info("Длительность: %.1f с", time.time() - started)
         return 0
-    ok = commit_and_push(int(new_manifest["version"]), push=not args.no_push)
+    ok = commit_and_push(int(new_manifest.get("version") or 0), push=not args.no_push)
     if not ok:
         log.warning("Публикация не завершена — данные сохранены локально, повторный запуск дозапушит изменения")
         return 1
-    log.info("Готово: каталог v%s опубликован за %.1f с", new_manifest["version"], time.time() - started)
+    log.info("Готово: каталог v%s, изменения опубликованы за %.1f с",
+             new_manifest.get("version"), time.time() - started)
     return 0
 
 
