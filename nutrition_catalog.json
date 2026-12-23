@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "ingredients": [
     {
       "id": "chicken_breast",
@@ -32158,18 +32158,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":5.09,\"UK\":3.83,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Yam",
       "nameEs": "Batata",
       "nameDe": "Süßkartoffel",
       "nameFr": "Patate douce",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 5.09,
+        "UK": 3.83,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -32211,18 +32211,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":320.0,\"US\":6.34,\"EU\":5.82,\"UK\":5.06,\"KZ\":1779.0,\"BY\":10.82}",
+      "pricesJson": "{\"RU\":320.0,\"US\":7.29,\"EU\":6.51,\"UK\":4.91,\"KZ\":1851.0,\"BY\":9.2}",
       "nameEn": "Jerusalem artichoke",
       "nameEs": "Topinambur",
       "nameDe": "Topinambur",
       "nameFr": "Topinambour",
       "prices": {
         "RU": 320.0,
-        "US": 6.34,
-        "EU": 5.82,
-        "UK": 5.06,
-        "KZ": 1779.0,
-        "BY": 10.82
+        "US": 7.29,
+        "EU": 6.51,
+        "UK": 4.91,
+        "KZ": 1851.0,
+        "BY": 9.2
       }
     },
     {
@@ -32264,18 +32264,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":13.22,\"UK\":9.97,\"KZ\":3760.0,\"BY\":18.67}",
       "nameEn": "White asparagus",
       "nameEs": "Espárragos blancos",
       "nameDe": "Weißer Spargel",
       "nameFr": "Asperges blanches",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 13.22,
+        "UK": 9.97,
+        "KZ": 3760.0,
+        "BY": 18.67
       }
     },
     {
@@ -32317,18 +32317,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":55.0,\"US\":1.09,\"EU\":1.0,\"UK\":0.87,\"KZ\":306.0,\"BY\":1.86}",
+      "pricesJson": "{\"RU\":55.0,\"US\":1.25,\"EU\":1.12,\"UK\":0.84,\"KZ\":318.0,\"BY\":1.58}",
       "nameEn": "Yellow onion",
       "nameEs": "Cebolla amarilla",
       "nameDe": "Gelbe Zwiebel",
       "nameFr": "Oignon jaune",
       "prices": {
         "RU": 55.0,
-        "US": 1.09,
-        "EU": 1.0,
-        "UK": 0.87,
-        "KZ": 306.0,
-        "BY": 1.86
+        "US": 1.25,
+        "EU": 1.12,
+        "UK": 0.84,
+        "KZ": 318.0,
+        "BY": 1.58
       }
     },
     {
@@ -32370,18 +32370,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":70.0,\"US\":1.39,\"EU\":1.27,\"UK\":1.11,\"KZ\":389.0,\"BY\":2.37}",
+      "pricesJson": "{\"RU\":70.0,\"US\":1.6,\"EU\":1.42,\"UK\":1.07,\"KZ\":405.0,\"BY\":2.01}",
       "nameEn": "White onion",
       "nameEs": "Cebolla blanca",
       "nameDe": "Weiße Zwiebel",
       "nameFr": "Oignon blanc",
       "prices": {
         "RU": 70.0,
-        "US": 1.39,
-        "EU": 1.27,
-        "UK": 1.11,
-        "KZ": 389.0,
-        "BY": 2.37
+        "US": 1.6,
+        "EU": 1.42,
+        "UK": 1.07,
+        "KZ": 405.0,
+        "BY": 2.01
       }
     },
     {
@@ -32423,18 +32423,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":190.0,\"US\":3.76,\"EU\":3.46,\"UK\":3.0,\"KZ\":1056.0,\"BY\":6.42}",
+      "pricesJson": "{\"RU\":190.0,\"US\":4.32,\"EU\":3.87,\"UK\":2.91,\"KZ\":1099.0,\"BY\":5.46}",
       "nameEn": "Plum tomato",
       "nameEs": "Tomate ciruela",
       "nameDe": "Pflaumentomate",
       "nameFr": "Tomate prune",
       "prices": {
         "RU": 190.0,
-        "US": 3.76,
-        "EU": 3.46,
-        "UK": 3.0,
-        "KZ": 1056.0,
-        "BY": 6.42
+        "US": 4.32,
+        "EU": 3.87,
+        "UK": 2.91,
+        "KZ": 1099.0,
+        "BY": 5.46
       }
     },
     {
@@ -32476,25 +32476,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.0,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.48,\"UK\":3.37,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Tomato yellow",
       "nameEs": "Tomate amarillo",
       "nameDe": "Tomatengelb",
       "nameFr": "Jaune tomate",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.0,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.48,
+        "UK": 3.37,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
       "id": "gherkin",
       "name": "Огурец корнишон",
       "category": "Овощи",
-      "avgPricePerKg": 200.0,
+      "avgPricePerKg": 230.0,
       "calories": 15.0,
       "protein": 0.7,
       "fat": 0.1,
@@ -32529,25 +32529,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":200.0,\"US\":3.96,\"EU\":3.64,\"UK\":3.16,\"KZ\":1112.0,\"BY\":6.76}",
+      "pricesJson": "{\"RU\":230.0,\"US\":4.55,\"EU\":4.19,\"UK\":3.53,\"KZ\":1278.8,\"BY\":6.23}",
       "nameEn": "Cucumber gherkin",
       "nameEs": "Pepinillo de pepino",
       "nameDe": "Gurkengurke",
       "nameFr": "Cornichon au concombre",
       "prices": {
-        "RU": 200.0,
-        "US": 3.96,
-        "EU": 3.64,
-        "UK": 3.16,
-        "KZ": 1112.0,
-        "BY": 6.76
+        "RU": 230.0,
+        "US": 4.55,
+        "EU": 4.19,
+        "UK": 3.53,
+        "KZ": 1278.8,
+        "BY": 6.23
       }
     },
     {
       "id": "smooth_cucumber",
       "name": "Огурец гладкий",
       "category": "Овощи",
-      "avgPricePerKg": 130.0,
+      "avgPricePerKg": 149.5,
       "calories": 15.0,
       "protein": 0.7,
       "fat": 0.1,
@@ -32582,18 +32582,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":130.0,\"US\":2.57,\"EU\":2.37,\"UK\":2.05,\"KZ\":723.0,\"BY\":4.39}",
+      "pricesJson": "{\"RU\":149.5,\"US\":2.96,\"EU\":2.73,\"UK\":2.29,\"KZ\":831.45,\"BY\":4.05}",
       "nameEn": "Smooth cucumber",
       "nameEs": "Pepino liso",
       "nameDe": "Glatte Gurke",
       "nameFr": "Concombre lisse",
       "prices": {
-        "RU": 130.0,
-        "US": 2.57,
-        "EU": 2.37,
-        "UK": 2.05,
-        "KZ": 723.0,
-        "BY": 4.39
+        "RU": 149.5,
+        "US": 2.96,
+        "EU": 2.73,
+        "UK": 2.29,
+        "KZ": 831.45,
+        "BY": 4.05
       }
     },
     {
@@ -32635,18 +32635,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":24.41,\"UK\":18.4,\"KZ\":6942.0,\"BY\":34.48}",
       "nameEn": "Habañero pepper",
       "nameEs": "Chile habanero",
       "nameDe": "Habanero-Pfeffer",
       "nameFr": "Poivre de Habanero",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 24.41,
+        "UK": 18.4,
+        "KZ": 6942.0,
+        "BY": 34.48
       }
     },
     {
@@ -32688,18 +32688,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":380.0,\"US\":7.52,\"EU\":6.92,\"UK\":6.0,\"KZ\":2113.0,\"BY\":12.84}",
+      "pricesJson": "{\"RU\":380.0,\"US\":8.65,\"EU\":7.73,\"UK\":5.83,\"KZ\":2198.0,\"BY\":10.91}",
       "nameEn": "Poblano pepper",
       "nameEs": "Chile poblano",
       "nameDe": "Poblano-Pfeffer",
       "nameFr": "Poivre Poblano",
       "prices": {
         "RU": 380.0,
-        "US": 7.52,
-        "EU": 6.92,
-        "UK": 6.0,
-        "KZ": 2113.0,
-        "BY": 12.84
+        "US": 8.65,
+        "EU": 7.73,
+        "UK": 5.83,
+        "KZ": 2198.0,
+        "BY": 10.91
       }
     },
     {
@@ -32741,18 +32741,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":170.0,\"US\":3.37,\"EU\":3.09,\"UK\":2.69,\"KZ\":945.0,\"BY\":5.75}",
+      "pricesJson": "{\"RU\":170.0,\"US\":3.88,\"EU\":3.46,\"UK\":2.61,\"KZ\":983.0,\"BY\":4.89}",
       "nameEn": "Long sweet pepper",
       "nameEs": "Pimiento dulce largo",
       "nameDe": "Langer süßer Pfeffer",
       "nameFr": "Poivron long",
       "prices": {
         "RU": 170.0,
-        "US": 3.37,
-        "EU": 3.09,
-        "UK": 2.69,
-        "KZ": 945.0,
-        "BY": 5.75
+        "US": 3.88,
+        "EU": 3.46,
+        "UK": 2.61,
+        "KZ": 983.0,
+        "BY": 4.89
       }
     },
     {
@@ -32794,18 +32794,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":80.0,\"US\":1.58,\"EU\":1.46,\"UK\":1.26,\"KZ\":445.0,\"BY\":2.7}",
+      "pricesJson": "{\"RU\":80.0,\"US\":1.82,\"EU\":1.63,\"UK\":1.23,\"KZ\":463.0,\"BY\":2.29}",
       "nameEn": "Black radish",
       "nameEs": "Rábano negro",
       "nameDe": "Schwarzer Rettich",
       "nameFr": "Radis noir",
       "prices": {
         "RU": 80.0,
-        "US": 1.58,
-        "EU": 1.46,
-        "UK": 1.26,
-        "KZ": 445.0,
-        "BY": 2.7
+        "US": 1.82,
+        "EU": 1.63,
+        "UK": 1.23,
+        "KZ": 463.0,
+        "BY": 2.29
       }
     },
     {
@@ -32847,25 +32847,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":160.0,\"US\":3.17,\"EU\":2.91,\"UK\":2.53,\"KZ\":890.0,\"BY\":5.41}",
+      "pricesJson": "{\"RU\":160.0,\"US\":3.65,\"EU\":3.25,\"UK\":2.45,\"KZ\":926.0,\"BY\":4.6}",
       "nameEn": "Daikon red",
       "nameEs": "Daikon rojo",
       "nameDe": "Daikon rot",
       "nameFr": "Daïkon rouge",
       "prices": {
         "RU": 160.0,
-        "US": 3.17,
-        "EU": 2.91,
-        "UK": 2.53,
-        "KZ": 890.0,
-        "BY": 5.41
+        "US": 3.65,
+        "EU": 3.25,
+        "UK": 2.45,
+        "KZ": 926.0,
+        "BY": 4.6
       }
     },
     {
       "id": "golden_beet",
       "name": "Свёкла жёлтая",
       "category": "Овощи",
-      "avgPricePerKg": 180.0,
+      "avgPricePerKg": 153.0,
       "calories": 43.0,
       "protein": 1.6,
       "fat": 0.2,
@@ -32900,25 +32900,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1001.0,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":153.0,\"US\":3.78,\"EU\":3.11,\"UK\":2.41,\"KZ\":885.0,\"BY\":5.17}",
       "nameEn": "Yellow beets",
       "nameEs": "Remolacha amarilla",
       "nameDe": "Gelbe Rüben",
       "nameFr": "Betteraves jaunes",
       "prices": {
-        "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1001.0,
-        "BY": 6.08
+        "RU": 153.0,
+        "US": 3.78,
+        "EU": 3.11,
+        "UK": 2.41,
+        "KZ": 885.0,
+        "BY": 5.17
       }
     },
     {
       "id": "mini_carrot",
       "name": "Морковь мини",
       "category": "Овощи",
-      "avgPricePerKg": 220.0,
+      "avgPricePerKg": 187.0,
       "calories": 41.0,
       "protein": 0.9,
       "fat": 0.2,
@@ -32953,18 +32953,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.0,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":187.0,\"US\":4.62,\"EU\":3.8,\"UK\":2.96,\"KZ\":1082.0,\"BY\":6.32}",
       "nameEn": "Mini carrots",
       "nameEs": "Mini zanahorias",
       "nameDe": "Mini-Karotten",
       "nameFr": "Mini-carottes",
       "prices": {
-        "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.0,
-        "BY": 7.44
+        "RU": 187.0,
+        "US": 4.62,
+        "EU": 3.8,
+        "UK": 2.96,
+        "KZ": 1082.0,
+        "BY": 6.32
       }
     },
     {
@@ -33006,18 +33006,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.0,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.48,\"UK\":3.37,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Chinese eggplant",
       "nameEs": "Berenjena china",
       "nameDe": "Chinesische Aubergine",
       "nameFr": "Aubergine chinoise",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.0,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.48,
+        "UK": 3.37,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
@@ -33059,18 +33059,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":6.1,\"UK\":4.6,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "White eggplant",
       "nameEs": "Berenjena blanca",
       "nameDe": "Weiße Aubergine",
       "nameFr": "Aubergine blanche",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 6.1,
+        "UK": 4.6,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -33112,18 +33112,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1557.0,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.7,\"UK\":4.29,\"KZ\":1620.0,\"BY\":8.04}",
       "nameEn": "Red leaf salad",
       "nameEs": "Ensalada de hojas rojas",
       "nameDe": "Roter Blattsalat",
       "nameFr": "Salade de feuilles rouges",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1557.0,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.7,
+        "UK": 4.29,
+        "KZ": 1620.0,
+        "BY": 8.04
       }
     },
     {
@@ -33165,18 +33165,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1446.0,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.29,\"UK\":3.99,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Oakleaf lettuce",
       "nameEs": "Lechuga de hoja de roble",
       "nameDe": "Eichblattsalat",
       "nameFr": "Laitue feuille de chêne",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1446.0,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.29,
+        "UK": 3.99,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
@@ -33218,18 +33218,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":11.19,\"UK\":8.43,\"KZ\":3182.0,\"BY\":15.8}",
       "nameEn": "Field salad",
       "nameEs": "Ensalada de campo",
       "nameDe": "Feldsalat",
       "nameFr": "Salade des champs",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 11.19,
+        "UK": 8.43,
+        "KZ": 3182.0,
+        "BY": 15.8
       }
     },
     {
@@ -33271,18 +33271,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":9.15,\"UK\":6.9,\"KZ\":2603.0,\"BY\":12.93}",
       "nameEn": "Mizuna",
       "nameEs": "Mizuna",
       "nameDe": "Mizuna",
       "nameFr": "Mizuna",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 9.15,
+        "UK": 6.9,
+        "KZ": 2603.0,
+        "BY": 12.93
       }
     },
     {
@@ -33324,18 +33324,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":420.0,\"US\":8.32,\"EU\":7.64,\"UK\":6.64,\"KZ\":2335.0,\"BY\":14.2}",
+      "pricesJson": "{\"RU\":420.0,\"US\":9.57,\"EU\":8.54,\"UK\":6.44,\"KZ\":2430.0,\"BY\":12.07}",
       "nameEn": "Tatsoi",
       "nameEs": "Tatsoi",
       "nameDe": "Tatsoi",
       "nameFr": "Tatsoi",
       "prices": {
         "RU": 420.0,
-        "US": 8.32,
-        "EU": 7.64,
-        "UK": 6.64,
-        "KZ": 2335.0,
-        "BY": 14.2
+        "US": 9.57,
+        "EU": 8.54,
+        "UK": 6.44,
+        "KZ": 2430.0,
+        "BY": 12.07
       }
     },
     {
@@ -33377,18 +33377,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":7.12,\"UK\":5.37,\"KZ\":2025.0,\"BY\":10.06}",
       "nameEn": "Bok choy mini",
       "nameEs": "Mini bok choy",
       "nameDe": "Bok Choi Mini",
       "nameFr": "Mini-bok choy",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 7.12,
+        "UK": 5.37,
+        "KZ": 2025.0,
+        "BY": 10.06
       }
     },
     {
@@ -33430,18 +33430,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.0,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.48,\"UK\":3.37,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Mustard leaves",
       "nameEs": "Hojas de mostaza",
       "nameDe": "Senfblätter",
       "nameFr": "Feuilles de moutarde",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.0,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.48,
+        "UK": 3.37,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
@@ -33483,18 +33483,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":380.0,\"US\":7.52,\"EU\":6.92,\"UK\":6.0,\"KZ\":2113.0,\"BY\":12.84}",
+      "pricesJson": "{\"RU\":380.0,\"US\":8.65,\"EU\":7.73,\"UK\":5.83,\"KZ\":2198.0,\"BY\":10.91}",
       "nameEn": "Broccoli rabe",
       "nameEs": "Brócoli rabe",
       "nameDe": "Brokkoli-Rabe",
       "nameFr": "Brocoli-rave",
       "prices": {
         "RU": 380.0,
-        "US": 7.52,
-        "EU": 6.92,
-        "UK": 6.0,
-        "KZ": 2113.0,
-        "BY": 12.84
+        "US": 8.65,
+        "EU": 7.73,
+        "UK": 5.83,
+        "KZ": 2198.0,
+        "BY": 10.91
       }
     },
     {
@@ -33536,18 +33536,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":160.0,\"US\":3.17,\"EU\":2.91,\"UK\":2.53,\"KZ\":890.0,\"BY\":5.41}",
+      "pricesJson": "{\"RU\":160.0,\"US\":3.65,\"EU\":3.25,\"UK\":2.45,\"KZ\":926.0,\"BY\":4.6}",
       "nameEn": "Kohlrabi purple",
       "nameEs": "Colinabo morado",
       "nameDe": "Kohlrabi lila",
       "nameFr": "Chou-rave violet",
       "prices": {
         "RU": 160.0,
-        "US": 3.17,
-        "EU": 2.91,
-        "UK": 2.53,
-        "KZ": 890.0,
-        "BY": 5.41
+        "US": 3.65,
+        "EU": 3.25,
+        "UK": 2.45,
+        "KZ": 926.0,
+        "BY": 4.6
       }
     },
     {
@@ -33589,18 +33589,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":9.15,\"UK\":6.9,\"KZ\":2603.0,\"BY\":12.93}",
       "nameEn": "Kozelets",
       "nameEs": "Kozelets",
       "nameDe": "Kozelets",
       "nameFr": "Kozelets",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 9.15,
+        "UK": 6.9,
+        "KZ": 2603.0,
+        "BY": 12.93
       }
     },
     {
@@ -33642,18 +33642,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":480.0,\"US\":9.5,\"EU\":8.74,\"UK\":7.58,\"KZ\":2669.0,\"BY\":16.22}",
+      "pricesJson": "{\"RU\":480.0,\"US\":10.92,\"EU\":9.76,\"UK\":7.36,\"KZ\":2777.0,\"BY\":13.79}",
       "nameEn": "Scorzonera",
       "nameEs": "Scorzonera",
       "nameDe": "Scorzonera",
       "nameFr": "Scorsonère",
       "prices": {
         "RU": 480.0,
-        "US": 9.5,
-        "EU": 8.74,
-        "UK": 7.58,
-        "KZ": 2669.0,
-        "BY": 16.22
+        "US": 10.92,
+        "EU": 9.76,
+        "UK": 7.36,
+        "KZ": 2777.0,
+        "BY": 13.79
       }
     },
     {
@@ -33695,18 +33695,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":6.1,\"UK\":4.6,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "Oat root",
       "nameEs": "Raíz de avena",
       "nameDe": "Haferwurzel",
       "nameFr": "Racine d'avoine",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 6.1,
+        "UK": 4.6,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -33748,18 +33748,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":380.0,\"US\":7.52,\"EU\":6.92,\"UK\":6.0,\"KZ\":2113.0,\"BY\":12.84}",
+      "pricesJson": "{\"RU\":380.0,\"US\":8.65,\"EU\":7.73,\"UK\":5.83,\"KZ\":2198.0,\"BY\":10.91}",
       "nameEn": "Jicama",
       "nameEs": "Jícama",
       "nameDe": "Jicama",
       "nameFr": "Jicama",
       "prices": {
         "RU": 380.0,
-        "US": 7.52,
-        "EU": 6.92,
-        "UK": 6.0,
-        "KZ": 2113.0,
-        "BY": 12.84
+        "US": 8.65,
+        "EU": 7.73,
+        "UK": 5.83,
+        "KZ": 2198.0,
+        "BY": 10.91
       }
     },
     {
@@ -33801,18 +33801,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1557.0,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.7,\"UK\":4.29,\"KZ\":1620.0,\"BY\":8.04}",
       "nameEn": "Chayote",
       "nameEs": "Chayote",
       "nameDe": "Chayote",
       "nameFr": "Chayote",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1557.0,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.7,
+        "UK": 4.29,
+        "KZ": 1620.0,
+        "BY": 8.04
       }
     },
     {
@@ -33854,18 +33854,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":420.0,\"US\":8.32,\"EU\":7.64,\"UK\":6.64,\"KZ\":2335.0,\"BY\":14.2}",
+      "pricesJson": "{\"RU\":420.0,\"US\":9.57,\"EU\":8.54,\"UK\":6.44,\"KZ\":2430.0,\"BY\":12.07}",
       "nameEn": "Bitter melon",
       "nameEs": "Melón amargo",
       "nameDe": "Bittere Melone",
       "nameFr": "Melon amer",
       "prices": {
         "RU": 420.0,
-        "US": 8.32,
-        "EU": 7.64,
-        "UK": 6.64,
-        "KZ": 2335.0,
-        "BY": 14.2
+        "US": 9.57,
+        "EU": 8.54,
+        "UK": 6.44,
+        "KZ": 2430.0,
+        "BY": 12.07
       }
     },
     {
@@ -33907,18 +33907,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":7.12,\"UK\":5.37,\"KZ\":2025.0,\"BY\":10.06}",
       "nameEn": "Luffa",
       "nameEs": "Luffa",
       "nameDe": "Luffa",
       "nameFr": "Luffa",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 7.12,
+        "UK": 5.37,
+        "KZ": 2025.0,
+        "BY": 10.06
       }
     },
     {
@@ -33960,18 +33960,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":150.0,\"US\":2.97,\"EU\":2.73,\"UK\":2.37,\"KZ\":834.0,\"BY\":5.07}",
+      "pricesJson": "{\"RU\":150.0,\"US\":3.42,\"EU\":3.05,\"UK\":2.3,\"KZ\":868.0,\"BY\":4.31}",
       "nameEn": "Wax pumpkin",
       "nameEs": "Calabaza de cera",
       "nameDe": "Wachskürbis",
       "nameFr": "Citrouille de cire",
       "prices": {
         "RU": 150.0,
-        "US": 2.97,
-        "EU": 2.73,
-        "UK": 2.37,
-        "KZ": 834.0,
-        "BY": 5.07
+        "US": 3.42,
+        "EU": 3.05,
+        "UK": 2.3,
+        "KZ": 868.0,
+        "BY": 4.31
       }
     },
     {
@@ -34013,18 +34013,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1001.0,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.66,\"UK\":2.76,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Acorn pumpkin",
       "nameEs": "Calabaza bellota",
       "nameDe": "Eichelkürbis",
       "nameFr": "Citrouille gland",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1001.0,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.66,
+        "UK": 2.76,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -34066,18 +34066,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1001.0,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.66,\"UK\":2.76,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Delicata pumpkin",
       "nameEs": "Calabaza delicada",
       "nameDe": "Delicata-Kürbis",
       "nameFr": "Citrouille délicate",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1001.0,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.66,
+        "UK": 2.76,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -34119,18 +34119,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":190.0,\"US\":3.76,\"EU\":3.46,\"UK\":3.0,\"KZ\":1056.0,\"BY\":6.42}",
+      "pricesJson": "{\"RU\":190.0,\"US\":4.32,\"EU\":3.87,\"UK\":2.91,\"KZ\":1099.0,\"BY\":5.46}",
       "nameEn": "Spaghetti pumpkin",
       "nameEs": "Calabaza espagueti",
       "nameDe": "Spaghetti-Kürbis",
       "nameFr": "Citrouille spaghetti",
       "prices": {
         "RU": 190.0,
-        "US": 3.76,
-        "EU": 3.46,
-        "UK": 3.0,
-        "KZ": 1056.0,
-        "BY": 6.42
+        "US": 4.32,
+        "EU": 3.87,
+        "UK": 2.91,
+        "KZ": 1099.0,
+        "BY": 5.46
       }
     },
     {
@@ -34172,18 +34172,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":150.0,\"US\":2.97,\"EU\":2.73,\"UK\":2.37,\"KZ\":834.0,\"BY\":5.07}",
+      "pricesJson": "{\"RU\":150.0,\"US\":3.42,\"EU\":3.05,\"UK\":2.3,\"KZ\":868.0,\"BY\":4.31}",
       "nameEn": "Patisson yellow",
       "nameEs": "Amarillo patisson",
       "nameDe": "Patissongelb",
       "nameFr": "Patisson jaune",
       "prices": {
         "RU": 150.0,
-        "US": 2.97,
-        "EU": 2.73,
-        "UK": 2.37,
-        "KZ": 834.0,
-        "BY": 5.07
+        "US": 3.42,
+        "EU": 3.05,
+        "UK": 2.3,
+        "KZ": 868.0,
+        "BY": 4.31
       }
     },
     {
@@ -34225,18 +34225,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":11.19,\"UK\":8.43,\"KZ\":3182.0,\"BY\":15.8}",
       "nameEn": "Lotus root",
       "nameEs": "Raíz de loto",
       "nameDe": "Lotuswurzel",
       "nameFr": "Racine de lotus",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 11.19,
+        "UK": 8.43,
+        "KZ": 3182.0,
+        "BY": 15.8
       }
     },
     {
@@ -34278,18 +34278,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":9.15,\"UK\":6.9,\"KZ\":2603.0,\"BY\":12.93}",
       "nameEn": "Bamboo shoots",
       "nameEs": "Brotes de bambú",
       "nameDe": "Bambussprossen",
       "nameFr": "Pousses de bambou",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 9.15,
+        "UK": 6.9,
+        "KZ": 2603.0,
+        "BY": 12.93
       }
     },
     {
@@ -34331,18 +34331,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":18.31,\"UK\":13.8,\"KZ\":5206.0,\"BY\":25.86}",
       "nameEn": "Heart of palm",
       "nameEs": "Corazón de palma",
       "nameDe": "Herz aus Palme",
       "nameFr": "Coeur de palmier",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 18.31,
+        "UK": 13.8,
+        "KZ": 5206.0,
+        "BY": 25.86
       }
     },
     {
@@ -34384,18 +34384,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":9.15,\"UK\":6.9,\"KZ\":2603.0,\"BY\":12.93}",
       "nameEn": "Water chestnut",
       "nameEs": "Castaña de agua",
       "nameDe": "Wasserkastanie",
       "nameFr": "Châtaigne d'eau",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 9.15,
+        "UK": 6.9,
+        "KZ": 2603.0,
+        "BY": 12.93
       }
     },
     {
@@ -34437,18 +34437,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.0,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.88,\"UK\":3.68,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Parsley root",
       "nameEs": "Raíz de perejil",
       "nameDe": "Petersilienwurzel",
       "nameFr": "Racine de persil",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.0,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.88,
+        "UK": 3.68,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -34490,18 +34490,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":5.09,\"UK\":3.83,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Leaf celery",
       "nameEs": "Apio de hoja",
       "nameDe": "Blattsellerie",
       "nameFr": "Céleri en feuilles",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 5.09,
+        "UK": 3.83,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -34543,18 +34543,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":13.22,\"UK\":9.97,\"KZ\":3760.0,\"BY\":18.67}",
       "nameEn": "Chervil",
       "nameEs": "Perifollo",
       "nameDe": "Kerbel",
       "nameFr": "Cerfeuil",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 13.22,
+        "UK": 9.97,
+        "KZ": 3760.0,
+        "BY": 18.67
       }
     },
     {
@@ -34596,18 +34596,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":18.31,\"UK\":13.8,\"KZ\":5206.0,\"BY\":25.86}",
       "nameEn": "Savory",
       "nameEs": "Sabroso",
       "nameDe": "Bohnenkraut",
       "nameFr": "Sarriette",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 18.31,
+        "UK": 13.8,
+        "KZ": 5206.0,
+        "BY": 25.86
       }
     },
     {
@@ -34649,18 +34649,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":10.17,\"UK\":7.67,\"KZ\":2892.0,\"BY\":14.36}",
       "nameEn": "Lovage",
       "nameEs": "Apio",
       "nameDe": "Liebstöckel",
       "nameFr": "Livèche",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 10.17,
+        "UK": 7.67,
+        "KZ": 2892.0,
+        "BY": 14.36
       }
     },
     {
@@ -34702,18 +34702,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1446.0,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.29,\"UK\":3.99,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Sorrel",
       "nameEs": "Alazán",
       "nameDe": "Sauerampfer",
       "nameFr": "Oseille",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1446.0,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.29,
+        "UK": 3.99,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
@@ -34755,18 +34755,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":320.0,\"US\":6.34,\"EU\":5.82,\"UK\":5.06,\"KZ\":1779.0,\"BY\":10.82}",
+      "pricesJson": "{\"RU\":320.0,\"US\":7.29,\"EU\":6.51,\"UK\":4.91,\"KZ\":1851.0,\"BY\":9.2}",
       "nameEn": "Nettle",
       "nameEs": "Ortiga",
       "nameDe": "Nessel",
       "nameFr": "Ortie",
       "prices": {
         "RU": 320.0,
-        "US": 6.34,
-        "EU": 5.82,
-        "UK": 5.06,
-        "KZ": 1779.0,
-        "BY": 10.82
+        "US": 7.29,
+        "EU": 6.51,
+        "UK": 4.91,
+        "KZ": 1851.0,
+        "BY": 9.2
       }
     },
     {
@@ -34808,18 +34808,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":420.0,\"US\":8.32,\"EU\":7.64,\"UK\":6.64,\"KZ\":2335.0,\"BY\":14.2}",
+      "pricesJson": "{\"RU\":420.0,\"US\":9.57,\"EU\":8.54,\"UK\":6.44,\"KZ\":2430.0,\"BY\":12.07}",
       "nameEn": "Dandelion leaves",
       "nameEs": "Hojas de diente de león",
       "nameDe": "Löwenzahnblätter",
       "nameFr": "Feuilles de pissenlit",
       "prices": {
         "RU": 420.0,
-        "US": 8.32,
-        "EU": 7.64,
-        "UK": 6.64,
-        "KZ": 2335.0,
-        "BY": 14.2
+        "US": 9.57,
+        "EU": 8.54,
+        "UK": 6.44,
+        "KZ": 2430.0,
+        "BY": 12.07
       }
     },
     {
@@ -34861,18 +34861,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":12.21,\"UK\":9.2,\"KZ\":3471.0,\"BY\":17.24}",
       "nameEn": "Cheremsha",
       "nameEs": "Cheremsha",
       "nameDe": "Tscheremscha",
       "nameFr": "Cheremsha",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 12.21,
+        "UK": 9.2,
+        "KZ": 3471.0,
+        "BY": 17.24
       }
     },
     {
@@ -34914,18 +34914,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":11.19,\"UK\":8.43,\"KZ\":3182.0,\"BY\":15.8}",
       "nameEn": "Purslane",
       "nameEs": "Verdolaga",
       "nameDe": "Portulak",
       "nameFr": "Purslane",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 11.19,
+        "UK": 8.43,
+        "KZ": 3182.0,
+        "BY": 15.8
       }
     },
     {
@@ -34967,18 +34967,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":380.0,\"US\":7.52,\"EU\":6.92,\"UK\":6.0,\"KZ\":2113.0,\"BY\":12.84}",
+      "pricesJson": "{\"RU\":380.0,\"US\":8.65,\"EU\":7.73,\"UK\":5.83,\"KZ\":2198.0,\"BY\":10.91}",
       "nameEn": "Amaranth leaves",
       "nameEs": "Hojas de amaranto",
       "nameDe": "Amaranthblätter",
       "nameFr": "Feuilles d'amarante",
       "prices": {
         "RU": 380.0,
-        "US": 7.52,
-        "EU": 6.92,
-        "UK": 6.0,
-        "KZ": 2113.0,
-        "BY": 12.84
+        "US": 8.65,
+        "EU": 7.73,
+        "UK": 5.83,
+        "KZ": 2198.0,
+        "BY": 10.91
       }
     },
     {
@@ -35020,18 +35020,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":13.22,\"UK\":9.97,\"KZ\":3760.0,\"BY\":18.67}",
       "nameEn": "Fenugreek leaves",
       "nameEs": "Hojas de fenogreco",
       "nameDe": "Bockshornkleeblätter",
       "nameFr": "Feuilles de fenugrec",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 13.22,
+        "UK": 9.97,
+        "KZ": 3760.0,
+        "BY": 18.67
       }
     },
     {
@@ -35073,18 +35073,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":850.0,\"US\":16.83,\"EU\":15.47,\"UK\":13.43,\"KZ\":4726.0,\"BY\":28.73}",
+      "pricesJson": "{\"RU\":850.0,\"US\":19.35,\"EU\":17.29,\"UK\":13.03,\"KZ\":4917.0,\"BY\":24.42}",
       "nameEn": "Curry leaves",
       "nameEs": "Hojas de curry",
       "nameDe": "Curryblätter",
       "nameFr": "Feuilles de curry",
       "prices": {
         "RU": 850.0,
-        "US": 16.83,
-        "EU": 15.47,
-        "UK": 13.43,
-        "KZ": 4726.0,
-        "BY": 28.73
+        "US": 19.35,
+        "EU": 17.29,
+        "UK": 13.03,
+        "KZ": 4917.0,
+        "BY": 24.42
       }
     },
     {
@@ -35126,18 +35126,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":420.0,\"US\":8.32,\"EU\":7.64,\"UK\":6.64,\"KZ\":2335.0,\"BY\":14.2}",
+      "pricesJson": "{\"RU\":420.0,\"US\":9.57,\"EU\":8.54,\"UK\":6.44,\"KZ\":2430.0,\"BY\":12.07}",
       "nameEn": "Crimini",
       "nameEs": "Crimini",
       "nameDe": "Crimini",
       "nameFr": "Crimini",
       "prices": {
         "RU": 420.0,
-        "US": 8.32,
-        "EU": 7.64,
-        "UK": 6.64,
-        "KZ": 2335.0,
-        "BY": 14.2
+        "US": 9.57,
+        "EU": 8.54,
+        "UK": 6.44,
+        "KZ": 2430.0,
+        "BY": 12.07
       }
     },
     {
@@ -35179,18 +35179,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":480.0,\"US\":9.5,\"EU\":8.74,\"UK\":7.58,\"KZ\":2669.0,\"BY\":16.22}",
+      "pricesJson": "{\"RU\":480.0,\"US\":10.92,\"EU\":9.76,\"UK\":7.36,\"KZ\":2777.0,\"BY\":13.79}",
       "nameEn": "Portobello",
       "nameEs": "Portobello",
       "nameDe": "Portobello",
       "nameFr": "Portobello",
       "prices": {
         "RU": 480.0,
-        "US": 9.5,
-        "EU": 8.74,
-        "UK": 7.58,
-        "KZ": 2669.0,
-        "BY": 16.22
+        "US": 10.92,
+        "EU": 9.76,
+        "UK": 7.36,
+        "KZ": 2777.0,
+        "BY": 13.79
       }
     },
     {
@@ -35232,18 +35232,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":22.38,\"UK\":16.86,\"KZ\":6363.0,\"BY\":31.6}",
       "nameEn": "Maitake",
       "nameEs": "Maitake",
       "nameDe": "Maitake",
       "nameFr": "Maïtaké",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 22.38,
+        "UK": 16.86,
+        "KZ": 6363.0,
+        "BY": 31.6
       }
     },
     {
@@ -35285,18 +35285,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":18.31,\"UK\":13.8,\"KZ\":5206.0,\"BY\":25.86}",
       "nameEn": "Crested hedgehog",
       "nameEs": "Erizo crestado",
       "nameDe": "Schopfigel",
       "nameFr": "Hérisson à crête",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 18.31,
+        "UK": 13.8,
+        "KZ": 5206.0,
+        "BY": 25.86
       }
     },
     {
@@ -35338,18 +35338,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":3500.0,\"US\":69.3,\"EU\":63.7,\"UK\":55.3,\"KZ\":19460.0,\"BY\":118.3}",
+      "pricesJson": "{\"RU\":3500.0,\"US\":79.69,\"EU\":71.2,\"UK\":53.66,\"KZ\":20247.0,\"BY\":100.55}",
       "nameEn": "Reishi",
       "nameEs": "Reishi",
       "nameDe": "Reishi",
       "nameFr": "Reishi",
       "prices": {
         "RU": 3500.0,
-        "US": 69.3,
-        "EU": 63.7,
-        "UK": 55.3,
-        "KZ": 19460.0,
-        "BY": 118.3
+        "US": 79.69,
+        "EU": 71.2,
+        "UK": 53.66,
+        "KZ": 20247.0,
+        "BY": 100.55
       }
     },
     {
@@ -35391,18 +35391,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":4500.0,\"US\":89.1,\"EU\":81.9,\"UK\":71.1,\"KZ\":25020.0,\"BY\":152.1}",
+      "pricesJson": "{\"RU\":4500.0,\"US\":102.46,\"EU\":91.54,\"UK\":68.99,\"KZ\":26031.0,\"BY\":129.28}",
       "nameEn": "Cordyceps",
       "nameEs": "Cordyceps",
       "nameDe": "Cordyceps",
       "nameFr": "Cordyceps",
       "prices": {
         "RU": 4500.0,
-        "US": 89.1,
-        "EU": 81.9,
-        "UK": 71.1,
-        "KZ": 25020.0,
-        "BY": 152.1
+        "US": 102.46,
+        "EU": 91.54,
+        "UK": 68.99,
+        "KZ": 26031.0,
+        "BY": 129.28
       }
     },
     {
@@ -35444,18 +35444,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":25000.0,\"US\":495.0,\"EU\":455.0,\"UK\":395.0,\"KZ\":139000.0,\"BY\":845.0}",
+      "pricesJson": "{\"RU\":25000.0,\"US\":569.25,\"EU\":508.56,\"UK\":383.27,\"KZ\":144619.0,\"BY\":718.25}",
       "nameEn": "Black truffle",
       "nameEs": "Trufa negra",
       "nameDe": "Schwarzer Trüffel",
       "nameFr": "Truffe noire",
       "prices": {
         "RU": 25000.0,
-        "US": 495.0,
-        "EU": 455.0,
-        "UK": 395.0,
-        "KZ": 139000.0,
-        "BY": 845.0
+        "US": 569.25,
+        "EU": 508.56,
+        "UK": 383.27,
+        "KZ": 144619.0,
+        "BY": 718.25
       }
     },
     {
@@ -35497,18 +35497,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":380.0,\"US\":7.52,\"EU\":6.92,\"UK\":6.0,\"KZ\":2113.0,\"BY\":12.84}",
+      "pricesJson": "{\"RU\":380.0,\"US\":8.65,\"EU\":7.73,\"UK\":5.83,\"KZ\":2198.0,\"BY\":10.91}",
       "nameEn": "Honey mushrooms",
       "nameEs": "Hongos con miel",
       "nameDe": "Honigpilze",
       "nameFr": "Champignons au miel",
       "prices": {
         "RU": 380.0,
-        "US": 7.52,
-        "EU": 6.92,
-        "UK": 6.0,
-        "KZ": 2113.0,
-        "BY": 12.84
+        "US": 8.65,
+        "EU": 7.73,
+        "UK": 5.83,
+        "KZ": 2198.0,
+        "BY": 10.91
       }
     },
     {
@@ -35550,18 +35550,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":9.15,\"UK\":6.9,\"KZ\":2603.0,\"BY\":12.93}",
       "nameEn": "Raincoat",
       "nameEs": "Impermeable",
       "nameDe": "Regenmantel",
       "nameFr": "Imperméable",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 9.15,
+        "UK": 6.9,
+        "KZ": 2603.0,
+        "BY": 12.93
       }
     },
     {
@@ -46321,7 +46321,7 @@
     },
     {
       "id": "steak_butter",
-      "name": "Стейк рибай с маслом",
+      "name": "Стейк рибай на сливочном масле",
       "recipeSteps": "Обсушите стейк, посолите и обжарьте по 2–3 минуты с каждой стороны. Дайте отдохнуть 5 минут и подавайте с маслом.",
       "mealTypes": "LUNCH,DINNER",
       "dietTags": "CALORIE_CONTROL,FLEXITARIAN,KETO,LOW_CARB",
@@ -46352,10 +46352,10 @@
       ],
       "detailedSteps": "1. Обсушите стейк рибай бумажным полотенцем.\n2. Разогрейте сковороду на сливочном масле и обжарьте стейк рибай по 3–4 минуты с каждой стороны.\n3. Посолите по вкусу и добавьте специи (чёрный перец и паприку).\n4. Дайте стейку отдохнуть 3–5 минут и подавайте. Общее время — около 25 минут.",
       "cookingTimeMinutes": 25,
-      "nameEn": "Ribeye steak with butter",
-      "nameEs": "Filete de chuletón con mantequilla",
-      "nameDe": "Ribeye-Steak mit Butter",
-      "nameFr": "Steak de faux-filet au beurre",
+      "nameEn": "Ribeye Steak in Butter",
+      "nameEs": "Filete ribeye con mantequilla",
+      "nameDe": "Ribeye-Steak in Butter",
+      "nameFr": "Steak ribeye au beurre",
       "recipeStepsEn": "Dry the steak, season with salt and fry for 2-3 minutes on each side. Let rest 5 minutes and serve with butter.",
       "recipeStepsEs": "Secar el bistec, sazonar con sal y freír durante 2-3 minutos por cada lado. Deja reposar 5 minutos y sirve con mantequilla.",
       "recipeStepsDe": "Das Steak trocknen, mit Salz würzen und von jeder Seite 2-3 Minuten braten. 5 Minuten ruhen lassen und mit Butter servieren.",
@@ -48971,7 +48971,7 @@
     },
     {
       "id": "keto_salmon_avocado",
-      "name": "Лосось с авокадо и маслом",
+      "name": "Лосось со шпинатом и авокадо",
       "recipeSteps": "Обжарьте лосось на масле, добавьте авокадо и шпинат. Прогрейте под крышкой 2 минуты.",
       "mealTypes": "BREAKFAST,LUNCH,DINNER",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,KETO,LOW_CARB,MEDITERRANEAN,MIND,PALEO",
@@ -49010,10 +49010,10 @@
       ],
       "detailedSteps": "1. Вымойте и нарежьте шпинат и авокадо. Обсушите лосося бумажным полотенцем.\n2. Разогрейте сковороду на рафинированном оливковом масле и обжарьте лосося 10–14 минут до золотистой корочки.\n3. За 30 секунд до снятия с огня добавьте шпинат и прогрейте.\n4. Посолите по вкусу и добавьте специи (чёрный перец и паприку).\n5. Подавайте, добавив авокадо. Общее время — около 25 минут.",
       "cookingTimeMinutes": 25,
-      "nameEn": "Salmon with avocado and butter",
-      "nameEs": "Salmón con aguacate y mantequilla",
-      "nameDe": "Lachs mit Avocado und Butter",
-      "nameFr": "Saumon à l'avocat et au beurre",
+      "nameEn": "Salmon with Spinach and Avocado",
+      "nameEs": "Salmón con espinacas y aguacate",
+      "nameDe": "Lachs mit Spinat und Avocado",
+      "nameFr": "Saumon aux épinards et à l'avocat",
       "recipeStepsEn": "Fry salmon in oil, add avocado and spinach. Warm under the lid for 2 minutes.",
       "recipeStepsEs": "Freír el salmón en aceite, agregar el aguacate y las espinacas. Caliente debajo de la tapa durante 2 minutos.",
       "recipeStepsDe": "Lachs in Öl anbraten, Avocado und Spinat hinzufügen. 2 Minuten unter dem Deckel erwärmen.",
@@ -50720,6 +50720,10 @@
           "grams": 40.0
         },
         {
+          "ingredientId": "olive_oil",
+          "grams": 6.0
+        },
+        {
           "ingredientId": "salt",
           "grams": 1.5
         },
@@ -50732,7 +50736,7 @@
           "grams": 0.8
         }
       ],
-      "detailedSteps": "1. Вымойте и нарежьте морковь, картофель и сельдерей. Обсушите нежирную говядину бумажным полотенцем.\n2. В кастрюле разогрейте оливковое масло и обжарьте нежирную говядину 5 минут на сильном огне.\n3. Добавьте морковь, картофель и сельдерей и готовьте ещё 3–4 минуты.\n4. Влейте овощной бульон, накройте крышкой и тушите 25–35 минут.\n5. Посолите по вкусу и добавьте специи (чёрный перец и паприку).\n6. Снимите с огня и подавайте. Общее время — около 45 минут.",
+      "detailedSteps": "1. Вымойте и нарежьте морковь, картофель и сельдерей. Обсушите нежирную говядину бумажным полотенцем.\n2. В кастрюле разогрейте рафинированное оливковое масло и обжарьте нежирную говядину 5 минут на сильном огне.\n3. Добавьте морковь, картофель и сельдерей и готовьте ещё 3–4 минуты.\n4. Влейте овощной бульон, накройте крышкой и тушите 25–35 минут.\n5. Посолите по вкусу и добавьте специи (чёрный перец и паприку).\n6. Снимите с огня и подавайте. Общее время — около 45 минут.",
       "cookingTimeMinutes": 45,
       "nameEn": "Soup with beef and vegetables",
       "nameEs": "Sopa De Carne Y Verduras",
@@ -50742,10 +50746,10 @@
       "recipeStepsEs": "Hervir la carne en el caldo, agregar las patatas, las zanahorias y el apio.",
       "recipeStepsDe": "Das Rindfleisch in der Brühe kochen, Kartoffeln, Karotten und Sellerie hinzufügen.",
       "recipeStepsFr": "Faire bouillir le bœuf dans le bouillon, ajouter les pommes de terre, les carottes et le céleri.",
-      "detailedStepsEn": "1. Wash and chop the carrots, potatoes and celery. Pat lean beef dry with a paper towel.\n2. Heat olive oil in a saucepan and fry lean beef for 5 minutes over high heat.\n3. Add carrots, potatoes and celery and cook for another 3-4 minutes.\n4. Pour in the vegetable broth, cover and simmer for 25–35 minutes.\n5. Salt to taste and add spices (black pepper and paprika).\n6. Remove from heat and serve. Total time is about 45 minutes.",
-      "detailedStepsEs": "1. Lavar y picar las zanahorias, las patatas y el apio. Seque la carne magra con una toalla de papel.\n2. Calentar aceite de oliva en una cacerola y sofreír la carne magra durante 5 minutos a fuego alto.\n3. Agregue las zanahorias, las patatas y el apio y cocine por otros 3-4 minutos.\n4. Vierta el caldo de verduras, cubra y cocine a fuego lento durante 25 a 35 minutos.\n5. Sal al gusto y añade especias (pimienta negra y pimentón).\n6. Retirar del fuego y servir. El tiempo total es de unos 45 minutos.",
-      "detailedStepsDe": "1. Karotten, Kartoffeln und Sellerie waschen und hacken. Mageres Rindfleisch mit einem Papiertuch trocken tupfen.\n2. Olivenöl in einem Topf erhitzen und mageres Rindfleisch 5 Minuten bei starker Hitze anbraten.\n3. Karotten, Kartoffeln und Sellerie hinzufügen und weitere 3-4 Minuten kochen lassen.\n4. Mit der Gemüsebrühe aufgießen und zugedeckt 25–35 Minuten köcheln lassen.\n5. Mit Salz abschmecken und Gewürze (schwarzer Pfeffer und Paprika) hinzufügen.\n6. Vom Herd nehmen und servieren. Die Gesamtzeit beträgt etwa 45 Minuten.",
-      "detailedStepsFr": "1. Lavez et hachez les carottes, les pommes de terre et le céleri. Séchez le bœuf maigre avec une serviette en papier.\n2. Faites chauffer l'huile d'olive dans une casserole et faites revenir le bœuf maigre pendant 5 minutes à feu vif.\n3. Ajoutez les carottes, les pommes de terre et le céleri et laissez cuire encore 3 à 4 minutes.\n4. Versez le bouillon de légumes, couvrez et laissez mijoter 25 à 35 minutes.\n5. Salez au goût et ajoutez des épices (poivre noir et paprika).\n6. Retirer du feu et servir. La durée totale est d'environ 45 minutes."
+      "detailedStepsEn": "1. Wash and chop the carrots, potatoes and celery. Pat lean beef dry with a paper towel.\n2. Heat refined olive oil in a saucepan and fry lean beef for 5 minutes over high heat.\n3. Add carrots, potatoes and celery and cook for another 3-4 minutes.\n4. Pour in the vegetable broth, cover and simmer for 25–35 minutes.\n5. Salt to taste and add spices (black pepper and paprika).\n6. Remove from heat and serve. Total time is about 45 minutes.",
+      "detailedStepsEs": "1. Lavar y picar las zanahorias, las patatas y el apio. Seque la carne magra con una toalla de papel.\n2. Calentar aceite de oliva refinado en una cacerola y sofreír la carne magra durante 5 minutos a fuego alto.\n3. Agregue las zanahorias, las patatas y el apio y cocine por otros 3-4 minutos.\n4. Vierta el caldo de verduras, cubra y cocine a fuego lento durante 25 a 35 minutos.\n5. Sal al gusto y añade especias (pimienta negra y pimentón).\n6. Retirar del fuego y servir. El tiempo total es de unos 45 minutos.",
+      "detailedStepsDe": "1. Karotten, Kartoffeln und Sellerie waschen und hacken. Mageres Rindfleisch mit einem Papiertuch trocken tupfen.\n2. Raffiniertes Olivenöl in einem Topf erhitzen und mageres Rindfleisch 5 Minuten bei starker Hitze anbraten.\n3. Karotten, Kartoffeln und Sellerie hinzufügen und weitere 3-4 Minuten kochen lassen.\n4. Mit der Gemüsebrühe aufgießen und zugedeckt 25–35 Minuten köcheln lassen.\n5. Mit Salz abschmecken und Gewürze (schwarzer Pfeffer und Paprika) hinzufügen.\n6. Vom Herd nehmen und servieren. Die Gesamtzeit beträgt etwa 45 Minuten.",
+      "detailedStepsFr": "1. Lavez et hachez les carottes, les pommes de terre et le céleri. Séchez le bœuf maigre avec une serviette en papier.\n2. Faites chauffer l'huile d'olive raffinée dans une casserole et faites revenir le bœuf maigre pendant 5 minutes à feu vif.\n3. Ajoutez les carottes, les pommes de terre et le céleri et laissez cuire encore 3 à 4 minutes.\n4. Versez le bouillon de légumes, couvrez et laissez mijoter 25 à 35 minutes.\n5. Salez au goût et ajoutez des épices (poivre noir et paprika).\n6. Retirer du feu et servir. La durée totale est d'environ 45 minutes."
     },
     {
       "id": "pumpkin_quinoa_salad",
@@ -52160,6 +52164,10 @@
           "grams": 30.0
         },
         {
+          "ingredientId": "olive_oil",
+          "grams": 6.0
+        },
+        {
           "ingredientId": "salt",
           "grams": 0.8
         },
@@ -52172,7 +52180,7 @@
           "grams": 0.8
         }
       ],
-      "detailedSteps": "1. Вымойте и нарежьте морковь и репчатый лук. Обсушите куриную грудку бумажным полотенцем.\n2. В кастрюле разогрейте оливковое масло и обжарьте куриную грудку 12–15 минут. Добавьте морковь и репчатый лук и готовьте ещё 3–4 минуты.\n3. Влейте воду, добавьте пшеничную лапшу и варите 8–10 минут. Совет: варите в кипящей подсоленной воде без крышки (около 1 л воды на 100 г).\n4. Посолите по вкусу и добавьте специи (чёрный перец и паприку).\n5. Снимите с огня и подавайте. Общее время — около 40 минут.",
+      "detailedSteps": "1. Вымойте и нарежьте морковь и репчатый лук. Обсушите куриную грудку бумажным полотенцем.\n2. В кастрюле разогрейте рафинированное оливковое масло и обжарьте куриную грудку 12–15 минут. Добавьте морковь и репчатый лук и готовьте ещё 3–4 минуты.\n3. Влейте воду, добавьте пшеничную лапшу и варите 8–10 минут. Совет: варите в кипящей подсоленной воде без крышки (около 1 л воды на 100 г).\n4. Посолите по вкусу и добавьте специи (чёрный перец и паприку).\n5. Снимите с огня и подавайте. Общее время — около 40 минут.",
       "cookingTimeMinutes": 40,
       "nameEn": "Chicken noodle soup",
       "nameEs": "Sopa De Pollo Con Fideos",
@@ -52182,10 +52190,10 @@
       "recipeStepsEs": "Hervir el pollo con verduras, agregar los fideos y cocinar hasta que estén cocidos.",
       "recipeStepsDe": "Hähnchen mit Gemüse kochen, Nudeln hinzufügen und kochen, bis es gar ist.",
       "recipeStepsFr": "Faire bouillir le poulet avec les légumes, ajouter les nouilles et cuire jusqu'à cuisson complète.",
-      "detailedStepsEn": "1. Wash and chop the carrots and onions. Pat chicken breast dry with paper towel.\n2. Heat olive oil in a saucepan and fry chicken breast for 12-15 minutes. Add carrots and onions and cook for another 3-4 minutes.\n3. Pour in water, add wheat noodles and cook for 8-10 minutes. Tip: cook in boiling salted water without a lid (about 1 liter of water per 100 g).\n4. Salt to taste and add spices (black pepper and paprika).\n5. Remove from heat and serve. Total time is about 40 minutes.",
-      "detailedStepsEs": "1. Lavar y picar las zanahorias y las cebollas. Seque la pechuga de pollo con una toalla de papel.\n2. Calentar aceite de oliva en una cacerola y freír la pechuga de pollo durante 12-15 minutos. Agregue las zanahorias y las cebollas y cocine por otros 3-4 minutos.\n3. Vierta agua, agregue los fideos de trigo y cocine durante 8-10 minutos. Consejo: cocine en agua hirviendo con sal sin tapa (aproximadamente 1 litro de agua por 100 g).\n4. Sal al gusto y añade especias (pimienta negra y pimentón).\n5. Retirar del fuego y servir. El tiempo total es de unos 40 minutos.",
-      "detailedStepsDe": "1. Karotten und Zwiebeln waschen und hacken. Hähnchenbrust mit Papiertuch trocken tupfen.\n2. Olivenöl in einem Topf erhitzen und Hähnchenbrust 12-15 Minuten braten. Karotten und Zwiebeln hinzufügen und weitere 3-4 Minuten kochen lassen.\n3. Wasser angießen, Weizennudeln dazugeben und 8-10 Minuten kochen lassen. Tipp: In kochendem Salzwasser ohne Deckel kochen (ca. 1 Liter Wasser pro 100 g).\n4. Mit Salz abschmecken und Gewürze (schwarzer Pfeffer und Paprika) hinzufügen.\n5. Vom Herd nehmen und servieren. Die Gesamtzeit beträgt etwa 40 Minuten.",
-      "detailedStepsFr": "1. Lavez et hachez les carottes et les oignons. Assécher la poitrine de poulet avec du papier absorbant.\n2. Faites chauffer l'huile d'olive dans une casserole et faites frire la poitrine de poulet pendant 12 à 15 minutes. Ajouter les carottes et les oignons et cuire encore 3-4 minutes.\n3. Versez de l'eau, ajoutez les nouilles de blé et laissez cuire 8 à 10 minutes. Astuce : faites cuire dans de l'eau bouillante salée sans couvercle (environ 1 litre d'eau pour 100 g).\n4. Salez au goût et ajoutez des épices (poivre noir et paprika).\n5. Retirer du feu et servir. La durée totale est d'environ 40 minutes."
+      "detailedStepsEn": "1. Wash and chop the carrots and onions. Pat chicken breast dry with paper towel.\n2. Heat refined olive oil in a saucepan and fry the chicken breast for 12-15 minutes. Add carrots and onions and cook for another 3-4 minutes.\n3. Pour in water, add wheat noodles and cook for 8-10 minutes. Tip: cook in boiling salted water without a lid (about 1 liter of water per 100 g).\n4. Salt to taste and add spices (black pepper and paprika).\n5. Remove from heat and serve. Total time is about 40 minutes.",
+      "detailedStepsEs": "1. Lavar y picar las zanahorias y las cebollas. Seque la pechuga de pollo con una toalla de papel.\n2. Calentar aceite de oliva refinado en una cacerola y sofreír la pechuga de pollo durante 12-15 minutos. Agregue las zanahorias y las cebollas y cocine por otros 3-4 minutos.\n3. Vierta agua, agregue los fideos de trigo y cocine durante 8-10 minutos. Consejo: cocine en agua hirviendo con sal sin tapa (aproximadamente 1 litro de agua por 100 g).\n4. Sal al gusto y añade especias (pimienta negra y pimentón).\n5. Retirar del fuego y servir. El tiempo total es de unos 40 minutos.",
+      "detailedStepsDe": "1. Karotten und Zwiebeln waschen und hacken. Hähnchenbrust mit Papiertuch trocken tupfen.\n2. Raffiniertes Olivenöl in einem Topf erhitzen und die Hähnchenbrust 12–15 Minuten braten. Karotten und Zwiebeln hinzufügen und weitere 3-4 Minuten kochen lassen.\n3. Wasser angießen, Weizennudeln dazugeben und 8-10 Minuten kochen lassen. Tipp: In kochendem Salzwasser ohne Deckel kochen (ca. 1 Liter Wasser pro 100 g).\n4. Mit Salz abschmecken und Gewürze (schwarzer Pfeffer und Paprika) hinzufügen.\n5. Vom Herd nehmen und servieren. Die Gesamtzeit beträgt etwa 40 Minuten.",
+      "detailedStepsFr": "1. Lavez et hachez les carottes et les oignons. Assécher la poitrine de poulet avec du papier absorbant.\n2. Faites chauffer de l'huile d'olive raffinée dans une casserole et faites frire la poitrine de poulet pendant 12 à 15 minutes. Ajouter les carottes et les oignons et cuire encore 3-4 minutes.\n3. Versez de l'eau, ajoutez les nouilles de blé et laissez cuire 8 à 10 minutes. Astuce : faites cuire dans de l'eau bouillante salée sans couvercle (environ 1 litre d'eau pour 100 g).\n4. Salez au goût et ajoutez des épices (poivre noir et paprika).\n5. Retirer du feu et servir. La durée totale est d'environ 40 minutes."
     },
     {
       "id": "quinoa_feta_salad",
@@ -52844,7 +52852,7 @@
           "grams": 0.8
         }
       ],
-      "detailedSteps": "1. Вымойте и нарежьте брокколи. Промойте бурый рис.\n2. Доведите воду до кипения, добавьте бурый рис в пропорции 1:2.5 с водой и варите под крышкой 30–35 минут. Параллельно обжарьте тофу на сковороде 5–7 минут и соедините с бурым рисом. Совет: во время варки не перемешивайте крупу, чтобы она получилась рассыпчатой.\n3. Добавьте брокколи, влейте соевый соус и готовьте ещё 4–6 минут.\n4. Посолите по вкусу и добавьте специи (чёрный перец и прованские травы).\n5. Снимите с огня и дайте настояться 2–3 минуты.\n6. Подавайте сразу. Общее время — около 27 минут.",
+      "detailedSteps": "1. Вымойте и нарежьте брокколи. Промойте бурый рис.\n2. Доведите воду до кипения, добавьте бурый рис в пропорции 1:2.5 с водой и варите под крышкой 30–35 минут. Параллельно обжарьте тофу на антипригарной сковороде 5–7 минут и соедините с бурым рисом. Совет: во время варки не перемешивайте крупу, чтобы она получилась рассыпчатой.\n3. Добавьте брокколи, влейте соевый соус и готовьте ещё 4–6 минут.\n4. Посолите по вкусу и добавьте специи (чёрный перец и прованские травы).\n5. Снимите с огня и дайте настояться 2–3 минуты.\n6. Подавайте сразу. Общее время — около 27 минут.",
       "cookingTimeMinutes": 27,
       "nameEn": "Tofu stir-fry with rice",
       "nameEs": "Salteado de tofu con arroz",
@@ -52854,10 +52862,10 @@
       "recipeStepsEs": "Freír el tofu con brócoli y salsa de soja, servir con arroz integral.",
       "recipeStepsDe": "Tofu mit Brokkoli und Sojasauce anbraten, mit braunem Reis servieren.",
       "recipeStepsFr": "Faire frire le tofu avec le brocoli et la sauce soja, servir avec du riz brun.",
-      "detailedStepsEn": "1. Wash and chop the broccoli. Rinse brown rice.\n2. Bring water to a boil, add brown rice in a ratio of 1:2.5 with water and cook covered for 30-35 minutes. At the same time, fry the tofu in a frying pan for 5-7 minutes and combine with brown rice. Tip: do not stir the cereal during cooking so that it becomes crumbly.\n3. Add broccoli, add soy sauce and cook for another 4-6 minutes.\n4. Salt to taste and add spices (black pepper and Provençal herbs).\n5. Remove from heat and let sit for 2-3 minutes.\n6. Serve immediately. Total time is about 27 minutes.",
-      "detailedStepsEs": "1. Lavar y picar el brócoli. Enjuague el arroz integral.\n2. Hierva el agua, agregue el arroz integral en una proporción de 1:2,5 con agua y cocine tapado durante 30-35 minutos. Al mismo tiempo, sofreír el tofu en una sartén durante 5-7 minutos y combinar con arroz integral. Consejo: no revuelva el cereal durante la cocción para que se desmorone.\n3. Agregue el brócoli, agregue la salsa de soja y cocine por otros 4-6 minutos.\n4. Sal al gusto y añade especias (pimienta negra y hierbas provenzales).\n5. Retirar del fuego y dejar reposar durante 2-3 minutos.\n6. Sirva inmediatamente. El tiempo total es de unos 27 minutos.",
-      "detailedStepsDe": "1. Brokkoli waschen und hacken. Braunen Reis abspülen.\n2. Wasser zum Kochen bringen, braunen Reis im Verhältnis 1:2,5 mit Wasser hinzufügen und zugedeckt 30-35 Minuten kochen lassen. Gleichzeitig den Tofu in einer Pfanne 5-7 Minuten braten und mit braunem Reis vermengen. Tipp: Rühren Sie das Müsli während des Kochens nicht um, damit es krümelig wird.\n3. Brokkoli hinzufügen, Sojasauce hinzufügen und weitere 4-6 Minuten kochen lassen.\n4. Mit Salz abschmecken und Gewürze (schwarzer Pfeffer und provenzalische Kräuter) hinzufügen.\n5. Vom Herd nehmen und 2-3 Minuten ruhen lassen.\n6. Sofort servieren. Die Gesamtzeit beträgt etwa 27 Minuten.",
-      "detailedStepsFr": "1. Lavez et hachez le brocoli. Rincer le riz brun.\n2. Portez l'eau à ébullition, ajoutez le riz brun dans un rapport de 1:2,5 avec l'eau et laissez cuire à couvert pendant 30 à 35 minutes. En même temps, faites revenir le tofu dans une poêle pendant 5 à 7 minutes et mélangez-le avec du riz brun. Astuce : ne remuez pas les céréales pendant la cuisson afin qu'elles deviennent friables.\n3. Ajoutez le brocoli, ajoutez la sauce soja et laissez cuire encore 4 à 6 minutes.\n4. Salez au goût et ajoutez des épices (poivre noir et herbes de Provence).\n5. Retirer du feu et laisser reposer 2-3 minutes.\n6. Servir immédiatement. La durée totale est d'environ 27 minutes."
+      "detailedStepsEn": "1. Wash and chop the broccoli. Rinse brown rice.\n2. Bring water to a boil, add brown rice in a ratio of 1:2.5 with water and cook covered for 30-35 minutes. At the same time, fry the tofu in a non-stick frying pan for 5-7 minutes and combine with brown rice. Tip: do not stir the cereal during cooking so that it becomes crumbly.\n3. Add broccoli, add soy sauce and cook for another 4-6 minutes.\n4. Salt to taste and add spices (black pepper and Provençal herbs).\n5. Remove from heat and let sit for 2-3 minutes.\n6. Serve immediately. Total time is about 27 minutes.",
+      "detailedStepsEs": "1. Lavar y picar el brócoli. Enjuague el arroz integral.\n2. Hierva el agua, agregue el arroz integral en una proporción de 1:2,5 con agua y cocine tapado durante 30-35 minutos. Al mismo tiempo, fríe el tofu en una sartén antiadherente durante 5-7 minutos y combínalo con arroz integral. Consejo: no revuelva el cereal durante la cocción para que se desmorone.\n3. Agregue el brócoli, agregue la salsa de soja y cocine por otros 4-6 minutos.\n4. Sal al gusto y añade especias (pimienta negra y hierbas provenzales).\n5. Retirar del fuego y dejar reposar durante 2-3 minutos.\n6. Sirva inmediatamente. El tiempo total es de unos 27 minutos.",
+      "detailedStepsDe": "1. Brokkoli waschen und hacken. Braunen Reis abspülen.\n2. Wasser zum Kochen bringen, braunen Reis im Verhältnis 1:2,5 mit Wasser hinzufügen und zugedeckt 30-35 Minuten kochen lassen. Gleichzeitig den Tofu in einer beschichteten Bratpfanne 5–7 Minuten braten und mit braunem Reis vermengen. Tipp: Rühren Sie das Müsli während des Kochens nicht um, damit es krümelig wird.\n3. Brokkoli hinzufügen, Sojasauce hinzufügen und weitere 4-6 Minuten kochen lassen.\n4. Mit Salz abschmecken und Gewürze (schwarzer Pfeffer und provenzalische Kräuter) hinzufügen.\n5. Vom Herd nehmen und 2-3 Minuten ruhen lassen.\n6. Sofort servieren. Die Gesamtzeit beträgt etwa 27 Minuten.",
+      "detailedStepsFr": "1. Lavez et hachez le brocoli. Rincer le riz brun.\n2. Portez l'eau à ébullition, ajoutez le riz brun dans un rapport de 1:2,5 avec l'eau et laissez cuire à couvert pendant 30 à 35 minutes. En même temps, faites revenir le tofu dans une poêle antiadhésive pendant 5 à 7 minutes et mélangez-le avec du riz brun. Astuce : ne remuez pas les céréales pendant la cuisson afin qu'elles deviennent friables.\n3. Ajoutez le brocoli, ajoutez la sauce soja et laissez cuire encore 4 à 6 minutes.\n4. Salez au goût et ajoutez des épices (poivre noir et herbes de Provence).\n5. Retirer du feu et laisser reposer 2-3 minutes.\n6. Servir immédiatement. La durée totale est d'environ 27 minutes."
     },
     {
       "id": "lentil_cutlets",
@@ -53102,6 +53110,10 @@
           "grams": 30.0
         },
         {
+          "ingredientId": "olive_oil",
+          "grams": 6.0
+        },
+        {
           "ingredientId": "salt",
           "grams": 0.7
         },
@@ -53114,7 +53126,7 @@
           "grams": 0.8
         }
       ],
-      "detailedSteps": "1. Вымойте и нарежьте картофель и репчатый лук. Обсушите говяжью печень бумажным полотенцем. Отварите картофель 15–20 минут и разомните в пюре.\n2. Смешайте говяжью печень, репчатый лук и куриное яйцо до однородной массы.\n3. Посолите по вкусу и добавьте специи (чёрный перец и паприку).\n4. Сформируйте котлеты и обжарьте на оливковом масле по 4–5 минут с каждой стороны.\n5. Подавайте с картофельным пюре. Общее время — около 35 минут.",
+      "detailedSteps": "1. Вымойте и нарежьте картофель и репчатый лук. Обсушите говяжью печень бумажным полотенцем. Отварите картофель 15–20 минут и разомните в пюре.\n2. Смешайте говяжью печень, репчатый лук и куриное яйцо до однородной массы.\n3. Посолите по вкусу и добавьте специи (чёрный перец и паприку).\n4. Сформируйте котлеты и обжарьте на рафинированном оливковом масле по 4–5 минут с каждой стороны.\n5. Подавайте с картофельным пюре. Общее время — около 35 минут.",
       "cookingTimeMinutes": 35,
       "nameEn": "Liver cutlets with mashed potatoes",
       "nameEs": "Chuletas de hígado con puré de patatas",
@@ -53124,10 +53136,10 @@
       "recipeStepsEs": "Mezcle el hígado con cebolla y huevo, fríalo y sirva con puré de papas.",
       "recipeStepsDe": "Die Leber mit Zwiebeln und Ei vermengen, anbraten und mit Kartoffelpüree servieren.",
       "recipeStepsFr": "Mélanger le foie avec l'oignon et l'œuf, faire revenir et servir avec de la purée de pommes de terre.",
-      "detailedStepsEn": "1. Wash and chop the potatoes and onions. Pat the beef liver dry with a paper towel. Boil the potatoes for 15–20 minutes and mash them into a puree.\n2. Mix beef liver, onions and chicken egg until smooth.\n3. Salt to taste and add spices (black pepper and paprika).\n4. Form cutlets and fry in olive oil for 4-5 minutes on each side.\n5. Serve with mashed potatoes. Total time is about 35 minutes.",
-      "detailedStepsEs": "1. Lavar y picar las patatas y la cebolla. Seque el hígado de res con una toalla de papel. Hervir las patatas durante 15 a 20 minutos y triturarlas hasta obtener un puré.\n2. Mezcle el hígado de res, la cebolla y el huevo de gallina hasta que quede suave.\n3. Sal al gusto y añade especias (pimienta negra y pimentón).\n4. Formar chuletas y freír en aceite de oliva durante 4-5 minutos por cada lado.\n5. Sirva con puré de papas. El tiempo total es de unos 35 minutos.",
-      "detailedStepsDe": "1. Kartoffeln und Zwiebeln waschen und hacken. Tupfen Sie die Rinderleber mit einem Papiertuch trocken. Kochen Sie die Kartoffeln 15–20 Minuten lang und pürieren Sie sie zu einem Püree.\n2. Rinderleber, Zwiebeln und Hühnerei glatt rühren.\n3. Mit Salz abschmecken und Gewürze (schwarzer Pfeffer und Paprika) hinzufügen.\n4. Schnitzel formen und in Olivenöl von jeder Seite 4-5 Minuten braten.\n5. Mit Kartoffelpüree servieren. Die Gesamtzeit beträgt etwa 35 Minuten.",
-      "detailedStepsFr": "1. Lavez et hachez les pommes de terre et les oignons. Séchez le foie de bœuf avec une serviette en papier. Faites bouillir les pommes de terre pendant 15 à 20 minutes et écrasez-les en purée.\n2. Mélangez le foie de bœuf, les oignons et l'œuf de poule jusqu'à consistance lisse.\n3. Salez au goût et ajoutez des épices (poivre noir et paprika).\n4. Former des escalopes et les faire frire dans l'huile d'olive pendant 4 à 5 minutes de chaque côté.\n5. Servir avec de la purée de pommes de terre. La durée totale est d'environ 35 minutes."
+      "detailedStepsEn": "1. Wash and chop the potatoes and onions. Pat the beef liver dry with a paper towel. Boil the potatoes for 15–20 minutes and mash them into a puree.\n2. Mix beef liver, onions and chicken egg until smooth.\n3. Salt to taste and add spices (black pepper and paprika).\n4. Form cutlets and fry in refined olive oil for 4-5 minutes on each side.\n5. Serve with mashed potatoes. Total time is about 35 minutes.",
+      "detailedStepsEs": "1. Lavar y picar las patatas y la cebolla. Seque el hígado de res con una toalla de papel. Hervir las patatas durante 15 a 20 minutos y triturarlas hasta obtener un puré.\n2. Mezcle el hígado de res, la cebolla y el huevo de gallina hasta que quede suave.\n3. Sal al gusto y añade especias (pimienta negra y pimentón).\n4. Formar chuletas y freír en aceite de oliva refinado durante 4-5 minutos por cada lado.\n5. Sirva con puré de papas. El tiempo total es de unos 35 minutos.",
+      "detailedStepsDe": "1. Kartoffeln und Zwiebeln waschen und hacken. Tupfen Sie die Rinderleber mit einem Papiertuch trocken. Kochen Sie die Kartoffeln 15–20 Minuten lang und pürieren Sie sie zu einem Püree.\n2. Rinderleber, Zwiebeln und Hühnerei glatt rühren.\n3. Mit Salz abschmecken und Gewürze (schwarzer Pfeffer und Paprika) hinzufügen.\n4. Schnitzel formen und in raffiniertem Olivenöl auf jeder Seite 4-5 Minuten braten.\n5. Mit Kartoffelpüree servieren. Die Gesamtzeit beträgt etwa 35 Minuten.",
+      "detailedStepsFr": "1. Lavez et hachez les pommes de terre et les oignons. Séchez le foie de bœuf avec une serviette en papier. Faites bouillir les pommes de terre pendant 15 à 20 minutes et écrasez-les en purée.\n2. Mélangez le foie de bœuf, les oignons et l'œuf de poule jusqu'à consistance lisse.\n3. Salez au goût et ajoutez des épices (poivre noir et paprika).\n4. Former des escalopes et les faire revenir dans de l'huile d'olive raffinée pendant 4 à 5 minutes de chaque côté.\n5. Servir avec de la purée de pommes de terre. La durée totale est d'environ 35 minutes."
     },
     {
       "id": "shrimp_rice_peas",
@@ -53472,7 +53484,7 @@
           "grams": 30.0
         }
       ],
-      "detailedSteps": "1. Вымойте морковь, томат и авокадо.\n2. Разомните авокадо и томат вилкой, перемешайте до однородности.\n3. Нарежьте морковь палочками и подавайте с гуакамоле. Общее время — около 7 минут.\n4. Попробуйте блюдо и при необходимости отрегулируйте вкус.",
+      "detailedSteps": "1. Вымойте морковь, томат и авокадо.\n2. Разомните авокадо и томат вилкой, перемешайте до однородности.\n3. Нарежьте морковь палочками и подавайте с гуакамоле.\n4. Попробуйте блюдо и при необходимости отрегулируйте вкус. Общее время — около 7 минут.",
       "cookingTimeMinutes": 7,
       "nameEn": "Carrot sticks with guacamole",
       "nameEs": "Palitos de zanahoria con guacamole",
@@ -53482,10 +53494,10 @@
       "recipeStepsEs": "Triture el aguacate con tomate, sirva con zanahorias.",
       "recipeStepsDe": "Avocado mit Tomate zerdrücken, mit Karotten servieren.",
       "recipeStepsFr": "Écraser l'avocat avec la tomate, servir avec des carottes.",
-      "detailedStepsEn": "1. Wash carrots, tomatoes and avocados.\n2. Mash the avocado and tomato with a fork, stir until smooth.\n3. Cut the carrots into sticks and serve with guacamole. Total time is about 7 minutes.\n4. Taste the dish and adjust the taste if necessary.",
-      "detailedStepsEs": "1. Lavar las zanahorias, los tomates y los aguacates.\n2. Triture el aguacate y el tomate con un tenedor y revuelva hasta que quede suave.\n3. Corta las zanahorias en bastones y sírvelas con guacamole. El tiempo total es de unos 7 minutos.\n4. Pruebe el plato y ajuste el sabor si es necesario.",
-      "detailedStepsDe": "1. Karotten, Tomaten und Avocados waschen.\n2. Avocado und Tomate mit einer Gabel zerdrücken und glatt rühren.\n3. Die Karotten in Stifte schneiden und mit Guacamole servieren. Die Gesamtzeit beträgt etwa 7 Minuten.\n4. Probieren Sie das Gericht und passen Sie den Geschmack bei Bedarf an.",
-      "detailedStepsFr": "1. Lavez les carottes, les tomates et les avocats.\n2. Écrasez l'avocat et la tomate avec une fourchette et remuez jusqu'à consistance lisse.\n3. Coupez les carottes en bâtonnets et servez avec du guacamole. La durée totale est d'environ 7 minutes.\n4. Goûtez le plat et ajustez le goût si nécessaire."
+      "detailedStepsEn": "1. Wash carrots, tomatoes and avocados.\n2. Mash the avocado and tomato with a fork, stir until smooth.\n3. Cut the carrots into sticks and serve with guacamole.\n4. Taste the dish and adjust the taste if necessary. Total time is about 7 minutes.",
+      "detailedStepsEs": "1. Lavar las zanahorias, los tomates y los aguacates.\n2. Triture el aguacate y el tomate con un tenedor y revuelva hasta que quede suave.\n3. Corta las zanahorias en bastones y sírvelas con guacamole.\n4. Pruebe el plato y ajuste el sabor si es necesario. El tiempo total es de unos 7 minutos.",
+      "detailedStepsDe": "1. Karotten, Tomaten und Avocados waschen.\n2. Avocado und Tomate mit einer Gabel zerdrücken und glatt rühren.\n3. Die Karotten in Stifte schneiden und mit Guacamole servieren.\n4. Probieren Sie das Gericht und passen Sie den Geschmack bei Bedarf an. Die Gesamtzeit beträgt etwa 7 Minuten.",
+      "detailedStepsFr": "1. Lavez les carottes, les tomates et les avocats.\n2. Écrasez l'avocat et la tomate avec une fourchette et remuez jusqu'à consistance lisse.\n3. Coupez les carottes en bâtonnets et servez avec du guacamole.\n4. Goûtez le plat et ajustez le goût si nécessaire. La durée totale est d'environ 7 minutes."
     }
   ]
 }
