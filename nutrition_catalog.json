@@ -35603,18 +35603,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":420.0,\"US\":8.32,\"EU\":7.64,\"UK\":6.64,\"KZ\":2335.0,\"BY\":14.2}",
+      "pricesJson": "{\"RU\":420.0,\"US\":9.57,\"EU\":8.28,\"UK\":6.8,\"KZ\":2429.0,\"BY\":12.07}",
       "nameEn": "Russula",
       "nameEs": "Rúsula",
       "nameDe": "Russula",
       "nameFr": "Russule",
       "prices": {
         "RU": 420.0,
-        "US": 8.32,
-        "EU": 7.64,
-        "UK": 6.64,
-        "KZ": 2335.0,
-        "BY": 14.2
+        "US": 9.57,
+        "EU": 8.28,
+        "UK": 6.8,
+        "KZ": 2429.0,
+        "BY": 12.07
       }
     },
     {
@@ -35656,18 +35656,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":10.94,\"EU\":10.06,\"UK\":8.73,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "Saffron milk caps",
       "nameEs": "Nísperos de leche de azafrán",
       "nameDe": "Safranmilchkapseln",
       "nameFr": "Capsules de lait au safran",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 10.94,
+        "EU": 10.06,
+        "UK": 8.73,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -35709,18 +35709,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.0,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.73,\"UK\":3.89,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Pinto beans",
       "nameEs": "Frijoles pintos",
       "nameDe": "Pintobohnen",
       "nameFr": "Haricots Pinto",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.0,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.73,
+        "UK": 3.89,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -35762,18 +35762,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1446.0,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":4.38,\"EU\":5.13,\"UK\":4.21,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Lima beans",
       "nameEs": "Habas",
       "nameDe": "Limabohnen",
       "nameFr": "Haricots de Lima",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1446.0,
-        "BY": 8.79
+        "US": 4.38,
+        "EU": 5.13,
+        "UK": 4.21,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
@@ -35815,18 +35815,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1001.0,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":3.66,\"EU\":3.55,\"UK\":2.91,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Beans",
       "nameEs": "Frijoles",
       "nameDe": "Bohnen",
       "nameFr": "Haricots",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1001.0,
-        "BY": 6.08
+        "US": 3.66,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -35868,18 +35868,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":420.0,\"US\":8.32,\"EU\":7.64,\"UK\":6.64,\"KZ\":2335.0,\"BY\":14.2}",
+      "pricesJson": "{\"RU\":420.0,\"US\":9.57,\"EU\":8.28,\"UK\":6.8,\"KZ\":2429.0,\"BY\":12.07}",
       "nameEn": "Lupine",
       "nameEs": "Lupino",
       "nameDe": "Lupine",
       "nameFr": "Lupin",
       "prices": {
         "RU": 420.0,
-        "US": 8.32,
-        "EU": 7.64,
-        "UK": 6.64,
-        "KZ": 2335.0,
-        "BY": 14.2
+        "US": 9.57,
+        "EU": 8.28,
+        "UK": 6.8,
+        "KZ": 2429.0,
+        "BY": 12.07
       }
     },
     {
@@ -35921,18 +35921,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.0,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.73,\"UK\":3.89,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Black eye pea",
       "nameEs": "Guisante de ojo negro",
       "nameDe": "Schwarze Augenerbse",
       "nameFr": "Pois à œil noir",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.0,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.73,
+        "UK": 3.89,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -35974,18 +35974,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":190.0,\"US\":3.76,\"EU\":3.46,\"UK\":3.0,\"KZ\":1056.0,\"BY\":6.42}",
+      "pricesJson": "{\"RU\":190.0,\"US\":4.32,\"EU\":2.94,\"UK\":2.55,\"KZ\":1099.0,\"BY\":5.46}",
       "nameEn": "Lentils yellow",
       "nameEs": "Lentejas amarillas",
       "nameDe": "Linsen gelb",
       "nameFr": "Lentilles jaunes",
       "prices": {
         "RU": 190.0,
-        "US": 3.76,
-        "EU": 3.46,
-        "UK": 3.0,
-        "KZ": 1056.0,
-        "BY": 6.42
+        "US": 4.32,
+        "EU": 2.94,
+        "UK": 2.55,
+        "KZ": 1099.0,
+        "BY": 5.46
       }
     },
     {
@@ -36027,18 +36027,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.9,\"KZ\":3181.0,\"BY\":15.8}",
       "nameEn": "Edamame",
       "nameEs": "Edamame",
       "nameDe": "Edamame",
       "nameFr": "Édamame",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.9,
+        "KZ": 3181.0,
+        "BY": 15.8
       }
     },
     {
@@ -36080,18 +36080,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":680.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":3781.0,\"BY\":22.98}",
+      "pricesJson": "{\"RU\":680.0,\"US\":15.48,\"EU\":13.4,\"UK\":11.01,\"KZ\":3933.0,\"BY\":19.53}",
       "nameEn": "Natto",
       "nameEs": "Nato",
       "nameDe": "Natto",
       "nameFr": "Natto",
       "prices": {
         "RU": 680.0,
-        "US": 13.46,
-        "EU": 12.38,
-        "UK": 10.74,
-        "KZ": 3781.0,
-        "BY": 22.98
+        "US": 15.48,
+        "EU": 13.4,
+        "UK": 11.01,
+        "KZ": 3933.0,
+        "BY": 19.53
       }
     },
     {
@@ -36133,18 +36133,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1446.0,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.13,\"UK\":4.21,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Dal from mung bean",
       "nameEs": "Dal de frijol mungo",
       "nameDe": "Dal aus Mungobohnen",
       "nameFr": "Dal de haricot mungo",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1446.0,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.13,
+        "UK": 4.21,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
@@ -36186,18 +36186,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.0,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":4.42,\"EU\":3.71,\"UK\":3.22,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Chickpea dal",
       "nameEs": "Dal de garbanzos",
       "nameDe": "Kichererbsen-Dal",
       "nameFr": "Dal de pois chiches",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.0,
-        "BY": 8.11
+        "US": 4.42,
+        "EU": 3.71,
+        "UK": 3.22,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -36239,18 +36239,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":750.0,\"US\":17.08,\"EU\":14.78,\"UK\":12.14,\"KZ\":4337.0,\"BY\":21.55}",
       "nameEn": "Smoked tofu",
       "nameEs": "Tofu ahumado",
       "nameDe": "Geräucherter Tofu",
       "nameFr": "Tofu fumé",
       "prices": {
         "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "US": 17.08,
+        "EU": 14.78,
+        "UK": 12.14,
+        "KZ": 4337.0,
+        "BY": 21.55
       }
     },
     {
@@ -36292,18 +36292,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":380.0,\"US\":7.52,\"EU\":6.92,\"UK\":6.0,\"KZ\":2113.0,\"BY\":12.84}",
+      "pricesJson": "{\"RU\":380.0,\"US\":8.65,\"EU\":7.49,\"UK\":6.15,\"KZ\":2198.0,\"BY\":10.91}",
       "nameEn": "Silken tofu",
       "nameEs": "Tofu sedoso",
       "nameDe": "Seidentofu",
       "nameFr": "Tofu soyeux",
       "prices": {
         "RU": 380.0,
-        "US": 7.52,
-        "EU": 6.92,
-        "UK": 6.0,
-        "KZ": 2113.0,
-        "BY": 12.84
+        "US": 8.65,
+        "EU": 7.49,
+        "UK": 6.15,
+        "KZ": 2198.0,
+        "BY": 10.91
       }
     },
     {
@@ -36345,18 +36345,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":950.0,\"US\":18.81,\"EU\":17.29,\"UK\":15.01,\"KZ\":5282.0,\"BY\":32.11}",
+      "pricesJson": "{\"RU\":950.0,\"US\":21.63,\"EU\":18.73,\"UK\":15.38,\"KZ\":5494.0,\"BY\":27.29}",
       "nameEn": "Smoked tempeh",
       "nameEs": "Tempeh ahumado",
       "nameDe": "Geräucherter Tempeh",
       "nameFr": "Tempeh fumé",
       "prices": {
         "RU": 950.0,
-        "US": 18.81,
-        "EU": 17.29,
-        "UK": 15.01,
-        "KZ": 5282.0,
-        "BY": 32.11
+        "US": 21.63,
+        "EU": 18.73,
+        "UK": 15.38,
+        "KZ": 5494.0,
+        "BY": 27.29
       }
     },
     {
@@ -36398,18 +36398,18 @@
       "zincMg": 1.8,
       "iodineMcg": 3.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.81,\"UK\":10.52,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "Soy nuts",
       "nameEs": "Nueces de soja",
       "nameDe": "Sojanüsse",
       "nameFr": "Noix de soja",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.81,
+        "UK": 10.52,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -36451,18 +36451,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.43,\"KZ\":6940.0,\"BY\":34.48}",
       "nameEn": "Almond flour",
       "nameEs": "Harina de almendras",
       "nameDe": "Mandelmehl",
       "nameFr": "Farine d'amande",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.43,
+        "KZ": 6940.0,
+        "BY": 34.48
       }
     },
     {
@@ -36504,18 +36504,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.74,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Coconut flakes",
       "nameEs": "Hojuelas de coco",
       "nameDe": "Kokosflocken",
       "nameFr": "Flocons de noix de coco",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.74,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -36557,18 +36557,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3470.0,\"BY\":17.24}",
       "nameEn": "Melon seeds",
       "nameEs": "Semillas de melón",
       "nameDe": "Melonenkerne",
       "nameFr": "Graines de melon",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3470.0,
+        "BY": 17.24
       }
     },
     {
@@ -36610,18 +36610,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.81,\"UK\":10.52,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "White sesame",
       "nameEs": "Sésamo blanco",
       "nameDe": "Weißer Sesam",
       "nameFr": "Sésame blanc",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.81,
+        "UK": 10.52,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -36663,18 +36663,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":750.0,\"US\":17.08,\"EU\":14.78,\"UK\":12.14,\"KZ\":4337.0,\"BY\":21.55}",
       "nameEn": "Black sesame",
       "nameEs": "Sésamo negro",
       "nameDe": "Schwarzer Sesam",
       "nameFr": "Sésame noir",
       "prices": {
         "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "US": 17.08,
+        "EU": 14.78,
+        "UK": 12.14,
+        "KZ": 4337.0,
+        "BY": 21.55
       }
     },
     {
@@ -36716,18 +36716,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.28,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Roasted sunflower seeds",
       "nameEs": "Semillas de girasol tostadas",
       "nameDe": "Geröstete Sonnenblumenkerne",
       "nameFr": "Graines de tournesol grillées",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.28,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -36769,18 +36769,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.33,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Chufa",
       "nameEs": "Chufa",
       "nameDe": "Chufa",
       "nameFr": "Chufa",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.33,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -36822,18 +36822,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.74,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Pumpkin seed flour",
       "nameEs": "Harina de semillas de calabaza",
       "nameDe": "Kürbiskernmehl",
       "nameFr": "Farine de graines de citrouille",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.74,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -36875,18 +36875,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1600.0,\"US\":31.68,\"EU\":29.12,\"UK\":25.28,\"KZ\":8896.0,\"BY\":54.08}",
+      "pricesJson": "{\"RU\":1600.0,\"US\":36.43,\"EU\":31.54,\"UK\":25.9,\"KZ\":9253.0,\"BY\":45.97}",
       "nameEn": "Almond paste",
       "nameEs": "Pasta de almendras",
       "nameDe": "Mandelpaste",
       "nameFr": "Pâte d'amande",
       "prices": {
         "RU": 1600.0,
-        "US": 31.68,
-        "EU": 29.12,
-        "UK": 25.28,
-        "KZ": 8896.0,
-        "BY": 54.08
+        "US": 36.43,
+        "EU": 31.54,
+        "UK": 25.9,
+        "KZ": 9253.0,
+        "BY": 45.97
       }
     },
     {
@@ -36928,18 +36928,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1400.0,\"US\":27.72,\"EU\":25.48,\"UK\":22.12,\"KZ\":7784.0,\"BY\":47.32}",
+      "pricesJson": "{\"RU\":1400.0,\"US\":31.88,\"EU\":27.6,\"UK\":22.66,\"KZ\":8097.0,\"BY\":40.22}",
       "nameEn": "Cashew butter",
       "nameEs": "Mantequilla de anacardo",
       "nameDe": "Cashewbutter",
       "nameFr": "Beurre de cajou",
       "prices": {
         "RU": 1400.0,
-        "US": 27.72,
-        "EU": 25.48,
-        "UK": 22.12,
-        "KZ": 7784.0,
-        "BY": 47.32
+        "US": 31.88,
+        "EU": 27.6,
+        "UK": 22.66,
+        "KZ": 8097.0,
+        "BY": 40.22
       }
     },
     {
@@ -36981,18 +36981,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.68,\"UK\":17.81,\"KZ\":6362.0,\"BY\":31.6}",
       "nameEn": "Hazelnut paste",
       "nameEs": "Pasta de avellanas",
       "nameDe": "Haselnusspaste",
       "nameFr": "Pâte de noisette",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.68,
+        "UK": 17.81,
+        "KZ": 6362.0,
+        "BY": 31.6
       }
     },
     {
@@ -37034,18 +37034,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1400.0,\"US\":27.72,\"EU\":25.48,\"UK\":22.12,\"KZ\":7784.0,\"BY\":47.32}",
+      "pricesJson": "{\"RU\":1400.0,\"US\":31.88,\"EU\":27.6,\"UK\":22.66,\"KZ\":8097.0,\"BY\":40.22}",
       "nameEn": "Shelled hemp seeds",
       "nameEs": "Semillas de cáñamo sin cáscara",
       "nameDe": "Geschälte Hanfsamen",
       "nameFr": "Graines de chanvre décortiquées",
       "prices": {
         "RU": 1400.0,
-        "US": 27.72,
-        "EU": 25.48,
-        "UK": 22.12,
-        "KZ": 7784.0,
-        "BY": 47.32
+        "US": 31.88,
+        "EU": 27.6,
+        "UK": 22.66,
+        "KZ": 8097.0,
+        "BY": 40.22
       }
     },
     {
@@ -37087,18 +37087,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.43,\"KZ\":6940.0,\"BY\":34.48}",
       "nameEn": "Chia seeds black",
       "nameEs": "Semillas de chía negras",
       "nameDe": "Chiasamen schwarz",
       "nameFr": "Graines de Chia noires",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.43,
+        "KZ": 6940.0,
+        "BY": 34.48
       }
     },
     {
@@ -37140,18 +37140,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":2800.0,\"US\":55.44,\"EU\":50.96,\"UK\":44.24,\"KZ\":15568.0,\"BY\":94.64}",
+      "pricesJson": "{\"RU\":2800.0,\"US\":63.76,\"EU\":55.2,\"UK\":45.33,\"KZ\":16193.0,\"BY\":80.44}",
       "nameEn": "Roasted pine nuts",
       "nameEs": "Piñones tostados",
       "nameDe": "Geröstete Pinienkerne",
       "nameFr": "Pignons de pin grillés",
       "prices": {
         "RU": 2800.0,
-        "US": 55.44,
-        "EU": 50.96,
-        "UK": 44.24,
-        "KZ": 15568.0,
-        "BY": 94.64
+        "US": 63.76,
+        "EU": 55.2,
+        "UK": 45.33,
+        "KZ": 16193.0,
+        "BY": 80.44
       }
     },
     {
@@ -37193,18 +37193,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":2500.0,\"US\":49.5,\"EU\":45.5,\"UK\":39.5,\"KZ\":13900.0,\"BY\":84.5}",
+      "pricesJson": "{\"RU\":2500.0,\"US\":56.92,\"EU\":49.28,\"UK\":40.47,\"KZ\":14458.0,\"BY\":71.83}",
       "nameEn": "Roasted macadamia",
       "nameEs": "Macadamia asada",
       "nameDe": "Geröstete Macadamia",
       "nameFr": "Macadamia rôtie",
       "prices": {
         "RU": 2500.0,
-        "US": 49.5,
-        "EU": 45.5,
-        "UK": 39.5,
-        "KZ": 13900.0,
-        "BY": 84.5
+        "US": 56.92,
+        "EU": 49.28,
+        "UK": 40.47,
+        "KZ": 14458.0,
+        "BY": 71.83
       }
     },
     {
@@ -37246,18 +37246,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":2200.0,\"US\":43.56,\"EU\":40.04,\"UK\":34.76,\"KZ\":12232.0,\"BY\":74.36}",
+      "pricesJson": "{\"RU\":2200.0,\"US\":50.09,\"EU\":43.37,\"UK\":35.61,\"KZ\":12723.0,\"BY\":63.21}",
       "nameEn": "Roasted pecan",
       "nameEs": "Nuez tostada",
       "nameDe": "Geröstete Pekannuss",
       "nameFr": "Noix de pécan rôties",
       "prices": {
         "RU": 2200.0,
-        "US": 43.56,
-        "EU": 40.04,
-        "UK": 34.76,
-        "KZ": 12232.0,
-        "BY": 74.36
+        "US": 50.09,
+        "EU": 43.37,
+        "UK": 35.61,
+        "KZ": 12723.0,
+        "BY": 63.21
       }
     },
     {
@@ -37299,18 +37299,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1300.0,\"US\":25.74,\"EU\":23.66,\"UK\":20.54,\"KZ\":7228.0,\"BY\":43.94}",
+      "pricesJson": "{\"RU\":1300.0,\"US\":29.6,\"EU\":25.63,\"UK\":21.04,\"KZ\":7518.0,\"BY\":37.35}",
       "nameEn": "Peeled walnuts",
       "nameEs": "Nueces peladas",
       "nameDe": "Geschälte Walnüsse",
       "nameFr": "Noix pelées",
       "prices": {
         "RU": 1300.0,
-        "US": 25.74,
-        "EU": 23.66,
-        "UK": 20.54,
-        "KZ": 7228.0,
-        "BY": 43.94
+        "US": 29.6,
+        "EU": 25.63,
+        "UK": 21.04,
+        "KZ": 7518.0,
+        "BY": 37.35
       }
     },
     {
@@ -37352,18 +37352,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.43,\"KZ\":6940.0,\"BY\":34.48}",
       "nameEn": "Extra Virgin Olive Oil",
       "nameEs": "Aceite de oliva virgen extra",
       "nameDe": "Natives Olivenöl Extra",
       "nameFr": "Huile d'olive vierge extra",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.43,
+        "KZ": 6940.0,
+        "BY": 34.48
       }
     },
     {
@@ -37405,18 +37405,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":1800.0,\"US\":35.64,\"EU\":32.76,\"UK\":28.44,\"KZ\":10008.0,\"BY\":60.84}",
+      "pricesJson": "{\"RU\":1800.0,\"US\":40.99,\"EU\":35.48,\"UK\":29.14,\"KZ\":10410.0,\"BY\":51.71}",
       "nameEn": "Walnut oil",
       "nameEs": "Aceite de nuez",
       "nameDe": "Walnussöl",
       "nameFr": "Huile de noix",
       "prices": {
         "RU": 1800.0,
-        "US": 35.64,
-        "EU": 32.76,
-        "UK": 28.44,
-        "KZ": 10008.0,
-        "BY": 60.84
+        "US": 40.99,
+        "EU": 35.48,
+        "UK": 29.14,
+        "KZ": 10410.0,
+        "BY": 51.71
       }
     },
     {
@@ -37458,18 +37458,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":2200.0,\"US\":43.56,\"EU\":40.04,\"UK\":34.76,\"KZ\":12232.0,\"BY\":74.36}",
+      "pricesJson": "{\"RU\":2200.0,\"US\":50.09,\"EU\":43.37,\"UK\":35.61,\"KZ\":12723.0,\"BY\":63.21}",
       "nameEn": "Almond oil",
       "nameEs": "Aceite de almendra",
       "nameDe": "Mandelöl",
       "nameFr": "Huile d'amande",
       "prices": {
         "RU": 2200.0,
-        "US": 43.56,
-        "EU": 40.04,
-        "UK": 34.76,
-        "KZ": 12232.0,
-        "BY": 74.36
+        "US": 50.09,
+        "EU": 43.37,
+        "UK": 35.61,
+        "KZ": 12723.0,
+        "BY": 63.21
       }
     },
     {
@@ -37511,18 +37511,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":2400.0,\"US\":47.52,\"EU\":43.68,\"UK\":37.92,\"KZ\":13344.0,\"BY\":81.12}",
+      "pricesJson": "{\"RU\":2400.0,\"US\":54.65,\"EU\":47.31,\"UK\":38.85,\"KZ\":13880.0,\"BY\":68.95}",
       "nameEn": "Pumpkin oil",
       "nameEs": "Aceite de calabaza",
       "nameDe": "Kürbisöl",
       "nameFr": "Huile de citrouille",
       "prices": {
         "RU": 2400.0,
-        "US": 47.52,
-        "EU": 43.68,
-        "UK": 37.92,
-        "KZ": 13344.0,
-        "BY": 81.12
+        "US": 54.65,
+        "EU": 47.31,
+        "UK": 38.85,
+        "KZ": 13880.0,
+        "BY": 68.95
       }
     },
     {
@@ -37564,25 +37564,25 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":2000.0,\"US\":39.6,\"EU\":36.4,\"UK\":31.6,\"KZ\":11120.0,\"BY\":67.6}",
+      "pricesJson": "{\"RU\":2000.0,\"US\":45.54,\"EU\":39.43,\"UK\":32.38,\"KZ\":11567.0,\"BY\":57.46}",
       "nameEn": "Hemp oil",
       "nameEs": "Aceite de cáñamo",
       "nameDe": "Hanföl",
       "nameFr": "Huile de chanvre",
       "prices": {
         "RU": 2000.0,
-        "US": 39.6,
-        "EU": 36.4,
-        "UK": 31.6,
-        "KZ": 11120.0,
-        "BY": 67.6
+        "US": 45.54,
+        "EU": 39.43,
+        "UK": 32.38,
+        "KZ": 11567.0,
+        "BY": 57.46
       }
     },
     {
       "id": "high_oleic_sunflower_oil",
       "name": "Масло подсолнечное высокоолеиновое",
       "category": "Масла и жиры",
-      "avgPricePerKg": 350.0,
+      "avgPricePerKg": 297.5,
       "calories": 884.0,
       "protein": 0.0,
       "fat": 100.0,
@@ -37617,18 +37617,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":297.5,\"US\":7.36,\"EU\":5.86,\"UK\":4.82,\"KZ\":1721.0,\"BY\":10.06}",
       "nameEn": "High oleic sunflower oil",
       "nameEs": "Aceite de girasol alto oleico",
       "nameDe": "Sonnenblumenöl mit hohem Ölsäuregehalt",
       "nameFr": "Huile de tournesol à haute teneur en acide oléique",
       "prices": {
-        "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "RU": 297.5,
+        "US": 7.36,
+        "EU": 5.86,
+        "UK": 4.82,
+        "KZ": 1721.0,
+        "BY": 10.06
       }
     },
     {
@@ -37670,18 +37670,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":4500.0,\"US\":89.1,\"EU\":81.9,\"UK\":71.1,\"KZ\":25020.0,\"BY\":152.1}",
+      "pricesJson": "{\"RU\":4500.0,\"US\":102.46,\"EU\":88.71,\"UK\":72.84,\"KZ\":26025.0,\"BY\":129.28}",
       "nameEn": "Truffle oil",
       "nameEs": "Aceite de trufa",
       "nameDe": "Trüffelöl",
       "nameFr": "Huile de truffe",
       "prices": {
         "RU": 4500.0,
-        "US": 89.1,
-        "EU": 81.9,
-        "UK": 71.1,
-        "KZ": 25020.0,
-        "BY": 152.1
+        "US": 102.46,
+        "EU": 88.71,
+        "UK": 72.84,
+        "KZ": 26025.0,
+        "BY": 129.28
       }
     },
     {
@@ -37723,18 +37723,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":2800.0,\"US\":55.44,\"EU\":50.96,\"UK\":44.24,\"KZ\":15568.0,\"BY\":94.64}",
+      "pricesJson": "{\"RU\":2800.0,\"US\":47.12,\"EU\":43.32,\"UK\":37.6,\"KZ\":16193.0,\"BY\":80.44}",
       "nameEn": "Fish oil",
       "nameEs": "Aceite de pescado",
       "nameDe": "Fischöl",
       "nameFr": "Huile de poisson",
       "prices": {
         "RU": 2800.0,
-        "US": 55.44,
-        "EU": 50.96,
-        "UK": 44.24,
-        "KZ": 15568.0,
-        "BY": 94.64
+        "US": 47.12,
+        "EU": 43.32,
+        "UK": 37.6,
+        "KZ": 16193.0,
+        "BY": 80.44
       }
     },
     {
@@ -37776,18 +37776,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":3200.0,\"US\":63.36,\"EU\":58.24,\"UK\":50.56,\"KZ\":17792.0,\"BY\":108.16}",
+      "pricesJson": "{\"RU\":3200.0,\"US\":72.86,\"EU\":63.08,\"UK\":51.8,\"KZ\":18506.0,\"BY\":91.94}",
       "nameEn": "Evening primrose oil",
       "nameEs": "Aceite de onagra",
       "nameDe": "Nachtkerzenöl",
       "nameFr": "Huile d'onagre",
       "prices": {
         "RU": 3200.0,
-        "US": 63.36,
-        "EU": 58.24,
-        "UK": 50.56,
-        "KZ": 17792.0,
-        "BY": 108.16
+        "US": 72.86,
+        "EU": 63.08,
+        "UK": 51.8,
+        "KZ": 18506.0,
+        "BY": 91.94
       }
     },
     {
@@ -37829,18 +37829,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":2600.0,\"US\":51.48,\"EU\":47.32,\"UK\":41.08,\"KZ\":14456.0,\"BY\":87.88}",
+      "pricesJson": "{\"RU\":2600.0,\"US\":59.2,\"EU\":51.25,\"UK\":42.09,\"KZ\":15037.0,\"BY\":74.7}",
       "nameEn": "Black cumin oil",
       "nameEs": "Aceite de comino negro",
       "nameDe": "Schwarzkümmelöl",
       "nameFr": "Huile de cumin noir",
       "prices": {
         "RU": 2600.0,
-        "US": 51.48,
-        "EU": 47.32,
-        "UK": 41.08,
-        "KZ": 14456.0,
-        "BY": 87.88
+        "US": 59.2,
+        "EU": 51.25,
+        "UK": 42.09,
+        "KZ": 15037.0,
+        "BY": 74.7
       }
     },
     {
@@ -37882,18 +37882,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":1900.0,\"US\":37.62,\"EU\":34.58,\"UK\":30.02,\"KZ\":10564.0,\"BY\":64.22}",
+      "pricesJson": "{\"RU\":1900.0,\"US\":43.26,\"EU\":37.45,\"UK\":30.76,\"KZ\":10988.0,\"BY\":54.59}",
       "nameEn": "Cocoa butter",
       "nameEs": "Manteca de cacao",
       "nameDe": "Kakaobutter",
       "nameFr": "Beurre de cacao",
       "prices": {
         "RU": 1900.0,
-        "US": 37.62,
-        "EU": 34.58,
-        "UK": 30.02,
-        "KZ": 10564.0,
-        "BY": 64.22
+        "US": 43.26,
+        "EU": 37.45,
+        "UK": 30.76,
+        "KZ": 10988.0,
+        "BY": 54.59
       }
     },
     {
@@ -37935,18 +37935,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":2400.0,\"US\":47.52,\"EU\":43.68,\"UK\":37.92,\"KZ\":13344.0,\"BY\":81.12}",
+      "pricesJson": "{\"RU\":2400.0,\"US\":54.65,\"EU\":47.31,\"UK\":38.85,\"KZ\":13880.0,\"BY\":68.95}",
       "nameEn": "Shea butter",
       "nameEs": "Manteca de karité",
       "nameDe": "Sheabutter",
       "nameFr": "Beurre de karité",
       "prices": {
         "RU": 2400.0,
-        "US": 47.52,
-        "EU": 43.68,
-        "UK": 37.92,
-        "KZ": 13344.0,
-        "BY": 81.12
+        "US": 54.65,
+        "EU": 47.31,
+        "UK": 38.85,
+        "KZ": 13880.0,
+        "BY": 68.95
       }
     },
     {
@@ -37988,18 +37988,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":2500.0,\"US\":49.5,\"EU\":45.5,\"UK\":39.5,\"KZ\":13900.0,\"BY\":84.5}",
+      "pricesJson": "{\"RU\":2500.0,\"US\":56.92,\"EU\":49.28,\"UK\":40.47,\"KZ\":14458.0,\"BY\":71.83}",
       "nameEn": "MCT oil",
       "nameEs": "Aceite MCT",
       "nameDe": "MCT-Öl",
       "nameFr": "Huile MCT",
       "prices": {
         "RU": 2500.0,
-        "US": 49.5,
-        "EU": 45.5,
-        "UK": 39.5,
-        "KZ": 13900.0,
-        "BY": 84.5
+        "US": 56.92,
+        "EU": 49.28,
+        "UK": 40.47,
+        "KZ": 14458.0,
+        "BY": 71.83
       }
     },
     {
@@ -38041,18 +38041,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.74,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Grapeseed oil",
       "nameEs": "Aceite de semilla de uva",
       "nameDe": "Traubenkernöl",
       "nameFr": "Huile de pépins de raisin",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.74,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -38094,18 +38094,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":9.4,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Rice bran oil",
       "nameEs": "Aceite de salvado de arroz",
       "nameDe": "Reiskleieöl",
       "nameFr": "Huile de son de riz",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 9.4,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -38147,18 +38147,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1557.0,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.53,\"KZ\":1619.0,\"BY\":8.04}",
       "nameEn": "Corn oil",
       "nameEs": "Aceite de maíz",
       "nameDe": "Maisöl",
       "nameFr": "Huile de maïs",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1557.0,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.53,
+        "KZ": 1619.0,
+        "BY": 8.04
       }
     },
     {
@@ -38200,18 +38200,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1446.0,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.13,\"UK\":4.21,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Soybean oil",
       "nameEs": "Aceite de soja",
       "nameDe": "Sojaöl",
       "nameFr": "Huile de soja",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1446.0,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.13,
+        "UK": 4.21,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
@@ -38253,18 +38253,18 @@
       "zincMg": 0.2,
       "iodineMcg": 0.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":400.0,\"US\":7.92,\"EU\":7.28,\"UK\":6.32,\"KZ\":2224.0,\"BY\":13.52}",
+      "pricesJson": "{\"RU\":400.0,\"US\":9.11,\"EU\":7.89,\"UK\":6.48,\"KZ\":2313.0,\"BY\":11.49}",
       "nameEn": "Canola oil",
       "nameEs": "Aceite de canola",
       "nameDe": "Rapsöl",
       "nameFr": "Huile de canola",
       "prices": {
         "RU": 400.0,
-        "US": 7.92,
-        "EU": 7.28,
-        "UK": 6.32,
-        "KZ": 2224.0,
-        "BY": 13.52
+        "US": 9.11,
+        "EU": 7.89,
+        "UK": 6.48,
+        "KZ": 2313.0,
+        "BY": 11.49
       }
     },
     {
@@ -38306,18 +38306,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":90.0,\"US\":1.78,\"EU\":1.64,\"UK\":1.42,\"KZ\":500.0,\"BY\":3.04}",
+      "pricesJson": "{\"RU\":90.0,\"US\":2.05,\"EU\":1.89,\"UK\":1.63,\"KZ\":575.0,\"BY\":3.5}",
       "nameEn": "Black bread",
       "nameEs": "Pan negro",
       "nameDe": "Schwarzbrot",
       "nameFr": "Pain noir",
       "prices": {
         "RU": 90.0,
-        "US": 1.78,
-        "EU": 1.64,
-        "UK": 1.42,
-        "KZ": 500.0,
-        "BY": 3.04
+        "US": 2.05,
+        "EU": 1.89,
+        "UK": 1.63,
+        "KZ": 575.0,
+        "BY": 3.5
       }
     },
     {
@@ -38359,25 +38359,25 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1001.0,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":2.89,\"UK\":2.75,\"KZ\":851.0,\"BY\":5.17}",
       "nameEn": "Multigrain bread",
       "nameEs": "Pan multicereales",
       "nameDe": "Mehrkornbrot",
       "nameFr": "Pain multigrains",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1001.0,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 2.89,
+        "UK": 2.75,
+        "KZ": 851.0,
+        "BY": 5.17
       }
     },
     {
       "id": "rye_sourdough_bread",
       "name": "Хлеб ржаной на закваске",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 230.0,
+      "avgPricePerKg": 195.5,
       "calories": 245.0,
       "protein": 9.0,
       "fat": 2.0,
@@ -38412,18 +38412,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":230.0,\"US\":4.55,\"EU\":4.19,\"UK\":3.63,\"KZ\":1279.0,\"BY\":7.77}",
+      "pricesJson": "{\"RU\":195.5,\"US\":5.23,\"EU\":3.56,\"UK\":3.09,\"KZ\":1087.0,\"BY\":6.6}",
       "nameEn": "Sourdough rye bread",
       "nameEs": "Pan de centeno con masa madre",
       "nameDe": "Sauerteig-Roggenbrot",
       "nameFr": "Pain de seigle au levain",
       "prices": {
-        "RU": 230.0,
-        "US": 4.55,
-        "EU": 4.19,
-        "UK": 3.63,
-        "KZ": 1279.0,
-        "BY": 7.77
+        "RU": 195.5,
+        "US": 5.23,
+        "EU": 3.56,
+        "UK": 3.09,
+        "KZ": 1087.0,
+        "BY": 6.6
       }
     },
     {
@@ -38465,18 +38465,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":200.0,\"US\":3.96,\"EU\":3.64,\"UK\":3.16,\"KZ\":1112.0,\"BY\":6.76}",
+      "pricesJson": "{\"RU\":200.0,\"US\":4.55,\"EU\":3.94,\"UK\":3.24,\"KZ\":1157.0,\"BY\":5.75}",
       "nameEn": "Whole grain bun",
       "nameEs": "Pan integral",
       "nameDe": "Vollkornbrötchen",
       "nameFr": "Petit pain aux grains entiers",
       "prices": {
         "RU": 200.0,
-        "US": 3.96,
-        "EU": 3.64,
-        "UK": 3.16,
-        "KZ": 1112.0,
-        "BY": 6.76
+        "US": 4.55,
+        "EU": 3.94,
+        "UK": 3.24,
+        "KZ": 1157.0,
+        "BY": 5.75
       }
     },
     {
@@ -38518,18 +38518,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.0,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.34,\"UK\":3.56,\"KZ\":1272.0,\"BY\":6.32}",
       "nameEn": "Bagel",
       "nameEs": "Rosquilla",
       "nameDe": "Bagel",
       "nameFr": "Bagels",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.0,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.34,
+        "UK": 3.56,
+        "KZ": 1272.0,
+        "BY": 6.32
       }
     },
     {
@@ -38571,18 +38571,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1001.0,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.91,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Whole grain pita",
       "nameEs": "Pita integral",
       "nameDe": "Vollkorn-Pita",
       "nameFr": "Pita aux grains entiers",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1001.0,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -38624,18 +38624,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":120.0,\"US\":2.38,\"EU\":2.18,\"UK\":1.9,\"KZ\":667.0,\"BY\":4.06}",
+      "pricesJson": "{\"RU\":120.0,\"US\":2.74,\"EU\":2.37,\"UK\":1.94,\"KZ\":694.0,\"BY\":3.45}",
       "nameEn": "Cake",
       "nameEs": "Pastel",
       "nameDe": "Kuchen",
       "nameFr": "Gâteau",
       "prices": {
         "RU": 120.0,
-        "US": 2.38,
-        "EU": 2.18,
-        "UK": 1.9,
-        "KZ": 667.0,
-        "BY": 4.06
+        "US": 2.74,
+        "EU": 2.37,
+        "UK": 1.94,
+        "KZ": 694.0,
+        "BY": 3.45
       }
     },
     {
@@ -38677,18 +38677,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.0,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.34,\"UK\":3.56,\"KZ\":1272.0,\"BY\":6.32}",
       "nameEn": "Naan",
       "nameEs": "Naan",
       "nameDe": "Naan",
       "nameFr": "Naan",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.0,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.34,
+        "UK": 3.56,
+        "KZ": 1272.0,
+        "BY": 6.32
       }
     },
     {
@@ -38730,18 +38730,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1557.0,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.53,\"KZ\":1619.0,\"BY\":8.04}",
       "nameEn": "Challah",
       "nameEs": "Jalá",
       "nameDe": "Challah",
       "nameFr": "Challah",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1557.0,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.53,
+        "KZ": 1619.0,
+        "BY": 8.04
       }
     },
     {
@@ -38783,18 +38783,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":5.91,\"UK\":4.86,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "Pretzel",
       "nameEs": "Galleta salada",
       "nameDe": "Brezel",
       "nameFr": "Bretzel",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 5.91,
+        "UK": 4.86,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -38836,18 +38836,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1446.0,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.13,\"UK\":4.21,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Wheat crackers",
       "nameEs": "Galletas de trigo",
       "nameDe": "Weizencracker",
       "nameFr": "Craquelins de blé",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1446.0,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.13,
+        "UK": 4.21,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
@@ -38889,18 +38889,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":160.0,\"US\":3.17,\"EU\":2.91,\"UK\":2.53,\"KZ\":890.0,\"BY\":5.41}",
+      "pricesJson": "{\"RU\":160.0,\"US\":3.65,\"EU\":3.15,\"UK\":2.59,\"KZ\":925.0,\"BY\":4.6}",
       "nameEn": "Breadcrumbs",
       "nameEs": "Pan rallado",
       "nameDe": "Paniermehl",
       "nameFr": "Fil d'Ariane",
       "prices": {
         "RU": 160.0,
-        "US": 3.17,
-        "EU": 2.91,
-        "UK": 2.53,
-        "KZ": 890.0,
-        "BY": 5.41
+        "US": 3.65,
+        "EU": 3.15,
+        "UK": 2.59,
+        "KZ": 925.0,
+        "BY": 4.6
       }
     },
     {
@@ -38942,18 +38942,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":5.91,\"UK\":4.86,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "Panko",
       "nameEs": "Panko",
       "nameDe": "Panko",
       "nameFr": "Panko",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 5.91,
+        "UK": 4.86,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -38995,18 +38995,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.0,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.73,\"UK\":3.89,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Breadsticks",
       "nameEs": "Palitos de pan",
       "nameDe": "Grissini",
       "nameFr": "Gressins",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.0,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.73,
+        "UK": 3.89,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {

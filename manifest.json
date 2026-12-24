@@ -1,7 +1,115 @@
 {
-  "version": 19,
-  "updatedAt": "2026-12-23T08:00:20Z",
+  "version": 20,
+  "updatedAt": "2026-12-24T08:00:53Z",
   "catalogUrl": "https://raw.githubusercontent.com/v0v4ik0/nutrixa-catalog/main/nutrition_catalog.json",
   "ingredientsCount": 872,
-  "dishesCount": 138
+  "dishesCount": 138,
+  "lastRunStats": {
+    "generatedAt": "2026-12-24T08:00:53Z",
+    "checked": 65,
+    "updated": 2,
+    "regions": {
+      "RU": {
+        "checked": 65,
+        "liveDirect": 2,
+        "fallbackCoefficient": 0,
+        "unchanged": 63,
+        "changed": 2,
+        "notChanged": 63,
+        "liveHitRatePct": 3.1,
+        "sources": {
+          "rosstat.gov.ru": 2
+        },
+        "reasons": {
+          "нет данных у источников": 63
+        }
+      },
+      "US": {
+        "checked": 65,
+        "liveDirect": 9,
+        "fallbackCoefficient": 56,
+        "unchanged": 0,
+        "changed": 65,
+        "notChanged": 0,
+        "liveHitRatePct": 13.8,
+        "sources": {
+          "prices.openfoodfacts.org": 6,
+          "livingcost.org": 3
+        },
+        "reasons": {
+          "PPP/FX fallback (нет товара в Open Prices/якорях)": 56
+        }
+      },
+      "EU": {
+        "checked": 65,
+        "liveDirect": 7,
+        "fallbackCoefficient": 58,
+        "unchanged": 0,
+        "changed": 65,
+        "notChanged": 0,
+        "liveHitRatePct": 10.8,
+        "sources": {
+          "prices.openfoodfacts.org": 4,
+          "numbeo.com": 3
+        },
+        "reasons": {
+          "PPP/FX fallback (нет товара в Open Prices/якорях)": 58
+        }
+      },
+      "UK": {
+        "checked": 65,
+        "liveDirect": 8,
+        "fallbackCoefficient": 57,
+        "unchanged": 0,
+        "changed": 65,
+        "notChanged": 0,
+        "liveHitRatePct": 12.3,
+        "sources": {
+          "prices.openfoodfacts.org": 5,
+          "livingcost.org": 3
+        },
+        "reasons": {
+          "PPP/FX fallback (нет товара в Open Prices/якорях)": 57
+        }
+      },
+      "KZ": {
+        "checked": 65,
+        "liveDirect": 3,
+        "fallbackCoefficient": 62,
+        "unchanged": 0,
+        "changed": 65,
+        "notChanged": 0,
+        "liveHitRatePct": 4.6,
+        "sources": {
+          "numbeo.com": 3
+        },
+        "reasons": {
+          "PPP/FX fallback (нет товара в Open Prices/якорях)": 62
+        }
+      },
+      "BY": {
+        "checked": 65,
+        "liveDirect": 3,
+        "fallbackCoefficient": 62,
+        "unchanged": 0,
+        "changed": 65,
+        "notChanged": 0,
+        "liveHitRatePct": 4.6,
+        "sources": {
+          "numbeo.com": 3
+        },
+        "reasons": {
+          "PPP/FX fallback (нет товара в Open Prices/якорях)": 62
+        }
+      }
+    },
+    "warnings": [
+      "WARNING: Low live-source hit rate for region RU (3.1%: 2/65 live, 0 fallback, 63 unchanged). Причины: нет данных у источников x63. Доступность источников: rosstat.gov.ru: OK; online.metro-cc.ru/auchan.ru: недоступен/0; vkusvill.ru: недоступен/0; tsenomer.ru: недоступен/0; yandex.ru/mail.ru: недоступен/0; custom-api: недоступен/0",
+      "WARNING: Low live-source hit rate for region US (13.8%: 9/65 live, 56 fallback, 0 unchanged). Причины: PPP/FX fallback (нет товара в Open Prices/якорях) x56. Доступность источников: cbr-xml-daily.ru: кэш актуален; anchors: кэш от 2026-12-23T16:04:33Z; prices.openfoodfacts.org: HTTP 200 (fetch 11, cache 878)",
+      "WARNING: Low live-source hit rate for region EU (10.8%: 7/65 live, 58 fallback, 0 unchanged). Причины: PPP/FX fallback (нет товара в Open Prices/якорях) x58. Доступность источников: cbr-xml-daily.ru: кэш актуален; anchors: кэш от 2026-12-23T16:04:33Z; prices.openfoodfacts.org: HTTP 200 (fetch 11, cache 878)",
+      "WARNING: Low live-source hit rate for region UK (12.3%: 8/65 live, 57 fallback, 0 unchanged). Причины: PPP/FX fallback (нет товара в Open Prices/якорях) x57. Доступность источников: cbr-xml-daily.ru: кэш актуален; anchors: кэш от 2026-12-23T16:04:33Z; prices.openfoodfacts.org: HTTP 200 (fetch 11, cache 878)",
+      "WARNING: Low live-source hit rate for region KZ (4.6%: 3/65 live, 62 fallback, 0 unchanged). Причины: PPP/FX fallback (нет товара в Open Prices/якорях) x62. Доступность источников: cbr-xml-daily.ru: кэш актуален; anchors: кэш от 2026-12-23T16:04:33Z; prices.openfoodfacts.org: HTTP 200 (fetch 11, cache 878)",
+      "WARNING: Low live-source hit rate for region BY (4.6%: 3/65 live, 62 fallback, 0 unchanged). Причины: PPP/FX fallback (нет товара в Open Prices/якорях) x62. Доступность источников: cbr-xml-daily.ru: кэш актуален; anchors: кэш от 2026-12-23T16:04:33Z; prices.openfoodfacts.org: HTTP 200 (fetch 11, cache 878)"
+    ]
+  }
 }
