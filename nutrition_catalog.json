@@ -42493,18 +42493,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3470.0,\"BY\":17.24}",
       "nameEn": "Light soy sauce",
       "nameEs": "Salsa de soja ligera",
       "nameDe": "Leichte Sojasauce",
       "nameFr": "Sauce soja légère",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3470.0,
+        "BY": 17.24
       }
     },
     {
@@ -42546,18 +42546,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.52,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "Dark soy sauce",
       "nameEs": "Salsa de soja oscura",
       "nameDe": "Dunkle Sojasauce",
       "nameFr": "Sauce soja noire",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.52,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -42599,18 +42599,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Tamari",
       "nameEs": "Tamari",
       "nameDe": "Tamari",
       "nameFr": "Tamari",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -42652,18 +42652,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3470.0,\"BY\":17.24}",
       "nameEn": "Teriyaki sauce",
       "nameEs": "Salsa teriyaki",
       "nameDe": "Teriyaki-Sauce",
       "nameFr": "Sauce teriyaki",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3470.0,
+        "BY": 17.24
       }
     },
     {
@@ -42705,18 +42705,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.33,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Hoisin sauce",
       "nameEs": "Salsa hoisin",
       "nameDe": "Hoisin-Sauce",
       "nameFr": "Sauce Hoisin",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.33,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -42758,18 +42758,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.52,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "Sweet chili sauce",
       "nameEs": "Salsa de chile dulce",
       "nameDe": "Süße Chilisauce",
       "nameFr": "Sauce chili douce",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.52,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -42811,18 +42811,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":750.0,\"US\":17.08,\"EU\":14.79,\"UK\":12.14,\"KZ\":4337.0,\"BY\":21.55}",
       "nameEn": "Hot sauce",
       "nameEs": "Salsa picante",
       "nameDe": "Scharfe Soße",
       "nameFr": "Sauce piquante",
       "prices": {
         "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "US": 17.08,
+        "EU": 14.79,
+        "UK": 12.14,
+        "KZ": 4337.0,
+        "BY": 21.55
       }
     },
     {
@@ -42864,18 +42864,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1800.0,\"US\":35.64,\"EU\":32.76,\"UK\":28.44,\"KZ\":10008.0,\"BY\":60.84}",
+      "pricesJson": "{\"RU\":1800.0,\"US\":40.99,\"EU\":35.49,\"UK\":29.14,\"KZ\":10409.0,\"BY\":51.71}",
       "nameEn": "Tabasco sauce",
       "nameEs": "Salsa tabasco",
       "nameDe": "Tabasco-Sauce",
       "nameFr": "Sauce tabasco",
       "prices": {
         "RU": 1800.0,
-        "US": 35.64,
-        "EU": 32.76,
-        "UK": 28.44,
-        "KZ": 10008.0,
-        "BY": 60.84
+        "US": 40.99,
+        "EU": 35.49,
+        "UK": 29.14,
+        "KZ": 10409.0,
+        "BY": 51.71
       }
     },
     {
@@ -42917,18 +42917,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.91,\"KZ\":3181.0,\"BY\":15.8}",
       "nameEn": "Light mayonnaise",
       "nameEs": "Mayonesa ligera",
       "nameDe": "Leichte Mayonnaise",
       "nameFr": "Mayonnaise légère",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.91,
+        "KZ": 3181.0,
+        "BY": 15.8
       }
     },
     {
@@ -42970,18 +42970,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.95,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Ranch sauce",
       "nameEs": "Salsa ranchera",
       "nameDe": "Ranch-Sauce",
       "nameFr": "Sauce ranch",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.95,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -43023,18 +43023,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":850.0,\"US\":16.83,\"EU\":15.47,\"UK\":13.43,\"KZ\":4726.0,\"BY\":28.73}",
+      "pricesJson": "{\"RU\":850.0,\"US\":19.35,\"EU\":16.76,\"UK\":13.76,\"KZ\":4915.0,\"BY\":24.42}",
       "nameEn": "Caesar sauce",
       "nameEs": "Salsa césar",
       "nameDe": "Caesar-Sauce",
       "nameFr": "Sauce César",
       "prices": {
         "RU": 850.0,
-        "US": 16.83,
-        "EU": 15.47,
-        "UK": 13.43,
-        "KZ": 4726.0,
-        "BY": 28.73
+        "US": 19.35,
+        "EU": 16.76,
+        "UK": 13.76,
+        "KZ": 4915.0,
+        "BY": 24.42
       }
     },
     {
@@ -43076,18 +43076,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.29,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Vinaigrette dressing",
       "nameEs": "Aderezo de vinagreta",
       "nameDe": "Vinaigrette-Dressing",
       "nameFr": "Vinaigrette",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.29,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -43129,18 +43129,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Hollandaise sauce",
       "nameEs": "Salsa holandesa",
       "nameDe": "Sauce Hollandaise",
       "nameFr": "Sauce hollandaise",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -43182,18 +43182,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3470.0,\"BY\":17.24}",
       "nameEn": "Tzatziki",
       "nameEs": "Tzatziki",
       "nameDe": "Tzatziki",
       "nameFr": "Tzatziki",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3470.0,
+        "BY": 17.24
       }
     },
     {
@@ -43235,18 +43235,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3470.0,\"BY\":17.24}",
       "nameEn": "Wright",
       "nameEs": "Wright",
       "nameDe": "Wright",
       "nameFr": "Wright",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3470.0,
+        "BY": 17.24
       }
     },
     {
@@ -43288,18 +43288,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Guacamole",
       "nameEs": "Guacamole",
       "nameDe": "Guacamole",
       "nameFr": "Guacamole",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -43341,18 +43341,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.1,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Salsa",
       "nameEs": "Salsa",
       "nameDe": "Salsa",
       "nameFr": "Salsa",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.1,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -43394,18 +43394,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.81,\"KZ\":6361.0,\"BY\":31.6}",
       "nameEn": "Chimichurri",
       "nameEs": "Chimichurri",
       "nameDe": "Chimichurri",
       "nameFr": "Chimichurri",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.81,
+        "KZ": 6361.0,
+        "BY": 31.6
       }
     },
     {
@@ -43447,18 +43447,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1300.0,\"US\":25.74,\"EU\":23.66,\"UK\":20.54,\"KZ\":7228.0,\"BY\":43.94}",
+      "pricesJson": "{\"RU\":1300.0,\"US\":29.6,\"EU\":25.63,\"UK\":21.05,\"KZ\":7518.0,\"BY\":37.35}",
       "nameEn": "Cream-balsamic",
       "nameEs": "Crema balsámica",
       "nameDe": "Creme-Balsamico",
       "nameFr": "Crème-balsamique",
       "prices": {
         "RU": 1300.0,
-        "US": 25.74,
-        "EU": 23.66,
-        "UK": 20.54,
-        "KZ": 7228.0,
-        "BY": 43.94
+        "US": 29.6,
+        "EU": 25.63,
+        "UK": 21.05,
+        "KZ": 7518.0,
+        "BY": 37.35
       }
     },
     {
@@ -43500,18 +43500,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":4500.0,\"US\":89.1,\"EU\":81.9,\"UK\":71.1,\"KZ\":25020.0,\"BY\":152.1}",
+      "pricesJson": "{\"RU\":4500.0,\"US\":102.46,\"EU\":88.73,\"UK\":72.86,\"KZ\":26023.0,\"BY\":129.28}",
       "nameEn": "Truffle paste",
       "nameEs": "Pasta de trufa",
       "nameDe": "Trüffelpaste",
       "nameFr": "Pâte de truffe",
       "prices": {
         "RU": 4500.0,
-        "US": 89.1,
-        "EU": 81.9,
-        "UK": 71.1,
-        "KZ": 25020.0,
-        "BY": 152.1
+        "US": 102.46,
+        "EU": 88.73,
+        "UK": 72.86,
+        "KZ": 26023.0,
+        "BY": 129.28
       }
     },
     {
@@ -43553,18 +43553,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.43,\"KZ\":6940.0,\"BY\":34.48}",
       "nameEn": "Olive tapenade",
       "nameEs": "Tapenade de oliva",
       "nameDe": "Oliventapenade",
       "nameFr": "Tapenade d'olives",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.43,
+        "KZ": 6940.0,
+        "BY": 34.48
       }
     },
     {
@@ -43606,18 +43606,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1300.0,\"US\":25.74,\"EU\":23.66,\"UK\":20.54,\"KZ\":7228.0,\"BY\":43.94}",
+      "pricesJson": "{\"RU\":1300.0,\"US\":29.6,\"EU\":25.63,\"UK\":21.05,\"KZ\":7518.0,\"BY\":37.35}",
       "nameEn": "Red pesto",
       "nameEs": "Pesto rojo",
       "nameDe": "Rotes Pesto",
       "nameFr": "Pesto rouge",
       "prices": {
         "RU": 1300.0,
-        "US": 25.74,
-        "EU": 23.66,
-        "UK": 20.54,
-        "KZ": 7228.0,
-        "BY": 43.94
+        "US": 29.6,
+        "EU": 25.63,
+        "UK": 21.05,
+        "KZ": 7518.0,
+        "BY": 37.35
       }
     },
     {
@@ -43659,18 +43659,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.33,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Mint chutney",
       "nameEs": "Chutney de menta",
       "nameDe": "Minz-Chutney",
       "nameFr": "Chutney à la menthe",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.33,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -43712,18 +43712,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.33,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Mango chutney",
       "nameEs": "Chutney de mango",
       "nameDe": "Mango-Chutney",
       "nameFr": "Chutney de mangue",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.33,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -43765,18 +43765,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":2800.0,\"US\":55.44,\"EU\":50.96,\"UK\":44.24,\"KZ\":15568.0,\"BY\":94.64}",
+      "pricesJson": "{\"RU\":2800.0,\"US\":63.76,\"EU\":55.21,\"UK\":45.34,\"KZ\":16192.0,\"BY\":80.44}",
       "nameEn": "Wasabi",
       "nameEs": "Wasabi",
       "nameDe": "Wasabi",
       "nameFr": "Wasabi",
       "prices": {
         "RU": 2800.0,
-        "US": 55.44,
-        "EU": 50.96,
-        "UK": 44.24,
-        "KZ": 15568.0,
-        "BY": 94.64
+        "US": 63.76,
+        "EU": 55.21,
+        "UK": 45.34,
+        "KZ": 16192.0,
+        "BY": 80.44
       }
     },
     {
@@ -43818,18 +43818,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.1,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Horseradish",
       "nameEs": "Rábano picante",
       "nameDe": "Meerrettich",
       "nameFr": "Raifort",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.1,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -43871,18 +43871,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3470.0,\"BY\":17.24}",
       "nameEn": "Adjika",
       "nameEs": "Adjika",
       "nameDe": "Adjika",
       "nameFr": "Adjika",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3470.0,
+        "BY": 17.24
       }
     },
     {
@@ -43924,18 +43924,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.91,\"KZ\":3181.0,\"BY\":15.8}",
       "nameEn": "Salsa verde",
       "nameEs": "Salsa verde",
       "nameDe": "Salsa Verde",
       "nameFr": "Salsa verte",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.91,
+        "KZ": 3181.0,
+        "BY": 15.8
       }
     },
     {
@@ -43977,18 +43977,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Aioli",
       "nameEs": "Alioli",
       "nameDe": "Aioli",
       "nameFr": "Aïoli",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -44030,18 +44030,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":850.0,\"US\":16.83,\"EU\":15.47,\"UK\":13.43,\"KZ\":4726.0,\"BY\":28.73}",
+      "pricesJson": "{\"RU\":850.0,\"US\":19.35,\"EU\":16.76,\"UK\":13.76,\"KZ\":4915.0,\"BY\":24.42}",
       "nameEn": "Remoulade",
       "nameEs": "Remoulade",
       "nameDe": "Remoulade",
       "nameFr": "Rémoulade",
       "prices": {
         "RU": 850.0,
-        "US": 16.83,
-        "EU": 15.47,
-        "UK": 13.43,
-        "KZ": 4726.0,
-        "BY": 28.73
+        "US": 19.35,
+        "EU": 16.76,
+        "UK": 13.76,
+        "KZ": 4915.0,
+        "BY": 24.42
       }
     },
     {
@@ -44083,18 +44083,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":750.0,\"US\":17.08,\"EU\":14.79,\"UK\":12.14,\"KZ\":4337.0,\"BY\":21.55}",
       "nameEn": "Tartar sauce",
       "nameEs": "Salsa tártara",
       "nameDe": "Remoulade",
       "nameFr": "Sauce tartare",
       "prices": {
         "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "US": 17.08,
+        "EU": 14.79,
+        "UK": 12.14,
+        "KZ": 4337.0,
+        "BY": 21.55
       }
     },
     {
@@ -44136,18 +44136,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Peanut sauce",
       "nameEs": "Salsa de maní",
       "nameDe": "Erdnusssoße",
       "nameFr": "Sauce aux arachides",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -44189,18 +44189,18 @@
       "zincMg": 0.5,
       "iodineMcg": 3.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3470.0,\"BY\":17.24}",
       "nameEn": "Sweet and sour sauce",
       "nameEs": "Salsa agridulce",
       "nameDe": "Süß-saure Soße",
       "nameFr": "Sauce aigre-douce",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3470.0,
+        "BY": 17.24
       }
     },
     {
@@ -44242,18 +44242,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":90.0,\"US\":1.78,\"EU\":1.64,\"UK\":1.42,\"KZ\":500.0,\"BY\":3.04}",
+      "pricesJson": "{\"RU\":90.0,\"US\":2.05,\"EU\":1.77,\"UK\":1.46,\"KZ\":520.0,\"BY\":2.58}",
       "nameEn": "Sugar",
       "nameEs": "Azúcar",
       "nameDe": "Zucker",
       "nameFr": "Sucre",
       "prices": {
         "RU": 90.0,
-        "US": 1.78,
-        "EU": 1.64,
-        "UK": 1.42,
-        "KZ": 500.0,
-        "BY": 3.04
+        "US": 2.05,
+        "EU": 1.77,
+        "UK": 1.46,
+        "KZ": 520.0,
+        "BY": 2.58
       }
     },
     {
@@ -44295,18 +44295,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1001.0,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.91,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Brown sugar",
       "nameEs": "Azúcar moreno",
       "nameDe": "Brauner Zucker",
       "nameFr": "Sucre roux",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1001.0,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -44348,18 +44348,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.33,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Coconut sugar",
       "nameEs": "Azúcar de coco",
       "nameDe": "Kokoszucker",
       "nameFr": "Sucre de coco",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.33,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -44401,18 +44401,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2024.0,\"BY\":10.06}",
       "nameEn": "Corn syrup",
       "nameEs": "Jarabe de maiz",
       "nameDe": "Maissirup",
       "nameFr": "Sirop de maïs",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2024.0,
+        "BY": 10.06
       }
     },
     {
@@ -44454,18 +44454,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1600.0,\"US\":31.68,\"EU\":29.12,\"UK\":25.28,\"KZ\":8896.0,\"BY\":54.08}",
+      "pricesJson": "{\"RU\":1600.0,\"US\":36.43,\"EU\":31.55,\"UK\":25.91,\"KZ\":9253.0,\"BY\":45.97}",
       "nameEn": "Maple syrup",
       "nameEs": "Jarabe de arce",
       "nameDe": "Ahornsirup",
       "nameFr": "Sirop d'érable",
       "prices": {
         "RU": 1600.0,
-        "US": 31.68,
-        "EU": 29.12,
-        "UK": 25.28,
-        "KZ": 8896.0,
-        "BY": 54.08
+        "US": 36.43,
+        "EU": 31.55,
+        "UK": 25.91,
+        "KZ": 9253.0,
+        "BY": 45.97
       }
     },
     {
@@ -44507,18 +44507,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1400.0,\"US\":27.72,\"EU\":25.48,\"UK\":22.12,\"KZ\":7784.0,\"BY\":47.32}",
+      "pricesJson": "{\"RU\":1400.0,\"US\":31.88,\"EU\":27.6,\"UK\":22.67,\"KZ\":8096.0,\"BY\":40.22}",
       "nameEn": "Agave syrup",
       "nameEs": "Sirope de agave",
       "nameDe": "Agavensirup",
       "nameFr": "Sirop d'agave",
       "prices": {
         "RU": 1400.0,
-        "US": 27.72,
-        "EU": 25.48,
-        "UK": 22.12,
-        "KZ": 7784.0,
-        "BY": 47.32
+        "US": 31.88,
+        "EU": 27.6,
+        "UK": 22.67,
+        "KZ": 8096.0,
+        "BY": 40.22
       }
     },
     {
@@ -44560,18 +44560,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":400.0,\"US\":7.92,\"EU\":7.28,\"UK\":6.32,\"KZ\":2224.0,\"BY\":13.52}",
+      "pricesJson": "{\"RU\":400.0,\"US\":9.11,\"EU\":7.89,\"UK\":6.48,\"KZ\":2313.0,\"BY\":11.49}",
       "nameEn": "Syrup",
       "nameEs": "Jarabe",
       "nameDe": "Sirup",
       "nameFr": "Sirop",
       "prices": {
         "RU": 400.0,
-        "US": 7.92,
-        "EU": 7.28,
-        "UK": 6.32,
-        "KZ": 2224.0,
-        "BY": 13.52
+        "US": 9.11,
+        "EU": 7.89,
+        "UK": 6.48,
+        "KZ": 2313.0,
+        "BY": 11.49
       }
     },
     {
@@ -44613,18 +44613,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":950.0,\"US\":18.81,\"EU\":17.29,\"UK\":15.01,\"KZ\":5282.0,\"BY\":32.11}",
+      "pricesJson": "{\"RU\":950.0,\"US\":21.63,\"EU\":18.73,\"UK\":15.38,\"KZ\":5494.0,\"BY\":27.29}",
       "nameEn": "Chocolate 70%",
       "nameEs": "Chocolate 70%",
       "nameDe": "Schokolade 70 %",
       "nameFr": "Chocolat 70%",
       "prices": {
         "RU": 950.0,
-        "US": 18.81,
-        "EU": 17.29,
-        "UK": 15.01,
-        "KZ": 5282.0,
-        "BY": 32.11
+        "US": 21.63,
+        "EU": 18.73,
+        "UK": 15.38,
+        "KZ": 5494.0,
+        "BY": 27.29
       }
     },
     {
@@ -44666,18 +44666,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.33,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Milk chocolate",
       "nameEs": "Chocolate con leche",
       "nameDe": "Vollmilchschokolade",
       "nameFr": "Chocolat au lait",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.33,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -44719,18 +44719,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.95,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Chocolate white",
       "nameEs": "Chocolate blanco",
       "nameDe": "Schokoladenweiß",
       "nameFr": "Chocolat blanc",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.95,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -44772,18 +44772,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1600.0,\"US\":31.68,\"EU\":29.12,\"UK\":25.28,\"KZ\":8896.0,\"BY\":54.08}",
+      "pricesJson": "{\"RU\":1600.0,\"US\":36.43,\"EU\":31.55,\"UK\":25.91,\"KZ\":9253.0,\"BY\":45.97}",
       "nameEn": "Protein bar",
       "nameEs": "Barra de proteína",
       "nameDe": "Proteinriegel",
       "nameFr": "Barre protéinée",
       "prices": {
         "RU": 1600.0,
-        "US": 31.68,
-        "EU": 29.12,
-        "UK": 25.28,
-        "KZ": 8896.0,
-        "BY": 54.08
+        "US": 36.43,
+        "EU": 31.55,
+        "UK": 25.91,
+        "KZ": 9253.0,
+        "BY": 45.97
       }
     },
     {
@@ -44825,18 +44825,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.81,\"KZ\":6361.0,\"BY\":31.6}",
       "nameEn": "Energy bar",
       "nameEs": "Barra energética",
       "nameDe": "Energieriegel",
       "nameFr": "Barre énergétique",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.81,
+        "KZ": 6361.0,
+        "BY": 31.6
       }
     },
     {
@@ -44878,18 +44878,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1000.0,\"US\":19.8,\"EU\":18.2,\"UK\":15.8,\"KZ\":5560.0,\"BY\":33.8}",
+      "pricesJson": "{\"RU\":1000.0,\"US\":22.77,\"EU\":19.72,\"UK\":16.19,\"KZ\":5783.0,\"BY\":28.73}",
       "nameEn": "Carob",
       "nameEs": "Algarroba",
       "nameDe": "Johannisbrot",
       "nameFr": "Caroube",
       "prices": {
         "RU": 1000.0,
-        "US": 19.8,
-        "EU": 18.2,
-        "UK": 15.8,
-        "KZ": 5560.0,
-        "BY": 33.8
+        "US": 22.77,
+        "EU": 19.72,
+        "UK": 16.19,
+        "KZ": 5783.0,
+        "BY": 28.73
       }
     },
     {
@@ -44931,18 +44931,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.43,\"KZ\":6940.0,\"BY\":34.48}",
       "nameEn": "Inulin",
       "nameEs": "Inulina",
       "nameDe": "Inulin",
       "nameFr": "Inuline",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.43,
+        "KZ": 6940.0,
+        "BY": 34.48
       }
     },
     {
@@ -44984,18 +44984,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1300.0,\"US\":25.74,\"EU\":23.66,\"UK\":20.54,\"KZ\":7228.0,\"BY\":43.94}",
+      "pricesJson": "{\"RU\":1300.0,\"US\":29.6,\"EU\":25.63,\"UK\":21.05,\"KZ\":7518.0,\"BY\":37.35}",
       "nameEn": "Guar gum",
       "nameEs": "Goma guar",
       "nameDe": "Guarkernmehl",
       "nameFr": "Gomme de guar",
       "prices": {
         "RU": 1300.0,
-        "US": 25.74,
-        "EU": 23.66,
-        "UK": 20.54,
-        "KZ": 7228.0,
-        "BY": 43.94
+        "US": 29.6,
+        "EU": 25.63,
+        "UK": 21.05,
+        "KZ": 7518.0,
+        "BY": 37.35
       }
     },
     {
@@ -45037,18 +45037,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1500.0,\"US\":29.7,\"EU\":27.3,\"UK\":23.7,\"KZ\":8340.0,\"BY\":50.7}",
+      "pricesJson": "{\"RU\":1500.0,\"US\":34.15,\"EU\":29.58,\"UK\":24.29,\"KZ\":8674.0,\"BY\":43.09}",
       "nameEn": "Pectin",
       "nameEs": "Pectina",
       "nameDe": "Pektin",
       "nameFr": "Pectine",
       "prices": {
         "RU": 1500.0,
-        "US": 29.7,
-        "EU": 27.3,
-        "UK": 23.7,
-        "KZ": 8340.0,
-        "BY": 50.7
+        "US": 34.15,
+        "EU": 29.58,
+        "UK": 24.29,
+        "KZ": 8674.0,
+        "BY": 43.09
       }
     },
     {
@@ -45090,18 +45090,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.81,\"KZ\":6361.0,\"BY\":31.6}",
       "nameEn": "Soy lecithin",
       "nameEs": "Lecitina de soja",
       "nameDe": "Sojalecithin",
       "nameFr": "Lécithine de soja",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.81,
+        "KZ": 6361.0,
+        "BY": 31.6
       }
     },
     {
@@ -45143,18 +45143,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1500.0,\"US\":29.7,\"EU\":27.3,\"UK\":23.7,\"KZ\":8340.0,\"BY\":50.7}",
+      "pricesJson": "{\"RU\":1500.0,\"US\":34.15,\"EU\":29.58,\"UK\":24.29,\"KZ\":8674.0,\"BY\":43.09}",
       "nameEn": "Pea protein",
       "nameEs": "Proteína de guisante",
       "nameDe": "Erbsenprotein",
       "nameFr": "Protéine de pois",
       "prices": {
         "RU": 1500.0,
-        "US": 29.7,
-        "EU": 27.3,
-        "UK": 23.7,
-        "KZ": 8340.0,
-        "BY": 50.7
+        "US": 34.15,
+        "EU": 29.58,
+        "UK": 24.29,
+        "KZ": 8674.0,
+        "BY": 43.09
       }
     },
     {
@@ -45196,18 +45196,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":1800.0,\"US\":35.64,\"EU\":32.76,\"UK\":28.44,\"KZ\":10008.0,\"BY\":60.84}",
+      "pricesJson": "{\"RU\":1800.0,\"US\":40.99,\"EU\":35.49,\"UK\":29.14,\"KZ\":10409.0,\"BY\":51.71}",
       "nameEn": "Rice protein",
       "nameEs": "Proteína de arroz",
       "nameDe": "Reisprotein",
       "nameFr": "Protéine de riz",
       "prices": {
         "RU": 1800.0,
-        "US": 35.64,
-        "EU": 32.76,
-        "UK": 28.44,
-        "KZ": 10008.0,
-        "BY": 60.84
+        "US": 40.99,
+        "EU": 35.49,
+        "UK": 29.14,
+        "KZ": 10409.0,
+        "BY": 51.71
       }
     },
     {
@@ -45249,18 +45249,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":2200.0,\"US\":43.56,\"EU\":40.04,\"UK\":34.76,\"KZ\":12232.0,\"BY\":74.36}",
+      "pricesJson": "{\"RU\":2200.0,\"US\":50.09,\"EU\":43.38,\"UK\":35.62,\"KZ\":12722.0,\"BY\":63.21}",
       "nameEn": "Hemp protein",
       "nameEs": "Proteína de cáñamo",
       "nameDe": "Hanfprotein",
       "nameFr": "Protéine de chanvre",
       "prices": {
         "RU": 2200.0,
-        "US": 43.56,
-        "EU": 40.04,
-        "UK": 34.76,
-        "KZ": 12232.0,
-        "BY": 74.36
+        "US": 50.09,
+        "EU": 43.38,
+        "UK": 35.62,
+        "KZ": 12722.0,
+        "BY": 63.21
       }
     },
     {
@@ -45302,18 +45302,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":2500.0,\"US\":49.5,\"EU\":45.5,\"UK\":39.5,\"KZ\":13900.0,\"BY\":84.5}",
+      "pricesJson": "{\"RU\":2500.0,\"US\":56.92,\"EU\":49.29,\"UK\":40.48,\"KZ\":14457.0,\"BY\":71.83}",
       "nameEn": "Collagen",
       "nameEs": "Colágeno",
       "nameDe": "Kollagen",
       "nameFr": "Collagène",
       "prices": {
         "RU": 2500.0,
-        "US": 49.5,
-        "EU": 45.5,
-        "UK": 39.5,
-        "KZ": 13900.0,
-        "BY": 84.5
+        "US": 56.92,
+        "EU": 49.29,
+        "UK": 40.48,
+        "KZ": 14457.0,
+        "BY": 71.83
       }
     },
     {
@@ -45355,18 +45355,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":3000.0,\"US\":59.4,\"EU\":54.6,\"UK\":47.4,\"KZ\":16680.0,\"BY\":101.4}",
+      "pricesJson": "{\"RU\":3000.0,\"US\":68.31,\"EU\":59.15,\"UK\":48.57,\"KZ\":17349.0,\"BY\":86.19}",
       "nameEn": "Creatine",
       "nameEs": "Creatina",
       "nameDe": "Kreatin",
       "nameFr": "Créatine",
       "prices": {
         "RU": 3000.0,
-        "US": 59.4,
-        "EU": 54.6,
-        "UK": 47.4,
-        "KZ": 16680.0,
-        "BY": 101.4
+        "US": 68.31,
+        "EU": 59.15,
+        "UK": 48.57,
+        "KZ": 17349.0,
+        "BY": 86.19
       }
     },
     {
@@ -45408,18 +45408,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.1,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Maltodextrin",
       "nameEs": "Maltodextrina",
       "nameDe": "Maltodextrin",
       "nameFr": "Maltodextrine",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.1,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -45461,18 +45461,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Coconut flour",
       "nameEs": "Harina de coco",
       "nameDe": "Kokosmehl",
       "nameFr": "Farine de noix de coco",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -45514,18 +45514,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2024.0,\"BY\":10.06}",
       "nameEn": "Tapioca",
       "nameEs": "Tapioca",
       "nameDe": "Tapioka",
       "nameFr": "Tapioca",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2024.0,
+        "BY": 10.06
       }
     },
     {
@@ -45567,18 +45567,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.33,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Arrowroot",
       "nameEs": "Arrurruz",
       "nameDe": "Arrowroot",
       "nameFr": "Marante",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.33,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -45620,18 +45620,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1001.0,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.91,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Corn for popcorn",
       "nameEs": "Maíz para palomitas",
       "nameDe": "Mais für Popcorn",
       "nameFr": "Maïs pour pop-corn",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1001.0,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -45673,18 +45673,18 @@
       "zincMg": 0.8,
       "iodineMcg": 4.0,
       "seleniumMcg": 4.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5205.0,\"BY\":25.86}",
       "nameEn": "Black olives",
       "nameEs": "Aceitunas negras",
       "nameDe": "Schwarze Oliven",
       "nameFr": "Olives noires",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5205.0,
+        "BY": 25.86
       }
     },
     {
@@ -45726,18 +45726,18 @@
       "zincMg": 0.8,
       "iodineMcg": 4.0,
       "seleniumMcg": 4.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.95,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Green olives",
       "nameEs": "Aceitunas verdes",
       "nameDe": "Grüne Oliven",
       "nameFr": "Olives vertes",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.95,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -45779,18 +45779,18 @@
       "zincMg": 0.8,
       "iodineMcg": 4.0,
       "seleniumMcg": 4.0,
-      "pricesJson": "{\"RU\":2000.0,\"US\":39.6,\"EU\":36.4,\"UK\":31.6,\"KZ\":11120.0,\"BY\":67.6}",
+      "pricesJson": "{\"RU\":2000.0,\"US\":45.54,\"EU\":39.43,\"UK\":32.38,\"KZ\":11566.0,\"BY\":57.46}",
       "nameEn": "Capers",
       "nameEs": "Alcaparras",
       "nameDe": "Kapern",
       "nameFr": "Câpres",
       "prices": {
         "RU": 2000.0,
-        "US": 39.6,
-        "EU": 36.4,
-        "UK": 31.6,
-        "KZ": 11120.0,
-        "BY": 67.6
+        "US": 45.54,
+        "EU": 39.43,
+        "UK": 32.38,
+        "KZ": 11566.0,
+        "BY": 57.46
       }
     },
     {
@@ -45832,18 +45832,18 @@
       "zincMg": 0.8,
       "iodineMcg": 4.0,
       "seleniumMcg": 4.0,
-      "pricesJson": "{\"RU\":1600.0,\"US\":31.68,\"EU\":29.12,\"UK\":25.28,\"KZ\":8896.0,\"BY\":54.08}",
+      "pricesJson": "{\"RU\":1600.0,\"US\":36.43,\"EU\":31.55,\"UK\":25.91,\"KZ\":9253.0,\"BY\":45.97}",
       "nameEn": "Sun-dried tomatoes",
       "nameEs": "Tomates secados al sol",
       "nameDe": "Sonnengetrocknete Tomaten",
       "nameFr": "Tomates séchées au soleil",
       "prices": {
         "RU": 1600.0,
-        "US": 31.68,
-        "EU": 29.12,
-        "UK": 25.28,
-        "KZ": 8896.0,
-        "BY": 54.08
+        "US": 36.43,
+        "EU": 31.55,
+        "UK": 25.91,
+        "KZ": 9253.0,
+        "BY": 45.97
       }
     },
     {
@@ -45885,18 +45885,18 @@
       "zincMg": 0.8,
       "iodineMcg": 4.0,
       "seleniumMcg": 4.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2024.0,\"BY\":10.06}",
       "nameEn": "Pickled gherkins",
       "nameEs": "Pepinillos en escabeche",
       "nameDe": "Eingelegte Gurken",
       "nameFr": "Cornichons marinés",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2024.0,
+        "BY": 10.06
       }
     },
     {
