@@ -49383,18 +49383,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":620.0,\"US\":12.28,\"EU\":11.28,\"UK\":9.8,\"KZ\":3447.2,\"BY\":20.96}",
+      "pricesJson": "{\"RU\":620.0,\"US\":14.12,\"EU\":12.22,\"UK\":10.04,\"KZ\":3588.0,\"BY\":17.82}",
       "nameEn": "Forest honey",
       "nameEs": "Miel de bosque",
       "nameDe": "Waldhonig",
       "nameFr": "Miel de forêt",
       "prices": {
         "RU": 620.0,
-        "US": 12.28,
-        "EU": 11.28,
-        "UK": 9.8,
-        "KZ": 3447.2,
-        "BY": 20.96
+        "US": 14.12,
+        "EU": 12.22,
+        "UK": 10.04,
+        "KZ": 3588.0,
+        "BY": 17.82
       }
     },
     {
@@ -49436,18 +49436,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.9,\"KZ\":3182.0,\"BY\":15.8}",
       "nameEn": "Clover honey",
       "nameEs": "Miel de trébol",
       "nameDe": "Kleehonig",
       "nameFr": "Miel de trèfle",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.9,
+        "KZ": 3182.0,
+        "BY": 15.8
       }
     },
     {
@@ -49489,18 +49489,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":380.0,\"US\":7.52,\"EU\":6.92,\"UK\":6.0,\"KZ\":2112.8,\"BY\":12.84}",
+      "pricesJson": "{\"RU\":380.0,\"US\":8.65,\"EU\":7.49,\"UK\":6.15,\"KZ\":2199.0,\"BY\":10.91}",
       "nameEn": "Halva",
       "nameEs": "Halva",
       "nameDe": "Halva",
       "nameFr": "Halva",
       "prices": {
         "RU": 380.0,
-        "US": 7.52,
-        "EU": 6.92,
-        "UK": 6.0,
-        "KZ": 2112.8,
-        "BY": 12.84
+        "US": 8.65,
+        "EU": 7.49,
+        "UK": 6.15,
+        "KZ": 2199.0,
+        "BY": 10.91
       }
     },
     {
@@ -49542,18 +49542,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":360.0,\"US\":7.13,\"EU\":6.55,\"UK\":5.69,\"KZ\":2001.6,\"BY\":12.17}",
+      "pricesJson": "{\"RU\":360.0,\"US\":8.2,\"EU\":7.1,\"UK\":5.83,\"KZ\":2083.0,\"BY\":10.34}",
       "nameEn": "Sunflower halva",
       "nameEs": "Halva de girasol",
       "nameDe": "Sonnenblumen-Halva",
       "nameFr": "Halva de tournesol",
       "prices": {
         "RU": 360.0,
-        "US": 7.13,
-        "EU": 6.55,
-        "UK": 5.69,
-        "KZ": 2001.6,
-        "BY": 12.17
+        "US": 8.2,
+        "EU": 7.1,
+        "UK": 5.83,
+        "KZ": 2083.0,
+        "BY": 10.34
       }
     },
     {
@@ -49595,18 +49595,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.29,\"KZ\":2604.0,\"BY\":12.93}",
       "nameEn": "Tahini halva",
       "nameEs": "Tahini halva",
       "nameDe": "Tahini-Halva",
       "nameFr": "Tahini halva",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.29,
+        "KZ": 2604.0,
+        "BY": 12.93
       }
     },
     {
@@ -49648,18 +49648,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":430.0,\"US\":8.51,\"EU\":7.83,\"UK\":6.79,\"KZ\":2390.8,\"BY\":14.53}",
+      "pricesJson": "{\"RU\":430.0,\"US\":9.79,\"EU\":8.48,\"UK\":6.96,\"KZ\":2488.0,\"BY\":12.35}",
       "nameEn": "Kozinaki",
       "nameEs": "Kozinaki",
       "nameDe": "Kozinaki",
       "nameFr": "Kozinaki",
       "prices": {
         "RU": 430.0,
-        "US": 8.51,
-        "EU": 7.83,
-        "UK": 6.79,
-        "KZ": 2390.8,
-        "BY": 14.53
+        "US": 9.79,
+        "EU": 8.48,
+        "UK": 6.96,
+        "KZ": 2488.0,
+        "BY": 12.35
       }
     },
     {
@@ -49701,25 +49701,25 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.29,\"KZ\":2604.0,\"BY\":12.93}",
       "nameEn": "Sesame kozinaki",
       "nameEs": "Kozinaki de sésamo",
       "nameDe": "Sesam-Kozinaki",
       "nameFr": "Kozinaki au sésame",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.29,
+        "KZ": 2604.0,
+        "BY": 12.93
       }
     },
     {
       "id": "konfety_shokoladnye",
       "name": "Конфеты шоколадные",
       "category": "Бакалея",
-      "avgPricePerKg": 600.0,
+      "avgPricePerKg": 510.0,
       "calories": 500.0,
       "protein": 4.0,
       "fat": 25.0,
@@ -49754,18 +49754,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":510.0,\"US\":12.61,\"EU\":10.05,\"UK\":8.26,\"KZ\":2951.0,\"BY\":17.24}",
       "nameEn": "Chocolate candies",
       "nameEs": "Dulces de chocolate",
       "nameDe": "Pralinen",
       "nameFr": "Bonbons au chocolat",
       "prices": {
-        "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "RU": 510.0,
+        "US": 12.61,
+        "EU": 10.05,
+        "UK": 8.26,
+        "KZ": 2951.0,
+        "BY": 17.24
       }
     },
     {
@@ -49807,18 +49807,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2025.0,\"BY\":10.06}",
       "nameEn": "Caramel candies",
       "nameEs": "Caramelos de caramelo",
       "nameDe": "Karamellbonbons",
       "nameFr": "Bonbons au caramel",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2025.0,
+        "BY": 10.06
       }
     },
     {
@@ -49860,18 +49860,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":5.91,\"UK\":4.86,\"KZ\":1736.0,\"BY\":8.62}",
       "nameEn": "Sugar cookies",
       "nameEs": "Galletas de azucar",
       "nameDe": "Zuckerkekse",
       "nameFr": "Biscuits au sucre",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 5.91,
+        "UK": 4.86,
+        "KZ": 1736.0,
+        "BY": 8.62
       }
     },
     {
@@ -49913,18 +49913,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":400.0,\"US\":7.92,\"EU\":7.28,\"UK\":6.32,\"KZ\":2224.0,\"BY\":13.52}",
+      "pricesJson": "{\"RU\":400.0,\"US\":9.11,\"EU\":7.89,\"UK\":6.48,\"KZ\":2315.0,\"BY\":11.49}",
       "nameEn": "Butter cookies",
       "nameEs": "Galletas de mantequilla",
       "nameDe": "Butterkekse",
       "nameFr": "Biscuits au beurre",
       "prices": {
         "RU": 400.0,
-        "US": 7.92,
-        "EU": 7.28,
-        "UK": 6.32,
-        "KZ": 2224.0,
-        "BY": 13.52
+        "US": 9.11,
+        "EU": 7.89,
+        "UK": 6.48,
+        "KZ": 2315.0,
+        "BY": 11.49
       }
     },
     {
@@ -49966,18 +49966,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":420.0,\"US\":8.32,\"EU\":7.64,\"UK\":6.64,\"KZ\":2335.2,\"BY\":14.2}",
+      "pricesJson": "{\"RU\":420.0,\"US\":9.57,\"EU\":8.28,\"UK\":6.8,\"KZ\":2430.0,\"BY\":12.07}",
       "nameEn": "Waffles",
       "nameEs": "Gofres",
       "nameDe": "Waffeln",
       "nameFr": "Gaufres",
       "prices": {
         "RU": 420.0,
-        "US": 8.32,
-        "EU": 7.64,
-        "UK": 6.64,
-        "KZ": 2335.2,
-        "BY": 14.2
+        "US": 9.57,
+        "EU": 8.28,
+        "UK": 6.8,
+        "KZ": 2430.0,
+        "BY": 12.07
       }
     },
     {
@@ -50019,18 +50019,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":320.0,\"US\":6.34,\"EU\":5.82,\"UK\":5.06,\"KZ\":1779.2,\"BY\":10.82}",
+      "pricesJson": "{\"RU\":320.0,\"US\":7.29,\"EU\":6.31,\"UK\":5.18,\"KZ\":1852.0,\"BY\":9.2}",
       "nameEn": "Gingerbread",
       "nameEs": "Pan de jengibre",
       "nameDe": "Lebkuchen",
       "nameFr": "Pain d'épice",
       "prices": {
         "RU": 320.0,
-        "US": 6.34,
-        "EU": 5.82,
-        "UK": 5.06,
-        "KZ": 1779.2,
-        "BY": 10.82
+        "US": 7.29,
+        "EU": 6.31,
+        "UK": 5.18,
+        "KZ": 1852.0,
+        "BY": 9.2
       }
     },
     {
@@ -50072,25 +50072,25 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2025.0,\"BY\":10.06}",
       "nameEn": "Cracker",
       "nameEs": "Galleta",
       "nameDe": "Cracker",
       "nameFr": "Craquelin",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2025.0,
+        "BY": 10.06
       }
     },
     {
       "id": "hlebcy_pshenichnye",
       "name": "Хлебцы пшеничные",
       "category": "Бакалея",
-      "avgPricePerKg": 300.0,
+      "avgPricePerKg": 255.0,
       "calories": 350.0,
       "protein": 10.0,
       "fat": 2.0,
@@ -50125,18 +50125,18 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":255.0,\"US\":6.3,\"EU\":5.03,\"UK\":4.13,\"KZ\":1476.0,\"BY\":8.62}",
       "nameEn": "Wheat bread",
       "nameEs": "Pan de trigo",
       "nameDe": "Weizenbrot",
       "nameFr": "Pain de blé",
       "prices": {
-        "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "RU": 255.0,
+        "US": 6.3,
+        "EU": 5.03,
+        "UK": 4.13,
+        "KZ": 1476.0,
+        "BY": 8.62
       }
     },
     {
@@ -50178,25 +50178,25 @@
       "zincMg": 0.5,
       "iodineMcg": 0.0,
       "seleniumMcg": 2.0,
-      "pricesJson": "{\"RU\":320.0,\"US\":6.34,\"EU\":5.82,\"UK\":5.06,\"KZ\":1779.2,\"BY\":10.82}",
+      "pricesJson": "{\"RU\":320.0,\"US\":7.29,\"EU\":6.31,\"UK\":5.18,\"KZ\":1852.0,\"BY\":9.2}",
       "nameEn": "Whole grain bread",
       "nameEs": "Pan integral",
       "nameDe": "Vollkornbrot",
       "nameFr": "Pain aux grains entiers",
       "prices": {
         "RU": 320.0,
-        "US": 6.34,
-        "EU": 5.82,
-        "UK": 5.06,
-        "KZ": 1779.2,
-        "BY": 10.82
+        "US": 7.29,
+        "EU": 6.31,
+        "UK": 5.18,
+        "KZ": 1852.0,
+        "BY": 9.2
       }
     },
     {
       "id": "hleb_pshenichnyy",
       "name": "Хлеб пшеничный",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 80.0,
+      "avgPricePerKg": 92.0,
       "calories": 250.0,
       "protein": 8.0,
       "fat": 1.0,
@@ -50231,25 +50231,25 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":80.0,\"US\":1.58,\"EU\":1.46,\"UK\":1.26,\"KZ\":444.8,\"BY\":2.7}",
+      "pricesJson": "{\"RU\":92.0,\"US\":1.82,\"EU\":1.68,\"UK\":1.45,\"KZ\":512.0,\"BY\":3.1}",
       "nameEn": "Wheat bread",
       "nameEs": "Pan de trigo",
       "nameDe": "Weizenbrot",
       "nameFr": "Pain de blé",
       "prices": {
-        "RU": 80.0,
-        "US": 1.58,
-        "EU": 1.46,
-        "UK": 1.26,
-        "KZ": 444.8,
-        "BY": 2.7
+        "RU": 92.0,
+        "US": 1.82,
+        "EU": 1.68,
+        "UK": 1.45,
+        "KZ": 512.0,
+        "BY": 3.1
       }
     },
     {
       "id": "hleb_pshenichnyy_iz_muki_v_s",
       "name": "Хлеб пшеничный из муки в/с",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 75.0,
+      "avgPricePerKg": 86.25,
       "calories": 240.0,
       "protein": 7.5,
       "fat": 1.0,
@@ -50284,25 +50284,25 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":75.0,\"US\":1.49,\"EU\":1.36,\"UK\":1.19,\"KZ\":417.0,\"BY\":2.53}",
+      "pricesJson": "{\"RU\":86.25,\"US\":1.71,\"EU\":1.56,\"UK\":1.37,\"KZ\":480.0,\"BY\":2.91}",
       "nameEn": "Wheat bread made from premium flour",
       "nameEs": "Pan de trigo elaborado con harina premium",
       "nameDe": "Weizenbrot aus Premiummehl",
       "nameFr": "Pain de blé à base de farine de première qualité",
       "prices": {
-        "RU": 75.0,
-        "US": 1.49,
-        "EU": 1.36,
-        "UK": 1.19,
-        "KZ": 417.0,
-        "BY": 2.53
+        "RU": 86.25,
+        "US": 1.71,
+        "EU": 1.56,
+        "UK": 1.37,
+        "KZ": 480.0,
+        "BY": 2.91
       }
     },
     {
       "id": "hleb_pshenichnyy_iz_muki_1_sorta",
       "name": "Хлеб пшеничный из муки 1 сорта",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 80.0,
+      "avgPricePerKg": 92.0,
       "calories": 250.0,
       "protein": 8.0,
       "fat": 1.2,
@@ -50337,25 +50337,25 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":80.0,\"US\":1.58,\"EU\":1.46,\"UK\":1.26,\"KZ\":444.8,\"BY\":2.7}",
+      "pricesJson": "{\"RU\":92.0,\"US\":1.82,\"EU\":1.68,\"UK\":1.45,\"KZ\":512.0,\"BY\":3.1}",
       "nameEn": "Wheat bread made from 1st grade flour",
       "nameEs": "Pan de trigo elaborado con harina de 1ª calidad.",
       "nameDe": "Weizenbrot aus Mehl der 1. Klasse",
       "nameFr": "Pain de blé à base de farine de 1ère qualité",
       "prices": {
-        "RU": 80.0,
-        "US": 1.58,
-        "EU": 1.46,
-        "UK": 1.26,
-        "KZ": 444.8,
-        "BY": 2.7
+        "RU": 92.0,
+        "US": 1.82,
+        "EU": 1.68,
+        "UK": 1.45,
+        "KZ": 512.0,
+        "BY": 3.1
       }
     },
     {
       "id": "hleb_rzhano_pshenichnyy",
       "name": "Хлеб ржано-пшеничный",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 85.0,
+      "avgPricePerKg": 97.75,
       "calories": 230.0,
       "protein": 7.0,
       "fat": 1.0,
@@ -50390,18 +50390,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":85.0,\"US\":1.68,\"EU\":1.55,\"UK\":1.34,\"KZ\":472.6,\"BY\":2.87}",
+      "pricesJson": "{\"RU\":97.75,\"US\":1.93,\"EU\":1.78,\"UK\":1.54,\"KZ\":543.0,\"BY\":3.3}",
       "nameEn": "Rye-wheat bread",
       "nameEs": "Pan de centeno y trigo",
       "nameDe": "Roggen-Weizenbrot",
       "nameFr": "Pain de seigle",
       "prices": {
-        "RU": 85.0,
-        "US": 1.68,
-        "EU": 1.55,
-        "UK": 1.34,
-        "KZ": 472.6,
-        "BY": 2.87
+        "RU": 97.75,
+        "US": 1.93,
+        "EU": 1.78,
+        "UK": 1.54,
+        "KZ": 543.0,
+        "BY": 3.3
       }
     },
     {
@@ -50443,18 +50443,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":110.0,\"US\":2.18,\"EU\":2.0,\"UK\":1.74,\"KZ\":611.6,\"BY\":3.72}",
+      "pricesJson": "{\"RU\":110.0,\"US\":2.51,\"EU\":2.3,\"UK\":2.0,\"KZ\":578.0,\"BY\":3.96}",
       "nameEn": "Bran bread",
       "nameEs": "Pan de salvado",
       "nameDe": "Kleiebrot",
       "nameFr": "Pain au son",
       "prices": {
         "RU": 110.0,
-        "US": 2.18,
-        "EU": 2.0,
-        "UK": 1.74,
-        "KZ": 611.6,
-        "BY": 3.72
+        "US": 2.51,
+        "EU": 2.3,
+        "UK": 2.0,
+        "KZ": 578.0,
+        "BY": 3.96
       }
     },
     {
@@ -50496,18 +50496,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":160.0,\"US\":3.17,\"EU\":2.91,\"UK\":2.53,\"KZ\":889.6,\"BY\":5.41}",
+      "pricesJson": "{\"RU\":160.0,\"US\":3.65,\"EU\":2.89,\"UK\":2.75,\"KZ\":756.0,\"BY\":4.6}",
       "nameEn": "Bread without yeast",
       "nameEs": "Pan sin levadura",
       "nameDe": "Brot ohne Hefe",
       "nameFr": "Pain sans levure",
       "prices": {
         "RU": 160.0,
-        "US": 3.17,
-        "EU": 2.91,
-        "UK": 2.53,
-        "KZ": 889.6,
-        "BY": 5.41
+        "US": 3.65,
+        "EU": 2.89,
+        "UK": 2.75,
+        "KZ": 756.0,
+        "BY": 4.6
       }
     },
     {
@@ -50549,18 +50549,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":110.0,\"US\":2.18,\"EU\":2.0,\"UK\":1.74,\"KZ\":611.6,\"BY\":3.72}",
+      "pricesJson": "{\"RU\":110.0,\"US\":2.51,\"EU\":2.17,\"UK\":1.78,\"KZ\":636.0,\"BY\":3.16}",
       "nameEn": "Lavash thin",
       "nameEs": "Pan de pita fino",
       "nameDe": "Lavash dünn",
       "nameFr": "Lavash mince",
       "prices": {
         "RU": 110.0,
-        "US": 2.18,
-        "EU": 2.0,
-        "UK": 1.74,
-        "KZ": 611.6,
-        "BY": 3.72
+        "US": 2.51,
+        "EU": 2.17,
+        "UK": 1.78,
+        "KZ": 636.0,
+        "BY": 3.16
       }
     },
     {
@@ -50602,18 +50602,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":85.0,\"US\":1.68,\"EU\":1.55,\"UK\":1.34,\"KZ\":472.6,\"BY\":2.87}",
+      "pricesJson": "{\"RU\":85.0,\"US\":1.93,\"EU\":1.68,\"UK\":1.38,\"KZ\":492.0,\"BY\":2.44}",
       "nameEn": "Sliced ​​loaf",
       "nameEs": "Pan rebanado",
       "nameDe": "In Scheiben geschnittenes Brot",
       "nameFr": "Pain tranché",
       "prices": {
         "RU": 85.0,
-        "US": 1.68,
-        "EU": 1.55,
-        "UK": 1.34,
-        "KZ": 472.6,
-        "BY": 2.87
+        "US": 1.93,
+        "EU": 1.68,
+        "UK": 1.38,
+        "KZ": 492.0,
+        "BY": 2.44
       }
     },
     {
@@ -50655,18 +50655,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":100.0,\"US\":2.28,\"EU\":1.97,\"UK\":1.62,\"KZ\":579.0,\"BY\":2.87}",
       "nameEn": "Bran loaf",
       "nameEs": "Pan de salvado",
       "nameDe": "Kleiebrot",
       "nameFr": "Pain au son",
       "prices": {
         "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "US": 2.28,
+        "EU": 1.97,
+        "UK": 1.62,
+        "KZ": 579.0,
+        "BY": 2.87
       }
     },
     {
@@ -50708,18 +50708,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.91,\"KZ\":1042.0,\"BY\":5.17}",
       "nameEn": "Wheat crackers",
       "nameEs": "Galletas de trigo",
       "nameDe": "Weizencracker",
       "nameFr": "Craquelins de blé",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1042.0,
+        "BY": 5.17
       }
     },
     {
@@ -50761,18 +50761,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":190.0,\"US\":3.76,\"EU\":3.46,\"UK\":3.0,\"KZ\":1056.4,\"BY\":6.42}",
+      "pricesJson": "{\"RU\":190.0,\"US\":4.32,\"EU\":3.75,\"UK\":3.08,\"KZ\":1099.0,\"BY\":5.46}",
       "nameEn": "Rye crackers",
       "nameEs": "Galletas de centeno",
       "nameDe": "Roggencracker",
       "nameFr": "Craquelins de seigle",
       "prices": {
         "RU": 190.0,
-        "US": 3.76,
-        "EU": 3.46,
-        "UK": 3.0,
-        "KZ": 1056.4,
-        "BY": 6.42
+        "US": 4.32,
+        "EU": 3.75,
+        "UK": 3.08,
+        "KZ": 1099.0,
+        "BY": 5.46
       }
     },
     {
@@ -50814,25 +50814,25 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.2,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.34,\"UK\":3.56,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Vanilla crackers",
       "nameEs": "Galletas de vainilla",
       "nameDe": "Vanillecracker",
       "nameFr": "Crackers à la vanille",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.2,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.34,
+        "UK": 3.56,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
       "id": "muka_pshenichnaya_v_s",
       "name": "Мука пшеничная в/с",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 70.0,
+      "avgPricePerKg": 59.5,
       "calories": 334.0,
       "protein": 10.3,
       "fat": 1.1,
@@ -50867,25 +50867,25 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":70.0,\"US\":1.39,\"EU\":1.27,\"UK\":1.11,\"KZ\":389.2,\"BY\":2.37}",
+      "pricesJson": "{\"RU\":59.5,\"US\":1.47,\"EU\":1.17,\"UK\":0.96,\"KZ\":344.0,\"BY\":2.01}",
       "nameEn": "Premium wheat flour",
       "nameEs": "Harina de trigo premium",
       "nameDe": "Premium-Weizenmehl",
       "nameFr": "Farine de blé de première qualité",
       "prices": {
-        "RU": 70.0,
-        "US": 1.39,
-        "EU": 1.27,
-        "UK": 1.11,
-        "KZ": 389.2,
-        "BY": 2.37
+        "RU": 59.5,
+        "US": 1.47,
+        "EU": 1.17,
+        "UK": 0.96,
+        "KZ": 344.0,
+        "BY": 2.01
       }
     },
     {
       "id": "muka_pshenichnaya_1_sort",
       "name": "Мука пшеничная 1 сорт",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 65.0,
+      "avgPricePerKg": 57.82,
       "calories": 335.0,
       "protein": 10.6,
       "fat": 1.3,
@@ -50920,25 +50920,25 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":65.0,\"US\":1.29,\"EU\":1.18,\"UK\":1.03,\"KZ\":361.4,\"BY\":2.2}",
+      "pricesJson": "{\"RU\":57.82,\"US\":1.43,\"EU\":1.14,\"UK\":0.94,\"KZ\":335.0,\"BY\":1.87}",
       "nameEn": "Wheat flour 1st grade",
       "nameEs": "Harina de trigo 1er grado",
       "nameDe": "Weizenmehl 1. Klasse",
       "nameFr": "Farine de blé 1ère qualité",
       "prices": {
-        "RU": 65.0,
-        "US": 1.29,
-        "EU": 1.18,
-        "UK": 1.03,
-        "KZ": 361.4,
-        "BY": 2.2
+        "RU": 57.82,
+        "US": 1.43,
+        "EU": 1.14,
+        "UK": 0.94,
+        "KZ": 335.0,
+        "BY": 1.87
       }
     },
     {
       "id": "muka_pshenichnaya_2_sort",
       "name": "Мука пшеничная 2 сорт",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 60.0,
+      "avgPricePerKg": 57.82,
       "calories": 330.0,
       "protein": 11.0,
       "fat": 1.5,
@@ -50973,25 +50973,25 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":60.0,\"US\":1.19,\"EU\":1.09,\"UK\":0.95,\"KZ\":333.6,\"BY\":2.03}",
+      "pricesJson": "{\"RU\":57.82,\"US\":1.37,\"EU\":1.14,\"UK\":0.94,\"KZ\":335.0,\"BY\":1.73}",
       "nameEn": "Wheat flour 2nd grade",
       "nameEs": "Harina de trigo 2do grado",
       "nameDe": "Weizenmehl 2. Klasse",
       "nameFr": "Farine de blé 2e année",
       "prices": {
-        "RU": 60.0,
-        "US": 1.19,
-        "EU": 1.09,
-        "UK": 0.95,
-        "KZ": 333.6,
-        "BY": 2.03
+        "RU": 57.82,
+        "US": 1.37,
+        "EU": 1.14,
+        "UK": 0.94,
+        "KZ": 335.0,
+        "BY": 1.73
       }
     },
     {
       "id": "muka_pshenichnaya_celnozernovaya",
       "name": "Мука пшеничная цельнозерновая",
       "category": "Хлеб и выпечка",
-      "avgPricePerKg": 120.0,
+      "avgPricePerKg": 102.0,
       "calories": 320.0,
       "protein": 12.0,
       "fat": 2.0,
@@ -51026,18 +51026,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":120.0,\"US\":2.38,\"EU\":2.18,\"UK\":1.9,\"KZ\":667.2,\"BY\":4.06}",
+      "pricesJson": "{\"RU\":102.0,\"US\":2.52,\"EU\":2.01,\"UK\":1.65,\"KZ\":590.0,\"BY\":3.45}",
       "nameEn": "Whole grain wheat flour",
       "nameEs": "Harina de trigo integral",
       "nameDe": "Vollkornweizenmehl",
       "nameFr": "Farine de blé entier",
       "prices": {
-        "RU": 120.0,
-        "US": 2.38,
-        "EU": 2.18,
-        "UK": 1.9,
-        "KZ": 667.2,
-        "BY": 4.06
+        "RU": 102.0,
+        "US": 2.52,
+        "EU": 2.01,
+        "UK": 1.65,
+        "KZ": 590.0,
+        "BY": 3.45
       }
     },
     {
@@ -51079,18 +51079,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":95.0,\"US\":1.88,\"EU\":1.73,\"UK\":1.5,\"KZ\":528.2,\"BY\":3.21}",
+      "pricesJson": "{\"RU\":95.0,\"US\":2.16,\"EU\":1.87,\"UK\":1.54,\"KZ\":550.0,\"BY\":2.73}",
       "nameEn": "Whole grain rye flour",
       "nameEs": "Harina integral de centeno",
       "nameDe": "Vollkorn-Roggenmehl",
       "nameFr": "Farine de seigle à grains entiers",
       "prices": {
         "RU": 95.0,
-        "US": 1.88,
-        "EU": 1.73,
-        "UK": 1.5,
-        "KZ": 528.2,
-        "BY": 3.21
+        "US": 2.16,
+        "EU": 1.87,
+        "UK": 1.54,
+        "KZ": 550.0,
+        "BY": 2.73
       }
     },
     {
@@ -51132,18 +51132,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.91,\"KZ\":1042.0,\"BY\":5.17}",
       "nameEn": "Spelled flour",
       "nameEs": "Harina de espelta",
       "nameDe": "Dinkelmehl",
       "nameFr": "Farine d'épeautre",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1042.0,
+        "BY": 5.17
       }
     },
     {
@@ -51185,18 +51185,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":90.0,\"US\":1.78,\"EU\":1.64,\"UK\":1.42,\"KZ\":500.4,\"BY\":3.04}",
+      "pricesJson": "{\"RU\":90.0,\"US\":2.05,\"EU\":1.77,\"UK\":1.46,\"KZ\":521.0,\"BY\":2.58}",
       "nameEn": "Barley flour",
       "nameEs": "Harina de cebada",
       "nameDe": "Gerstenmehl",
       "nameFr": "Farine d'orge",
       "prices": {
         "RU": 90.0,
-        "US": 1.78,
-        "EU": 1.64,
-        "UK": 1.42,
-        "KZ": 500.4,
-        "BY": 3.04
+        "US": 2.05,
+        "EU": 1.77,
+        "UK": 1.46,
+        "KZ": 521.0,
+        "BY": 2.58
       }
     },
     {
@@ -51238,18 +51238,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.91,\"KZ\":1042.0,\"BY\":5.17}",
       "nameEn": "Soy flour",
       "nameEs": "Harina de soja",
       "nameDe": "Sojamehl",
       "nameFr": "Farine de soja",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1042.0,
+        "BY": 5.17
       }
     },
     {
@@ -51291,18 +51291,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.1,\"KZ\":2893.0,\"BY\":14.36}",
       "nameEn": "Hemp flour",
       "nameEs": "Harina de cáñamo",
       "nameDe": "Hanfmehl",
       "nameFr": "Farine de chanvre",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.1,
+        "KZ": 2893.0,
+        "BY": 14.36
       }
     },
     {
@@ -51344,18 +51344,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.43,\"KZ\":6944.0,\"BY\":34.48}",
       "nameEn": "Cedar flour",
       "nameEs": "Harina de cedro",
       "nameDe": "Zedernmehl",
       "nameFr": "Farine de cèdre",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.43,
+        "KZ": 6944.0,
+        "BY": 34.48
       }
     },
     {
@@ -51397,18 +51397,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.52,\"KZ\":3761.0,\"BY\":18.67}",
       "nameEn": "Pumpkin flour",
       "nameEs": "Harina de calabaza",
       "nameDe": "Kürbismehl",
       "nameFr": "Farine de citrouille",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.52,
+        "KZ": 3761.0,
+        "BY": 18.67
       }
     },
     {
@@ -51450,18 +51450,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.53,\"KZ\":1620.0,\"BY\":8.04}",
       "nameEn": "Flaxseed flour",
       "nameEs": "Harina de linaza",
       "nameDe": "Leinsamenmehl",
       "nameFr": "Farine de graines de lin",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.53,
+        "KZ": 1620.0,
+        "BY": 8.04
       }
     },
     {
@@ -51503,18 +51503,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":100.0,\"US\":2.28,\"EU\":1.97,\"UK\":1.62,\"KZ\":579.0,\"BY\":2.87}",
       "nameEn": "Fine corn flour",
       "nameEs": "Harina de maíz fina",
       "nameDe": "Feines Maismehl",
       "nameFr": "Farine de maïs fine",
       "prices": {
         "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "US": 2.28,
+        "EU": 1.97,
+        "UK": 1.62,
+        "KZ": 579.0,
+        "BY": 2.87
       }
     },
     {
@@ -51556,18 +51556,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":70.0,\"US\":1.39,\"EU\":1.27,\"UK\":1.11,\"KZ\":389.2,\"BY\":2.37}",
+      "pricesJson": "{\"RU\":70.0,\"US\":1.6,\"EU\":1.38,\"UK\":1.13,\"KZ\":405.0,\"BY\":2.01}",
       "nameEn": "Semolina",
       "nameEs": "Sémola",
       "nameDe": "Grieß",
       "nameFr": "Semoule",
       "prices": {
         "RU": 70.0,
-        "US": 1.39,
-        "EU": 1.27,
-        "UK": 1.11,
-        "KZ": 389.2,
-        "BY": 2.37
+        "US": 1.6,
+        "EU": 1.38,
+        "UK": 1.13,
+        "KZ": 405.0,
+        "BY": 2.01
       }
     },
     {
@@ -51609,18 +51609,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":80.0,\"US\":1.58,\"EU\":1.46,\"UK\":1.26,\"KZ\":444.8,\"BY\":2.7}",
+      "pricesJson": "{\"RU\":80.0,\"US\":1.82,\"EU\":1.58,\"UK\":1.3,\"KZ\":463.0,\"BY\":2.29}",
       "nameEn": "Wheat groats Artek",
       "nameEs": "Granos de trigo Artek",
       "nameDe": "Weizengrütze Artek",
       "nameFr": "Gruaux de blé Artek",
       "prices": {
         "RU": 80.0,
-        "US": 1.58,
-        "EU": 1.46,
-        "UK": 1.26,
-        "KZ": 444.8,
-        "BY": 2.7
+        "US": 1.82,
+        "EU": 1.58,
+        "UK": 1.3,
+        "KZ": 463.0,
+        "BY": 2.29
       }
     },
     {
@@ -51662,18 +51662,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":85.0,\"US\":1.68,\"EU\":1.55,\"UK\":1.34,\"KZ\":472.6,\"BY\":2.87}",
+      "pricesJson": "{\"RU\":85.0,\"US\":1.93,\"EU\":1.68,\"UK\":1.38,\"KZ\":492.0,\"BY\":2.44}",
       "nameEn": "Barley groats",
       "nameEs": "Granos de cebada",
       "nameDe": "Gerstengrütze",
       "nameFr": "Gruaux d'orge",
       "prices": {
         "RU": 85.0,
-        "US": 1.68,
-        "EU": 1.55,
-        "UK": 1.34,
-        "KZ": 472.6,
-        "BY": 2.87
+        "US": 1.93,
+        "EU": 1.68,
+        "UK": 1.38,
+        "KZ": 492.0,
+        "BY": 2.44
       }
     },
     {
@@ -51715,18 +51715,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":80.0,\"US\":1.58,\"EU\":1.46,\"UK\":1.26,\"KZ\":444.8,\"BY\":2.7}",
+      "pricesJson": "{\"RU\":80.0,\"US\":1.82,\"EU\":1.58,\"UK\":1.3,\"KZ\":463.0,\"BY\":2.29}",
       "nameEn": "Pearl barley",
       "nameEs": "Cebada perlada",
       "nameDe": "Graupen",
       "nameFr": "Orge perlée",
       "prices": {
         "RU": 80.0,
-        "US": 1.58,
-        "EU": 1.46,
-        "UK": 1.26,
-        "KZ": 444.8,
-        "BY": 2.7
+        "US": 1.82,
+        "EU": 1.58,
+        "UK": 1.3,
+        "KZ": 463.0,
+        "BY": 2.29
       }
     },
     {
@@ -51768,18 +51768,18 @@
       "zincMg": 0.9,
       "iodineMcg": 5.0,
       "seleniumMcg": 10.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":100.0,\"US\":2.28,\"EU\":1.97,\"UK\":1.62,\"KZ\":579.0,\"BY\":2.87}",
       "nameEn": "Oatmeal",
       "nameEs": "Avena",
       "nameDe": "Haferflocken",
       "nameFr": "Gruau",
       "prices": {
         "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "US": 2.28,
+        "EU": 1.97,
+        "UK": 1.62,
+        "KZ": 579.0,
+        "BY": 2.87
       }
     },
     {
@@ -51821,18 +51821,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":10.06,\"UK\":10.52,\"KZ\":3761.0,\"BY\":18.67}",
       "nameEn": "Turkey ham",
       "nameEs": "Jamón de pavo",
       "nameDe": "Putenschinken",
       "nameFr": "Jambon de dinde",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 10.06,
+        "UK": 10.52,
+        "KZ": 3761.0,
+        "BY": 18.67
       }
     },
     {
@@ -51874,18 +51874,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.9,\"KZ\":3182.0,\"BY\":15.8}",
       "nameEn": "Chicken ham",
       "nameEs": "Jamón de pollo",
       "nameDe": "Hühnerschinken",
       "nameFr": "Jambon de poulet",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.9,
+        "KZ": 3182.0,
+        "BY": 15.8
       }
     },
     {
@@ -51927,18 +51927,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":520.0,\"US\":10.3,\"EU\":9.46,\"UK\":8.22,\"KZ\":2891.2,\"BY\":17.58}",
+      "pricesJson": "{\"RU\":520.0,\"US\":11.85,\"EU\":10.25,\"UK\":8.42,\"KZ\":3009.0,\"BY\":14.94}",
       "nameEn": "Pork ham",
       "nameEs": "Jamón de cerdo",
       "nameDe": "Schweineschinken",
       "nameFr": "Jambon de porc",
       "prices": {
         "RU": 520.0,
-        "US": 10.3,
-        "EU": 9.46,
-        "UK": 8.22,
-        "KZ": 2891.2,
-        "BY": 17.58
+        "US": 11.85,
+        "EU": 10.25,
+        "UK": 8.42,
+        "KZ": 3009.0,
+        "BY": 14.94
       }
     },
     {
@@ -51980,18 +51980,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.33,\"KZ\":4050.0,\"BY\":20.11}",
       "nameEn": "Buzhenina",
       "nameEs": "Buzhenina",
       "nameDe": "Buzhenina",
       "nameFr": "Boujenine",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.33,
+        "KZ": 4050.0,
+        "BY": 20.11
       }
     },
     {
@@ -52033,18 +52033,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":750.0,\"US\":17.08,\"EU\":14.79,\"UK\":12.14,\"KZ\":4340.0,\"BY\":21.55}",
       "nameEn": "Carbonade",
       "nameEs": "Carbonada",
       "nameDe": "Karbonade",
       "nameFr": "Carbonade",
       "prices": {
         "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "US": 17.08,
+        "EU": 14.79,
+        "UK": 12.14,
+        "KZ": 4340.0,
+        "BY": 21.55
       }
     },
     {
@@ -52086,25 +52086,25 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.81,\"KZ\":6365.0,\"BY\":31.6}",
       "nameEn": "Basturma",
       "nameEs": "Basturma",
       "nameDe": "Basturma",
       "nameFr": "Basturma",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.81,
+        "KZ": 6365.0,
+        "BY": 31.6
       }
     },
     {
       "id": "pastroma",
       "name": "Пастрома",
       "category": "Мясо и птица",
-      "avgPricePerKg": 950.0,
+      "avgPricePerKg": 807.5,
       "calories": 180.0,
       "protein": 28.0,
       "fat": 7.0,
@@ -52139,18 +52139,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":950.0,\"US\":18.81,\"EU\":17.29,\"UK\":15.01,\"KZ\":5282.0,\"BY\":32.11}",
+      "pricesJson": "{\"RU\":807.5,\"US\":19.96,\"EU\":15.92,\"UK\":13.07,\"KZ\":4672.0,\"BY\":27.29}",
       "nameEn": "Pastrami",
       "nameEs": "Pastrami",
       "nameDe": "Pastrami",
       "nameFr": "Pastrami",
       "prices": {
-        "RU": 950.0,
-        "US": 18.81,
-        "EU": 17.29,
-        "UK": 15.01,
-        "KZ": 5282.0,
-        "BY": 32.11
+        "RU": 807.5,
+        "US": 19.96,
+        "EU": 15.92,
+        "UK": 13.07,
+        "KZ": 4672.0,
+        "BY": 27.29
       }
     },
     {
@@ -52192,18 +52192,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.29,\"KZ\":2604.0,\"BY\":12.93}",
       "nameEn": "Milk sausages",
       "nameEs": "Salchichas de leche",
       "nameDe": "Milchwürste",
       "nameFr": "Saucisses au lait",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.29,
+        "KZ": 2604.0,
+        "BY": 12.93
       }
     },
     {
@@ -52245,18 +52245,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":480.0,\"US\":9.5,\"EU\":8.74,\"UK\":7.58,\"KZ\":2668.8,\"BY\":16.22}",
+      "pricesJson": "{\"RU\":480.0,\"US\":10.92,\"EU\":10.05,\"UK\":7.79,\"KZ\":2777.0,\"BY\":13.79}",
       "nameEn": "Beef sausages",
       "nameEs": "Salchichas de ternera",
       "nameDe": "Rinderwürste",
       "nameFr": "Saucisses de boeuf",
       "prices": {
         "RU": 480.0,
-        "US": 9.5,
-        "EU": 8.74,
-        "UK": 7.58,
-        "KZ": 2668.8,
-        "BY": 16.22
+        "US": 10.92,
+        "EU": 10.05,
+        "UK": 7.79,
+        "KZ": 2777.0,
+        "BY": 13.79
       }
     },
     {
@@ -52298,18 +52298,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":430.0,\"US\":8.51,\"EU\":7.83,\"UK\":6.79,\"KZ\":2390.8,\"BY\":14.53}",
+      "pricesJson": "{\"RU\":430.0,\"US\":9.79,\"EU\":8.48,\"UK\":6.96,\"KZ\":2488.0,\"BY\":12.35}",
       "nameEn": "Chicken sausages",
       "nameEs": "Salchichas de pollo",
       "nameDe": "Hühnerwürste",
       "nameFr": "Saucisses de poulet",
       "prices": {
         "RU": 430.0,
-        "US": 8.51,
-        "EU": 7.83,
-        "UK": 6.79,
-        "KZ": 2390.8,
-        "BY": 14.53
+        "US": 9.79,
+        "EU": 8.48,
+        "UK": 6.96,
+        "KZ": 2488.0,
+        "BY": 12.35
       }
     },
     {
@@ -52351,25 +52351,25 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":470.0,\"US\":9.31,\"EU\":8.55,\"UK\":7.43,\"KZ\":2613.2,\"BY\":15.89}",
+      "pricesJson": "{\"RU\":470.0,\"US\":10.71,\"EU\":9.83,\"UK\":7.79,\"KZ\":2720.0,\"BY\":13.51}",
       "nameEn": "Beef sausages",
       "nameEs": "Salchichas de ternera",
       "nameDe": "Rinderwürste",
       "nameFr": "Saucisses de boeuf",
       "prices": {
         "RU": 470.0,
-        "US": 9.31,
-        "EU": 8.55,
-        "UK": 7.43,
-        "KZ": 2613.2,
-        "BY": 15.89
+        "US": 10.71,
+        "EU": 9.83,
+        "UK": 7.79,
+        "KZ": 2720.0,
+        "BY": 13.51
       }
     },
     {
       "id": "kolbasa_varenaya_doktorskaya",
       "name": "Колбаса варёная докторская",
       "category": "Мясо и птица",
-      "avgPricePerKg": 500.0,
+      "avgPricePerKg": 575.0,
       "calories": 257.0,
       "protein": 13.0,
       "fat": 22.0,
@@ -52404,25 +52404,25 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":575.0,\"US\":11.38,\"EU\":10.46,\"UK\":9.08,\"KZ\":3197.0,\"BY\":15.58}",
       "nameEn": "Boiled doctor's sausage",
       "nameEs": "Salchicha de doctor hervida",
       "nameDe": "Gekochte Doktorwurst",
       "nameFr": "Saucisse du docteur bouillie",
       "prices": {
-        "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "RU": 575.0,
+        "US": 11.38,
+        "EU": 10.46,
+        "UK": 9.08,
+        "KZ": 3197.0,
+        "BY": 15.58
       }
     },
     {
       "id": "kolbasa_varenaya_molochnaya",
       "name": "Колбаса варёная молочная",
       "category": "Мясо и птица",
-      "avgPricePerKg": 480.0,
+      "avgPricePerKg": 552.0,
       "calories": 252.0,
       "protein": 12.0,
       "fat": 22.0,
@@ -52457,25 +52457,25 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":480.0,\"US\":9.5,\"EU\":8.74,\"UK\":7.58,\"KZ\":2668.8,\"BY\":16.22}",
+      "pricesJson": "{\"RU\":552.0,\"US\":10.92,\"EU\":10.05,\"UK\":8.72,\"KZ\":3069.0,\"BY\":14.96}",
       "nameEn": "Boiled milk sausage",
       "nameEs": "Salchicha de leche hervida",
       "nameDe": "Gekochte Milchwurst",
       "nameFr": "Saucisse au lait bouilli",
       "prices": {
-        "RU": 480.0,
-        "US": 9.5,
-        "EU": 8.74,
-        "UK": 7.58,
-        "KZ": 2668.8,
-        "BY": 16.22
+        "RU": 552.0,
+        "US": 10.92,
+        "EU": 10.05,
+        "UK": 8.72,
+        "KZ": 3069.0,
+        "BY": 14.96
       }
     },
     {
       "id": "kolbasa_polukopchenaya",
       "name": "Колбаса полукопчёная",
       "category": "Мясо и птица",
-      "avgPricePerKg": 650.0,
+      "avgPricePerKg": 739.63,
       "calories": 340.0,
       "protein": 16.0,
       "fat": 30.0,
@@ -52510,18 +52510,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":739.63,\"US\":14.8,\"EU\":13.6,\"UK\":11.81,\"KZ\":4156.0,\"BY\":20.04}",
       "nameEn": "Semi-smoked sausage",
       "nameEs": "Salchicha semi ahumada",
       "nameDe": "Halbgeräucherte Wurst",
       "nameFr": "Saucisse mi-fumée",
       "prices": {
-        "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "RU": 739.63,
+        "US": 14.8,
+        "EU": 13.6,
+        "UK": 11.81,
+        "KZ": 4156.0,
+        "BY": 20.04
       }
     },
     {
@@ -52563,18 +52563,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.81,\"KZ\":6365.0,\"BY\":31.6}",
       "nameEn": "Raw smoked sausage",
       "nameEs": "Salchicha ahumada cruda",
       "nameDe": "Rohe geräucherte Wurst",
       "nameFr": "Saucisse fumée crue",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.81,
+        "KZ": 6365.0,
+        "BY": 31.6
       }
     },
     {
@@ -52616,18 +52616,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":750.0,\"US\":17.08,\"EU\":14.79,\"UK\":12.14,\"KZ\":4340.0,\"BY\":21.55}",
       "nameEn": "Ukrainian sausage",
       "nameEs": "Salchicha ucraniana",
       "nameDe": "Ukrainische Wurst",
       "nameFr": "Saucisse ukrainienne",
       "prices": {
         "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "US": 17.08,
+        "EU": 14.79,
+        "UK": 12.14,
+        "KZ": 4340.0,
+        "BY": 21.55
       }
     },
     {
@@ -52669,18 +52669,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":480.0,\"US\":9.5,\"EU\":8.74,\"UK\":7.58,\"KZ\":2668.8,\"BY\":16.22}",
+      "pricesJson": "{\"RU\":480.0,\"US\":10.92,\"EU\":9.46,\"UK\":7.77,\"KZ\":2777.0,\"BY\":13.79}",
       "nameEn": "Dumplings",
       "nameEs": "Albóndigas",
       "nameDe": "Knödel",
       "nameFr": "Boulettes",
       "prices": {
         "RU": 480.0,
-        "US": 9.5,
-        "EU": 8.74,
-        "UK": 7.58,
-        "KZ": 2668.8,
-        "BY": 16.22
+        "US": 10.92,
+        "EU": 9.46,
+        "UK": 7.77,
+        "KZ": 2777.0,
+        "BY": 13.79
       }
     },
     {
@@ -52722,18 +52722,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":520.0,\"US\":10.3,\"EU\":9.46,\"UK\":8.22,\"KZ\":2891.2,\"BY\":17.58}",
+      "pricesJson": "{\"RU\":520.0,\"US\":11.85,\"EU\":10.25,\"UK\":8.42,\"KZ\":3009.0,\"BY\":14.94}",
       "nameEn": "Siberian dumplings",
       "nameEs": "Albóndigas siberianas",
       "nameDe": "Sibirische Knödel",
       "nameFr": "Raviolis sibériens",
       "prices": {
         "RU": 520.0,
-        "US": 10.3,
-        "EU": 9.46,
-        "UK": 8.22,
-        "KZ": 2891.2,
-        "BY": 17.58
+        "US": 11.85,
+        "EU": 10.25,
+        "UK": 8.42,
+        "KZ": 3009.0,
+        "BY": 14.94
       }
     },
     {
@@ -52775,18 +52775,18 @@
       "zincMg": 2.5,
       "iodineMcg": 4.0,
       "seleniumMcg": 20.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1445.6,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.13,\"UK\":4.21,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Dumplings with potatoes",
       "nameEs": "Albóndigas con patatas",
       "nameDe": "Knödel mit Kartoffeln",
       "nameFr": "Raviolis aux pommes de terre",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1445.6,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.13,
+        "UK": 4.21,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
