@@ -56273,18 +56273,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.52,\"KZ\":3760.0,\"BY\":18.67}",
       "nameEn": "Baked pink salmon",
       "nameEs": "Salmón rosado al horno",
       "nameDe": "Gebackener rosa Lachs",
       "nameFr": "Saumon rose au four",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.52,
+        "KZ": 3760.0,
+        "BY": 18.67
       }
     },
     {
@@ -56326,18 +56326,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.43,\"KZ\":6942.0,\"BY\":34.48}",
       "nameEn": "Chum salmon, lightly salted",
       "nameEs": "Salmón chum, ligeramente salado",
       "nameDe": "Kumpellachs, leicht gesalzen",
       "nameFr": "Saumon kéta, légèrement salé",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.43,
+        "KZ": 6942.0,
+        "BY": 34.48
       }
     },
     {
@@ -56379,18 +56379,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":1300.0,\"US\":25.74,\"EU\":23.66,\"UK\":20.54,\"KZ\":7228.0,\"BY\":43.94}",
+      "pricesJson": "{\"RU\":1300.0,\"US\":29.6,\"EU\":25.63,\"UK\":21.04,\"KZ\":7520.0,\"BY\":37.35}",
       "nameEn": "Baked halibut",
       "nameEs": "Fletán al horno",
       "nameDe": "Gebackener Heilbutt",
       "nameFr": "Flétan au four",
       "prices": {
         "RU": 1300.0,
-        "US": 25.74,
-        "EU": 23.66,
-        "UK": 20.54,
-        "KZ": 7228.0,
-        "BY": 43.94
+        "US": 29.6,
+        "EU": 25.63,
+        "UK": 21.04,
+        "KZ": 7520.0,
+        "BY": 37.35
       }
     },
     {
@@ -56432,18 +56432,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.09,\"KZ\":2892.0,\"BY\":14.36}",
       "nameEn": "Baked catfish",
       "nameEs": "Bagre al horno",
       "nameDe": "Gebackener Wels",
       "nameFr": "Poisson-chat au four",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.09,
+        "KZ": 2892.0,
+        "BY": 14.36
       }
     },
     {
@@ -56485,18 +56485,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":400.0,\"US\":7.92,\"EU\":7.28,\"UK\":6.32,\"KZ\":2224.0,\"BY\":13.52}",
+      "pricesJson": "{\"RU\":400.0,\"US\":9.11,\"EU\":7.89,\"UK\":6.48,\"KZ\":2314.0,\"BY\":11.49}",
       "nameEn": "Baked carp",
       "nameEs": "Carpa al horno",
       "nameDe": "Gebackener Karpfen",
       "nameFr": "Carpe au four",
       "prices": {
         "RU": 400.0,
-        "US": 7.92,
-        "EU": 7.28,
-        "UK": 6.32,
-        "KZ": 2224.0,
-        "BY": 13.52
+        "US": 9.11,
+        "EU": 7.89,
+        "UK": 6.48,
+        "KZ": 2314.0,
+        "BY": 11.49
       }
     },
     {
@@ -56538,18 +56538,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.09,\"KZ\":2892.0,\"BY\":14.36}",
       "nameEn": "Baked pike",
       "nameEs": "Lucio al horno",
       "nameDe": "Gebackener Hecht",
       "nameFr": "Brochet au four",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.09,
+        "KZ": 2892.0,
+        "BY": 14.36
       }
     },
     {
@@ -56591,18 +56591,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3471.0,\"BY\":17.24}",
       "nameEn": "Baked tilapia",
       "nameEs": "Tilapia al horno",
       "nameDe": "Gebackener Tilapia",
       "nameFr": "Tilapia au four",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3471.0,
+        "BY": 17.24
       }
     },
     {
@@ -56644,18 +56644,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.81,\"KZ\":6363.0,\"BY\":31.6}",
       "nameEn": "Baked seabass",
       "nameEs": "Lubina al horno",
       "nameDe": "Gebackener Seebarsch",
       "nameFr": "Bar au four",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.81,
+        "KZ": 6363.0,
+        "BY": 31.6
       }
     },
     {
@@ -56697,18 +56697,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.81,\"KZ\":6363.0,\"BY\":31.6}",
       "nameEn": "Dorado baked",
       "nameEs": "Dorado al horno",
       "nameDe": "Dorado gebacken",
       "nameFr": "Dorado cuite",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.81,
+        "KZ": 6363.0,
+        "BY": 31.6
       }
     },
     {
@@ -56750,18 +56750,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":420.0,\"US\":8.32,\"EU\":7.64,\"UK\":6.64,\"KZ\":2335.2,\"BY\":14.2}",
+      "pricesJson": "{\"RU\":420.0,\"US\":9.57,\"EU\":8.28,\"UK\":6.8,\"KZ\":2430.0,\"BY\":12.07}",
       "nameEn": "Baked hake",
       "nameEs": "Merluza al horno",
       "nameDe": "Gebackener Seehecht",
       "nameFr": "Merlu au four",
       "prices": {
         "RU": 420.0,
-        "US": 8.32,
-        "EU": 7.64,
-        "UK": 6.64,
-        "KZ": 2335.2,
-        "BY": 14.2
+        "US": 9.57,
+        "EU": 8.28,
+        "UK": 6.8,
+        "KZ": 2430.0,
+        "BY": 12.07
       }
     },
     {
@@ -56803,18 +56803,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":480.0,\"US\":9.5,\"EU\":8.74,\"UK\":7.58,\"KZ\":2668.8,\"BY\":16.22}",
+      "pricesJson": "{\"RU\":480.0,\"US\":10.92,\"EU\":9.46,\"UK\":7.77,\"KZ\":2777.0,\"BY\":13.79}",
       "nameEn": "Baked haddock",
       "nameEs": "Eglefino al horno",
       "nameDe": "Gebackener Schellfisch",
       "nameFr": "Aiglefin au four",
       "prices": {
         "RU": 480.0,
-        "US": 9.5,
-        "EU": 8.74,
-        "UK": 7.58,
-        "KZ": 2668.8,
-        "BY": 16.22
+        "US": 10.92,
+        "EU": 9.46,
+        "UK": 7.77,
+        "KZ": 2777.0,
+        "BY": 13.79
       }
     },
     {
@@ -56856,18 +56856,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":1000.0,\"US\":19.8,\"EU\":18.2,\"UK\":15.8,\"KZ\":5560.0,\"BY\":33.8}",
+      "pricesJson": "{\"RU\":1000.0,\"US\":22.77,\"EU\":19.72,\"UK\":16.19,\"KZ\":5785.0,\"BY\":28.73}",
       "nameEn": "Boiled cod tongue",
       "nameEs": "Lengua de bacalao hervida",
       "nameDe": "Gekochte Kabeljau-Zunge",
       "nameFr": "Langue de morue bouillie",
       "prices": {
         "RU": 1000.0,
-        "US": 19.8,
-        "EU": 18.2,
-        "UK": 15.8,
-        "KZ": 5560.0,
-        "BY": 33.8
+        "US": 22.77,
+        "EU": 19.72,
+        "UK": 16.19,
+        "KZ": 5785.0,
+        "BY": 28.73
       }
     },
     {
@@ -56909,18 +56909,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.43,\"KZ\":6942.0,\"BY\":34.48}",
       "nameEn": "Squid tentacles",
       "nameEs": "Tentáculos de calamar",
       "nameDe": "Tintenfischtentakel",
       "nameFr": "Tentacules de calmar",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.43,
+        "KZ": 6942.0,
+        "BY": 34.48
       }
     },
     {
@@ -56962,18 +56962,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":1800.0,\"US\":35.64,\"EU\":32.76,\"UK\":28.44,\"KZ\":10008.0,\"BY\":60.84}",
+      "pricesJson": "{\"RU\":1800.0,\"US\":40.99,\"EU\":35.49,\"UK\":29.14,\"KZ\":10413.0,\"BY\":51.71}",
       "nameEn": "Tiger shrimp",
       "nameEs": "Camarón tigre",
       "nameDe": "Tigergarnelen",
       "nameFr": "Crevettes tigrées",
       "prices": {
         "RU": 1800.0,
-        "US": 35.64,
-        "EU": 32.76,
-        "UK": 28.44,
-        "KZ": 10008.0,
-        "BY": 60.84
+        "US": 40.99,
+        "EU": 35.49,
+        "UK": 29.14,
+        "KZ": 10413.0,
+        "BY": 51.71
       }
     },
     {
@@ -57015,18 +57015,18 @@
       "zincMg": 0.8,
       "iodineMcg": 40.0,
       "seleniumMcg": 35.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5206.0,\"BY\":25.86}",
       "nameEn": "Seafood cocktail",
       "nameEs": "Cóctel de mariscos",
       "nameDe": "Meeresfrüchte-Cocktail",
       "nameFr": "Cocktail de fruits de mer",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5206.0,
+        "BY": 25.86
       }
     },
     {
@@ -57068,18 +57068,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Broccoli frozen",
       "nameEs": "Brócoli congelado",
       "nameDe": "Brokkoli gefroren",
       "nameFr": "Brocoli surgelé",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -57121,18 +57121,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.53,\"KZ\":1620.0,\"BY\":8.04}",
       "nameEn": "Boiled broccoli",
       "nameEs": "Brócoli hervido",
       "nameDe": "Gekochter Brokkoli",
       "nameFr": "Brocoli bouilli",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.53,
+        "KZ": 1620.0,
+        "BY": 8.04
       }
     },
     {
@@ -57174,18 +57174,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":5.92,\"UK\":4.86,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "Steamed broccoli",
       "nameEs": "Brócoli al vapor",
       "nameDe": "Gedämpfter Brokkoli",
       "nameFr": "Brocoli cuit à la vapeur",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 5.92,
+        "UK": 4.86,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -57227,18 +57227,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.2,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.34,\"UK\":3.56,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Frozen cauliflower",
       "nameEs": "Coliflor congelada",
       "nameDe": "Gefrorener Blumenkohl",
       "nameFr": "Chou-fleur surgelé",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.2,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.34,
+        "UK": 3.56,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
@@ -57280,18 +57280,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":230.0,\"US\":4.55,\"EU\":4.19,\"UK\":3.63,\"KZ\":1278.8,\"BY\":7.77}",
+      "pricesJson": "{\"RU\":230.0,\"US\":5.23,\"EU\":4.54,\"UK\":3.72,\"KZ\":1331.0,\"BY\":6.6}",
       "nameEn": "Boiled cauliflower",
       "nameEs": "Coliflor hervida",
       "nameDe": "Gekochter Blumenkohl",
       "nameFr": "Chou-fleur bouilli",
       "prices": {
         "RU": 230.0,
-        "US": 4.55,
-        "EU": 4.19,
-        "UK": 3.63,
-        "KZ": 1278.8,
-        "BY": 7.77
+        "US": 5.23,
+        "EU": 4.54,
+        "UK": 3.72,
+        "KZ": 1331.0,
+        "BY": 6.6
       }
     },
     {
@@ -57333,18 +57333,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.53,\"KZ\":1620.0,\"BY\":8.04}",
       "nameEn": "Frozen green beans",
       "nameEs": "Judías verdes congeladas",
       "nameDe": "Gefrorene grüne Bohnen",
       "nameFr": "Haricots verts surgelés",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.53,
+        "KZ": 1620.0,
+        "BY": 8.04
       }
     },
     {
@@ -57386,18 +57386,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":5.92,\"UK\":4.86,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "Boiled green beans",
       "nameEs": "Judías verdes hervidas",
       "nameDe": "Gekochte grüne Bohnen",
       "nameFr": "Haricots verts bouillis",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 5.92,
+        "UK": 4.86,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -57439,18 +57439,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.4,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.73,\"UK\":3.89,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Frozen green peas",
       "nameEs": "Guisantes verdes congelados",
       "nameDe": "Gefrorene grüne Erbsen",
       "nameFr": "Petits pois surgelés",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.4,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.73,
+        "UK": 3.89,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -57492,18 +57492,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.2,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.34,\"UK\":3.56,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Frozen corn",
       "nameEs": "Maíz congelado",
       "nameDe": "Gefrorener Mais",
       "nameFr": "Maïs surgelé",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.2,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.34,
+        "UK": 3.56,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
@@ -57545,18 +57545,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.4,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.73,\"UK\":3.89,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Frozen mixed vegetables",
       "nameEs": "Verduras mixtas congeladas",
       "nameDe": "Gefrorenes gemischtes Gemüse",
       "nameFr": "Mélange de légumes surgelés",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.4,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.73,
+        "UK": 3.89,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -57598,18 +57598,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1445.6,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.13,\"UK\":4.21,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Vegetable stew",
       "nameEs": "Guiso de verduras",
       "nameDe": "Gemüseeintopf",
       "nameFr": "Ragoût de légumes",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1445.6,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.13,
+        "UK": 4.21,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
@@ -57651,18 +57651,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":230.0,\"US\":4.55,\"EU\":4.19,\"UK\":3.63,\"KZ\":1278.8,\"BY\":7.77}",
+      "pricesJson": "{\"RU\":230.0,\"US\":5.23,\"EU\":4.54,\"UK\":3.72,\"KZ\":1331.0,\"BY\":6.6}",
       "nameEn": "Stewed zucchini",
       "nameEs": "Calabacín guisado",
       "nameDe": "Geschmorte Zucchini",
       "nameFr": "Compote de courgettes",
       "prices": {
         "RU": 230.0,
-        "US": 4.55,
-        "EU": 4.19,
-        "UK": 3.63,
-        "KZ": 1278.8,
-        "BY": 7.77
+        "US": 5.23,
+        "EU": 4.54,
+        "UK": 3.72,
+        "KZ": 1331.0,
+        "BY": 6.6
       }
     },
     {
@@ -57704,18 +57704,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.53,\"KZ\":1620.0,\"BY\":8.04}",
       "nameEn": "Stewed eggplant",
       "nameEs": "Berenjena guisada",
       "nameDe": "Geschmorte Aubergine",
       "nameFr": "Compote d'aubergines",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.53,
+        "KZ": 1620.0,
+        "BY": 8.04
       }
     },
     {
@@ -57757,18 +57757,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.53,\"KZ\":1620.0,\"BY\":8.04}",
       "nameEn": "Stewed pepper",
       "nameEs": "Pimiento guisado",
       "nameDe": "Geschmorter Pfeffer",
       "nameFr": "Compote de poivre",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.53,
+        "KZ": 1620.0,
+        "BY": 8.04
       }
     },
     {
@@ -57810,18 +57810,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.91,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Baked pumpkin",
       "nameEs": "Calabaza al horno",
       "nameDe": "Gebackener Kürbis",
       "nameFr": "Citrouille au four",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -57863,25 +57863,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":160.0,\"US\":3.17,\"EU\":2.91,\"UK\":2.53,\"KZ\":889.6,\"BY\":5.41}",
+      "pricesJson": "{\"RU\":160.0,\"US\":3.65,\"EU\":3.15,\"UK\":2.59,\"KZ\":926.0,\"BY\":4.6}",
       "nameEn": "Boiled pumpkin",
       "nameEs": "Calabaza hervida",
       "nameDe": "Gekochter Kürbis",
       "nameFr": "Citrouille bouillie",
       "prices": {
         "RU": 160.0,
-        "US": 3.17,
-        "EU": 2.91,
-        "UK": 2.53,
-        "KZ": 889.6,
-        "BY": 5.41
+        "US": 3.65,
+        "EU": 3.15,
+        "UK": 2.59,
+        "KZ": 926.0,
+        "BY": 4.6
       }
     },
     {
       "id": "svekla_varenaya",
       "name": "Свёкла варёная",
       "category": "Овощи",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 85.0,
       "calories": 49.0,
       "protein": 1.8,
       "fat": 0.2,
@@ -57916,25 +57916,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":85.0,\"US\":2.1,\"EU\":1.68,\"UK\":1.38,\"KZ\":492.0,\"BY\":2.87}",
       "nameEn": "Boiled beets",
       "nameEs": "Remolacha hervida",
       "nameDe": "Gekochte Rüben",
       "nameFr": "Betteraves bouillies",
       "prices": {
-        "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "RU": 85.0,
+        "US": 2.1,
+        "EU": 1.68,
+        "UK": 1.38,
+        "KZ": 492.0,
+        "BY": 2.87
       }
     },
     {
       "id": "morkov_varenaya",
       "name": "Морковь варёная",
       "category": "Овощи",
-      "avgPricePerKg": 110.0,
+      "avgPricePerKg": 93.5,
       "calories": 35.0,
       "protein": 0.8,
       "fat": 0.2,
@@ -57969,25 +57969,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":110.0,\"US\":2.18,\"EU\":2.0,\"UK\":1.74,\"KZ\":611.6,\"BY\":3.72}",
+      "pricesJson": "{\"RU\":93.5,\"US\":2.31,\"EU\":1.84,\"UK\":1.51,\"KZ\":541.0,\"BY\":3.16}",
       "nameEn": "Boiled carrots",
       "nameEs": "Zanahorias hervidas",
       "nameDe": "Gekochte Karotten",
       "nameFr": "Carottes bouillies",
       "prices": {
-        "RU": 110.0,
-        "US": 2.18,
-        "EU": 2.0,
-        "UK": 1.74,
-        "KZ": 611.6,
-        "BY": 3.72
+        "RU": 93.5,
+        "US": 2.31,
+        "EU": 1.84,
+        "UK": 1.51,
+        "KZ": 541.0,
+        "BY": 3.16
       }
     },
     {
       "id": "kartofel_varenyy",
       "name": "Картофель варёный",
       "category": "Овощи",
-      "avgPricePerKg": 80.0,
+      "avgPricePerKg": 68.0,
       "calories": 82.0,
       "protein": 2.0,
       "fat": 0.1,
@@ -58022,25 +58022,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":80.0,\"US\":1.58,\"EU\":1.46,\"UK\":1.26,\"KZ\":444.8,\"BY\":2.7}",
+      "pricesJson": "{\"RU\":68.0,\"US\":1.82,\"EU\":1.57,\"UK\":1.27,\"KZ\":378.0,\"BY\":2.29}",
       "nameEn": "Boiled potatoes",
       "nameEs": "Papas hervidas",
       "nameDe": "Salzkartoffeln",
       "nameFr": "Pommes de terre bouillies",
       "prices": {
-        "RU": 80.0,
-        "US": 1.58,
-        "EU": 1.46,
-        "UK": 1.26,
-        "KZ": 444.8,
-        "BY": 2.7
+        "RU": 68.0,
+        "US": 1.82,
+        "EU": 1.57,
+        "UK": 1.27,
+        "KZ": 378.0,
+        "BY": 2.29
       }
     },
     {
       "id": "kartofel_zapechennyy",
       "name": "Картофель запечённый",
       "category": "Овощи",
-      "avgPricePerKg": 90.0,
+      "avgPricePerKg": 76.5,
       "calories": 93.0,
       "protein": 2.5,
       "fat": 0.2,
@@ -58075,25 +58075,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":90.0,\"US\":1.78,\"EU\":1.64,\"UK\":1.42,\"KZ\":500.4,\"BY\":3.04}",
+      "pricesJson": "{\"RU\":76.5,\"US\":2.05,\"EU\":1.57,\"UK\":1.27,\"KZ\":425.0,\"BY\":2.58}",
       "nameEn": "Baked potatoes",
       "nameEs": "Patatas al horno",
       "nameDe": "Gebackene Kartoffeln",
       "nameFr": "Pommes de terre au four",
       "prices": {
-        "RU": 90.0,
-        "US": 1.78,
-        "EU": 1.64,
-        "UK": 1.42,
-        "KZ": 500.4,
-        "BY": 3.04
+        "RU": 76.5,
+        "US": 2.05,
+        "EU": 1.57,
+        "UK": 1.27,
+        "KZ": 425.0,
+        "BY": 2.58
       }
     },
     {
       "id": "kartofel_zharenyy",
       "name": "Картофель жареный",
       "category": "Овощи",
-      "avgPricePerKg": 180.0,
+      "avgPricePerKg": 153.0,
       "calories": 192.0,
       "protein": 2.8,
       "fat": 9.5,
@@ -58128,25 +58128,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":153.0,\"US\":3.03,\"EU\":2.79,\"UK\":2.41,\"KZ\":851.0,\"BY\":5.17}",
       "nameEn": "Fried potatoes",
       "nameEs": "Patatas fritas",
       "nameDe": "Bratkartoffeln",
       "nameFr": "Pommes de terre sautées",
       "prices": {
-        "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "RU": 153.0,
+        "US": 3.03,
+        "EU": 2.79,
+        "UK": 2.41,
+        "KZ": 851.0,
+        "BY": 5.17
       }
     },
     {
       "id": "svekla_marinovannaya",
       "name": "Свёкла маринованная",
       "category": "Овощи",
-      "avgPricePerKg": 150.0,
+      "avgPricePerKg": 127.5,
       "calories": 70.0,
       "protein": 1.5,
       "fat": 0.2,
@@ -58181,18 +58181,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":150.0,\"US\":2.97,\"EU\":2.73,\"UK\":2.37,\"KZ\":834.0,\"BY\":5.07}",
+      "pricesJson": "{\"RU\":127.5,\"US\":3.15,\"EU\":2.51,\"UK\":2.06,\"KZ\":738.0,\"BY\":4.31}",
       "nameEn": "Pickled beets",
       "nameEs": "Remolachas en escabeche",
       "nameDe": "Eingelegte Rüben",
       "nameFr": "Betteraves marinées",
       "prices": {
-        "RU": 150.0,
-        "US": 2.97,
-        "EU": 2.73,
-        "UK": 2.37,
-        "KZ": 834.0,
-        "BY": 5.07
+        "RU": 127.5,
+        "US": 3.15,
+        "EU": 2.51,
+        "UK": 2.06,
+        "KZ": 738.0,
+        "BY": 4.31
       }
     },
     {
@@ -58234,18 +58234,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.91,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Pickled cucumbers",
       "nameEs": "Pepinos encurtidos",
       "nameDe": "Eingelegte Gurken",
       "nameFr": "Concombres marinés",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.91,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -58287,18 +58287,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.2,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.34,\"UK\":3.56,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Pickled tomatoes",
       "nameEs": "Tomates en escabeche",
       "nameDe": "Eingelegte Tomaten",
       "nameFr": "Tomates marinées",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.2,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.34,
+        "UK": 3.56,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
@@ -58340,18 +58340,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":200.0,\"US\":3.96,\"EU\":3.64,\"UK\":3.16,\"KZ\":1112.0,\"BY\":6.76}",
+      "pricesJson": "{\"RU\":200.0,\"US\":4.55,\"EU\":3.94,\"UK\":3.24,\"KZ\":1157.0,\"BY\":5.75}",
       "nameEn": "Canned peeled tomatoes",
       "nameEs": "Tomates pelados enlatados",
       "nameDe": "Geschälte Tomaten aus der Dose",
       "nameFr": "Tomates pelées en conserve",
       "prices": {
         "RU": 200.0,
-        "US": 3.96,
-        "EU": 3.64,
-        "UK": 3.16,
-        "KZ": 1112.0,
-        "BY": 6.76
+        "US": 4.55,
+        "EU": 3.94,
+        "UK": 3.24,
+        "KZ": 1157.0,
+        "BY": 5.75
       }
     },
     {
@@ -58393,18 +58393,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1445.6,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.13,\"UK\":4.21,\"KZ\":1504.0,\"BY\":7.47}",
       "nameEn": "Lecho",
       "nameEs": "Lecho",
       "nameDe": "Lecho",
       "nameFr": "Lécho",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1445.6,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.13,
+        "UK": 4.21,
+        "KZ": 1504.0,
+        "BY": 7.47
       }
     },
     {
@@ -58446,18 +58446,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Squash caviar",
       "nameEs": "Caviar de calabaza",
       "nameDe": "Kürbiskaviar",
       "nameFr": "Caviar de courge",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -58499,25 +58499,25 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":160.0,\"US\":3.17,\"EU\":2.91,\"UK\":2.53,\"KZ\":889.6,\"BY\":5.41}",
+      "pricesJson": "{\"RU\":160.0,\"US\":3.65,\"EU\":3.15,\"UK\":2.59,\"KZ\":926.0,\"BY\":4.6}",
       "nameEn": "Sauerkraut with cranberries",
       "nameEs": "Chucrut con arándanos",
       "nameDe": "Sauerkraut mit Preiselbeeren",
       "nameFr": "Choucroute aux canneberges",
       "prices": {
         "RU": 160.0,
-        "US": 3.17,
-        "EU": 2.91,
-        "UK": 2.53,
-        "KZ": 889.6,
-        "BY": 5.41
+        "US": 3.65,
+        "EU": 3.15,
+        "UK": 2.59,
+        "KZ": 926.0,
+        "BY": 4.6
       }
     },
     {
       "id": "morkov_po_koreyski",
       "name": "Морковь по-корейски",
       "category": "Овощи",
-      "avgPricePerKg": 280.0,
+      "avgPricePerKg": 238.0,
       "calories": 115.0,
       "protein": 1.5,
       "fat": 7.0,
@@ -58552,18 +58552,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":238.0,\"US\":5.89,\"EU\":4.69,\"UK\":3.85,\"KZ\":1377.0,\"BY\":8.04}",
       "nameEn": "Korean carrots",
       "nameEs": "Zanahorias coreanas",
       "nameDe": "Koreanische Karotten",
       "nameFr": "Carottes coréennes",
       "prices": {
-        "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "RU": 238.0,
+        "US": 5.89,
+        "EU": 4.69,
+        "UK": 3.85,
+        "KZ": 1377.0,
+        "BY": 8.04
       }
     },
     {
@@ -58605,18 +58605,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":170.0,\"US\":3.37,\"EU\":3.09,\"UK\":2.69,\"KZ\":945.2,\"BY\":5.75}",
+      "pricesJson": "{\"RU\":170.0,\"US\":3.88,\"EU\":3.35,\"UK\":2.75,\"KZ\":983.0,\"BY\":4.89}",
       "nameEn": "Pickled onions",
       "nameEs": "Cebollas en escabeche",
       "nameDe": "Eingelegte Zwiebeln",
       "nameFr": "Oignons marinés",
       "prices": {
         "RU": 170.0,
-        "US": 3.37,
-        "EU": 3.09,
-        "UK": 2.69,
-        "KZ": 945.2,
-        "BY": 5.75
+        "US": 3.88,
+        "EU": 3.35,
+        "UK": 2.75,
+        "KZ": 983.0,
+        "BY": 4.89
       }
     },
     {
@@ -58658,18 +58658,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.53,\"KZ\":1620.0,\"BY\":8.04}",
       "nameEn": "Pickled garlic",
       "nameEs": "Ajo en escabeche",
       "nameDe": "Eingelegter Knoblauch",
       "nameFr": "Ail mariné",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.53,
+        "KZ": 1620.0,
+        "BY": 8.04
       }
     },
     {
@@ -58711,18 +58711,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2025.0,\"BY\":10.06}",
       "nameEn": "Marinated champignons",
       "nameEs": "Champiñones marinados",
       "nameDe": "Marinierte Champignons",
       "nameFr": "Champignons marinés",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2025.0,
+        "BY": 10.06
       }
     },
     {
@@ -58764,18 +58764,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.28,\"KZ\":2603.0,\"BY\":12.93}",
       "nameEn": "Honey mushrooms pickled",
       "nameEs": "Champiñones con miel en escabeche",
       "nameDe": "Eingelegte Honigpilze",
       "nameFr": "Champignons au miel marinés",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.28,
+        "KZ": 2603.0,
+        "BY": 12.93
       }
     },
     {
@@ -58817,18 +58817,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.52,\"KZ\":3760.0,\"BY\":18.67}",
       "nameEn": "Salted milk mushrooms",
       "nameEs": "Champiñones con leche salada",
       "nameDe": "Gesalzene Milchpilze",
       "nameFr": "Champignons au lait salé",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.52,
+        "KZ": 3760.0,
+        "BY": 18.67
       }
     },
     {
@@ -58870,18 +58870,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.57,\"KZ\":5206.0,\"BY\":25.86}",
       "nameEn": "Frozen white mushrooms",
       "nameEs": "Champiñones blancos congelados",
       "nameDe": "Gefrorene weiße Pilze",
       "nameFr": "Champignons blancs surgelés",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.57,
+        "KZ": 5206.0,
+        "BY": 25.86
       }
     },
     {
@@ -58923,18 +58923,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":750.0,\"US\":17.08,\"EU\":14.79,\"UK\":12.14,\"KZ\":4339.0,\"BY\":21.55}",
       "nameEn": "Frozen chanterelles",
       "nameEs": "Rebozuelos congelados",
       "nameDe": "Gefrorene Pfifferlinge",
       "nameFr": "Chanterelles surgelées",
       "prices": {
         "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "US": 17.08,
+        "EU": 14.79,
+        "UK": 12.14,
+        "KZ": 4339.0,
+        "BY": 21.55
       }
     },
     {
@@ -58976,18 +58976,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.2,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.34,\"UK\":3.56,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Frozen spinach",
       "nameEs": "Espinacas congeladas",
       "nameDe": "Gefrorener Spinat",
       "nameFr": "Épinards surgelés",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.2,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.34,
+        "UK": 3.56,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
@@ -59029,18 +59029,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.4,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.73,\"UK\":3.89,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Boiled spinach",
       "nameEs": "Espinacas hervidas",
       "nameDe": "Gekochter Spinat",
       "nameFr": "Épinards bouillis",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.4,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.73,
+        "UK": 3.89,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -59082,18 +59082,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.4,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.73,\"UK\":3.89,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Frozen sorrel",
       "nameEs": "Acedera congelada",
       "nameDe": "Gefrorener Sauerampfer",
       "nameFr": "Oseille congelée",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.4,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.73,
+        "UK": 3.89,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -59135,18 +59135,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":230.0,\"US\":4.55,\"EU\":4.19,\"UK\":3.63,\"KZ\":1278.8,\"BY\":7.77}",
+      "pricesJson": "{\"RU\":230.0,\"US\":5.23,\"EU\":4.54,\"UK\":3.72,\"KZ\":1331.0,\"BY\":6.6}",
       "nameEn": "Frozen celery stalk",
       "nameEs": "Tallo de apio congelado",
       "nameDe": "Gefrorener Selleriestiel",
       "nameFr": "Branche de céleri surgelée",
       "prices": {
         "RU": 230.0,
-        "US": 4.55,
-        "EU": 4.19,
-        "UK": 3.63,
-        "KZ": 1278.8,
-        "BY": 7.77
+        "US": 5.23,
+        "EU": 4.54,
+        "UK": 3.72,
+        "KZ": 1331.0,
+        "BY": 6.6
       }
     },
     {
@@ -59188,18 +59188,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.71,\"KZ\":3471.0,\"BY\":17.24}",
       "nameEn": "Pickled olives",
       "nameEs": "Aceitunas en escabeche",
       "nameDe": "Eingelegte Oliven",
       "nameFr": "Olives marinées",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.71,
+        "KZ": 3471.0,
+        "BY": 17.24
       }
     },
     {
@@ -59241,18 +59241,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.52,\"KZ\":3760.0,\"BY\":18.67}",
       "nameEn": "Pickled olives",
       "nameEs": "Aceitunas en escabeche",
       "nameDe": "Eingelegte Oliven",
       "nameFr": "Olives marinées",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.52,
+        "KZ": 3760.0,
+        "BY": 18.67
       }
     },
     {
@@ -59294,18 +59294,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":220.0,\"US\":4.36,\"EU\":4.0,\"UK\":3.48,\"KZ\":1223.2,\"BY\":7.44}",
+      "pricesJson": "{\"RU\":220.0,\"US\":5.01,\"EU\":4.34,\"UK\":3.56,\"KZ\":1273.0,\"BY\":6.32}",
       "nameEn": "Tomatoes in their own juice",
       "nameEs": "Tomates en su propio jugo.",
       "nameDe": "Tomaten im eigenen Saft",
       "nameFr": "Tomates dans leur jus",
       "prices": {
         "RU": 220.0,
-        "US": 4.36,
-        "EU": 4.0,
-        "UK": 3.48,
-        "KZ": 1223.2,
-        "BY": 7.44
+        "US": 5.01,
+        "EU": 4.34,
+        "UK": 3.56,
+        "KZ": 1273.0,
+        "BY": 6.32
       }
     },
     {
@@ -59347,18 +59347,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2025.0,\"BY\":10.06}",
       "nameEn": "Vacuum corn",
       "nameEs": "Maíz al vacío",
       "nameDe": "Mais vakuumieren",
       "nameFr": "Maïs sous vide",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2025.0,
+        "BY": 10.06
       }
     },
     {
@@ -59400,18 +59400,18 @@
       "zincMg": 0.3,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Frozen green peas",
       "nameEs": "Guisantes verdes congelados",
       "nameDe": "Gefrorene grüne Erbsen",
       "nameFr": "Petits pois surgelés",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -59453,18 +59453,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.52,\"KZ\":3760.0,\"BY\":18.67}",
       "nameEn": "Dried cilantro",
       "nameEs": "Cilantro seco",
       "nameDe": "Getrockneter Koriander",
       "nameFr": "Coriandre séchée",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.52,
+        "KZ": 3760.0,
+        "BY": 18.67
       }
     },
     {
@@ -59506,18 +59506,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.9,\"KZ\":3182.0,\"BY\":15.8}",
       "nameEn": "Dried dill",
       "nameEs": "Eneldo seco",
       "nameDe": "Getrockneter Dill",
       "nameFr": "Aneth séché",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.9,
+        "KZ": 3182.0,
+        "BY": 15.8
       }
     },
     {
@@ -59559,18 +59559,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":480.0,\"US\":9.5,\"EU\":8.74,\"UK\":7.58,\"KZ\":2668.8,\"BY\":16.22}",
+      "pricesJson": "{\"RU\":480.0,\"US\":10.92,\"EU\":9.46,\"UK\":7.77,\"KZ\":2777.0,\"BY\":13.79}",
       "nameEn": "Dried celery",
       "nameEs": "Apio seco",
       "nameDe": "Getrockneter Sellerie",
       "nameFr": "Céleri séché",
       "prices": {
         "RU": 480.0,
-        "US": 9.5,
-        "EU": 8.74,
-        "UK": 7.58,
-        "KZ": 2668.8,
-        "BY": 16.22
+        "US": 10.92,
+        "EU": 9.46,
+        "UK": 7.77,
+        "KZ": 2777.0,
+        "BY": 13.79
       }
     },
     {
@@ -59612,18 +59612,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":5.92,\"UK\":4.86,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "Mixed greens",
       "nameEs": "Verdes mixtos",
       "nameDe": "Gemischtes Grün",
       "nameFr": "Mélange de légumes verts",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 5.92,
+        "UK": 4.86,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -59665,18 +59665,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.9,\"KZ\":3182.0,\"BY\":15.8}",
       "nameEn": "Fresh arugula",
       "nameEs": "Rúcula fresca",
       "nameDe": "Frischer Rucola",
       "nameFr": "Roquette fraîche",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.9,
+        "KZ": 3182.0,
+        "BY": 15.8
       }
     },
     {
