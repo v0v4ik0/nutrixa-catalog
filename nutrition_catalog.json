@@ -59718,18 +59718,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Fresh spinach",
       "nameEs": "Espinacas frescas",
       "nameDe": "Frischer Spinat",
       "nameFr": "Épinards frais",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -59771,18 +59771,18 @@
       "zincMg": 0.4,
       "iodineMcg": 2.0,
       "seleniumMcg": 1.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.54,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "Watercress",
       "nameEs": "Berro",
       "nameDe": "Brunnenkresse",
       "nameFr": "Cresson",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.54,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -59824,18 +59824,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":2500.0,\"US\":49.5,\"EU\":45.5,\"UK\":39.5,\"KZ\":13900.0,\"BY\":84.5}",
+      "pricesJson": "{\"RU\":2500.0,\"US\":56.92,\"EU\":49.3,\"UK\":40.53,\"KZ\":14456.0,\"BY\":71.83}",
       "nameEn": "Dried white mushrooms",
       "nameEs": "Champiñones blancos secos",
       "nameDe": "Getrocknete weiße Pilze",
       "nameFr": "Champignons blancs séchés",
       "prices": {
         "RU": 2500.0,
-        "US": 49.5,
-        "EU": 45.5,
-        "UK": 39.5,
-        "KZ": 13900.0,
-        "BY": 84.5
+        "US": 56.92,
+        "EU": 49.3,
+        "UK": 40.53,
+        "KZ": 14456.0,
+        "BY": 71.83
       }
     },
     {
@@ -59877,18 +59877,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.11,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Frozen oyster mushrooms",
       "nameEs": "Hongos ostra congelados",
       "nameDe": "Gefrorene Austernpilze",
       "nameFr": "Pleurotes surgelées",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.11,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -59930,18 +59930,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":2200.0,\"US\":43.56,\"EU\":40.04,\"UK\":34.76,\"KZ\":12232.0,\"BY\":74.36}",
+      "pricesJson": "{\"RU\":2200.0,\"US\":50.09,\"EU\":43.38,\"UK\":35.67,\"KZ\":12721.0,\"BY\":63.21}",
       "nameEn": "Dried shiitake mushrooms",
       "nameEs": "Hongos shiitake secos",
       "nameDe": "Getrocknete Shiitake-Pilze",
       "nameFr": "Champignons shiitake séchés",
       "prices": {
         "RU": 2200.0,
-        "US": 43.56,
-        "EU": 40.04,
-        "UK": 34.76,
-        "KZ": 12232.0,
-        "BY": 74.36
+        "US": 50.09,
+        "EU": 43.38,
+        "UK": 35.67,
+        "KZ": 12721.0,
+        "BY": 63.21
       }
     },
     {
@@ -59983,18 +59983,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":2500.0,\"US\":49.5,\"EU\":45.5,\"UK\":39.5,\"KZ\":13900.0,\"BY\":84.5}",
+      "pricesJson": "{\"RU\":2500.0,\"US\":56.92,\"EU\":49.3,\"UK\":40.53,\"KZ\":14456.0,\"BY\":71.83}",
       "nameEn": "Dried forest mushrooms",
       "nameEs": "Setas del bosque secas",
       "nameDe": "Getrocknete Waldpilze",
       "nameFr": "Champignons forestiers séchés",
       "prices": {
         "RU": 2500.0,
-        "US": 49.5,
-        "EU": 45.5,
-        "UK": 39.5,
-        "KZ": 13900.0,
-        "BY": 84.5
+        "US": 56.92,
+        "EU": 49.3,
+        "UK": 40.53,
+        "KZ": 14456.0,
+        "BY": 71.83
       }
     },
     {
@@ -60036,18 +60036,18 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.73,\"KZ\":3469.0,\"BY\":17.24}",
       "nameEn": "Fried honey mushrooms",
       "nameEs": "Champiñones fritos con miel",
       "nameDe": "Gebratene Honigpilze",
       "nameFr": "Champignons frits au miel",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.73,
+        "KZ": 3469.0,
+        "BY": 17.24
       }
     },
     {
@@ -60089,25 +60089,25 @@
       "zincMg": 0.7,
       "iodineMcg": 5.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Fried champignon mushrooms",
       "nameEs": "Champiñones fritos",
       "nameDe": "Gebratene Champignons",
       "nameFr": "Champignons de Paris frits",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
       "id": "yabloko_zelenoe",
       "name": "Яблоко зелёное",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 160.0,
+      "avgPricePerKg": 136.47,
       "calories": 48.0,
       "protein": 0.4,
       "fat": 0.2,
@@ -60142,25 +60142,25 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":160.0,\"US\":3.17,\"EU\":2.91,\"UK\":2.53,\"KZ\":889.6,\"BY\":5.41}",
+      "pricesJson": "{\"RU\":136.47,\"US\":3.65,\"EU\":2.47,\"UK\":2.33,\"KZ\":756.0,\"BY\":4.6}",
       "nameEn": "Apple green",
       "nameEs": "Verde manzana",
       "nameDe": "Apfelgrün",
       "nameFr": "Vert pomme",
       "prices": {
-        "RU": 160.0,
-        "US": 3.17,
-        "EU": 2.91,
-        "UK": 2.53,
-        "KZ": 889.6,
-        "BY": 5.41
+        "RU": 136.47,
+        "US": 3.65,
+        "EU": 2.47,
+        "UK": 2.33,
+        "KZ": 756.0,
+        "BY": 4.6
       }
     },
     {
       "id": "yabloko_krasnoe",
       "name": "Яблоко красное",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 170.0,
+      "avgPricePerKg": 144.5,
       "calories": 52.0,
       "protein": 0.3,
       "fat": 0.2,
@@ -60195,25 +60195,25 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":170.0,\"US\":3.37,\"EU\":3.09,\"UK\":2.69,\"KZ\":945.2,\"BY\":5.75}",
+      "pricesJson": "{\"RU\":144.5,\"US\":3.88,\"EU\":2.63,\"UK\":2.33,\"KZ\":803.0,\"BY\":4.89}",
       "nameEn": "Apple red",
       "nameEs": "Rojo manzana",
       "nameDe": "Apfelrot",
       "nameFr": "Pomme rouge",
       "prices": {
-        "RU": 170.0,
-        "US": 3.37,
-        "EU": 3.09,
-        "UK": 2.69,
-        "KZ": 945.2,
-        "BY": 5.75
+        "RU": 144.5,
+        "US": 3.88,
+        "EU": 2.63,
+        "UK": 2.33,
+        "KZ": 803.0,
+        "BY": 4.89
       }
     },
     {
       "id": "yabloko_golden",
       "name": "Яблоко Голден",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 190.0,
+      "avgPricePerKg": 161.5,
       "calories": 50.0,
       "protein": 0.3,
       "fat": 0.2,
@@ -60248,18 +60248,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":190.0,\"US\":3.76,\"EU\":3.46,\"UK\":3.0,\"KZ\":1056.4,\"BY\":6.42}",
+      "pricesJson": "{\"RU\":161.5,\"US\":4.32,\"EU\":2.94,\"UK\":2.55,\"KZ\":898.0,\"BY\":5.46}",
       "nameEn": "Apple Golden",
       "nameEs": "Manzana dorada",
       "nameDe": "Apfelgolden",
       "nameFr": "Pomme dorée",
       "prices": {
-        "RU": 190.0,
-        "US": 3.76,
-        "EU": 3.46,
-        "UK": 3.0,
-        "KZ": 1056.4,
-        "BY": 6.42
+        "RU": 161.5,
+        "US": 4.32,
+        "EU": 2.94,
+        "UK": 2.55,
+        "KZ": 898.0,
+        "BY": 5.46
       }
     },
     {
@@ -60301,18 +60301,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":240.0,\"US\":4.75,\"EU\":4.37,\"UK\":3.79,\"KZ\":1334.4,\"BY\":8.11}",
+      "pricesJson": "{\"RU\":240.0,\"US\":5.46,\"EU\":4.73,\"UK\":3.89,\"KZ\":1388.0,\"BY\":6.89}",
       "nameEn": "Pear Conference",
       "nameEs": "Conferencia de pera",
       "nameDe": "Birnenkonferenz",
       "nameFr": "Conférence Poire",
       "prices": {
         "RU": 240.0,
-        "US": 4.75,
-        "EU": 4.37,
-        "UK": 3.79,
-        "KZ": 1334.4,
-        "BY": 8.11
+        "US": 5.46,
+        "EU": 4.73,
+        "UK": 3.89,
+        "KZ": 1388.0,
+        "BY": 6.89
       }
     },
     {
@@ -60354,18 +60354,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":320.0,\"US\":6.34,\"EU\":5.82,\"UK\":5.06,\"KZ\":1779.2,\"BY\":10.82}",
+      "pricesJson": "{\"RU\":320.0,\"US\":7.29,\"EU\":6.31,\"UK\":5.19,\"KZ\":1850.0,\"BY\":9.2}",
       "nameEn": "Fresh apricot",
       "nameEs": "Albaricoque fresco",
       "nameDe": "Frische Aprikose",
       "nameFr": "Abricot frais",
       "prices": {
         "RU": 320.0,
-        "US": 6.34,
-        "EU": 5.82,
-        "UK": 5.06,
-        "KZ": 1779.2,
-        "BY": 10.82
+        "US": 7.29,
+        "EU": 6.31,
+        "UK": 5.19,
+        "KZ": 1850.0,
+        "BY": 9.2
       }
     },
     {
@@ -60407,18 +60407,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":5.92,\"UK\":4.86,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "Fresh peach",
       "nameEs": "Durazno fresco",
       "nameDe": "Frischer Pfirsich",
       "nameFr": "Pêche fraîche",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 5.92,
+        "UK": 4.86,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -60460,18 +60460,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":320.0,\"US\":6.34,\"EU\":5.82,\"UK\":5.06,\"KZ\":1779.2,\"BY\":10.82}",
+      "pricesJson": "{\"RU\":320.0,\"US\":7.29,\"EU\":6.31,\"UK\":5.19,\"KZ\":1850.0,\"BY\":9.2}",
       "nameEn": "Fresh nectarine",
       "nameEs": "Nectarina fresca",
       "nameDe": "Frische Nektarine",
       "nameFr": "Nectarine fraîche",
       "prices": {
         "RU": 320.0,
-        "US": 6.34,
-        "EU": 5.82,
-        "UK": 5.06,
-        "KZ": 1779.2,
-        "BY": 10.82
+        "US": 7.29,
+        "EU": 6.31,
+        "UK": 5.19,
+        "KZ": 1850.0,
+        "BY": 9.2
       }
     },
     {
@@ -60513,18 +60513,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.54,\"KZ\":1619.0,\"BY\":8.04}",
       "nameEn": "Blue plum",
       "nameEs": "Ciruela azul",
       "nameDe": "Blaue Pflaume",
       "nameFr": "Prune bleue",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.54,
+        "KZ": 1619.0,
+        "BY": 8.04
       }
     },
     {
@@ -60566,18 +60566,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Fresh cherries",
       "nameEs": "Cerezas frescas",
       "nameDe": "Frische Kirschen",
       "nameFr": "Cerises fraîches",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -60619,18 +60619,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.11,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Red cherry",
       "nameEs": "Cereza roja",
       "nameDe": "Rote Kirsche",
       "nameFr": "Cerise rouge",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.11,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -60672,18 +60672,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.92,\"KZ\":3180.0,\"BY\":15.8}",
       "nameEn": "Yellow cherry",
       "nameEs": "Cereza amarilla",
       "nameDe": "Gelbe Kirsche",
       "nameFr": "Cerise jaune",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.92,
+        "KZ": 3180.0,
+        "BY": 15.8
       }
     },
     {
@@ -60725,18 +60725,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Garden strawberry",
       "nameEs": "Fresa de jardín",
       "nameDe": "Gartenerdbeere",
       "nameFr": "Fraise du jardin",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -60778,18 +60778,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.35,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Fresh raspberries",
       "nameEs": "Frambuesas frescas",
       "nameDe": "Frische Himbeeren",
       "nameFr": "Framboises fraîches",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.35,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -60831,18 +60831,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":750.0,\"US\":17.08,\"EU\":14.79,\"UK\":12.16,\"KZ\":4337.0,\"BY\":21.55}",
       "nameEn": "Fresh blackberries",
       "nameEs": "Moras frescas",
       "nameDe": "Frische Brombeeren",
       "nameFr": "Mûres fraîches",
       "prices": {
         "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "US": 17.08,
+        "EU": 14.79,
+        "UK": 12.16,
+        "KZ": 4337.0,
+        "BY": 21.55
       }
     },
     {
@@ -60884,25 +60884,25 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.97,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Fresh blueberries",
       "nameEs": "Arándanos frescos",
       "nameDe": "Frische Blaubeeren",
       "nameFr": "Myrtilles fraîches",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.97,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
       "id": "chernika_svezhaya",
       "name": "Черника свежая",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 750.0,
+      "avgPricePerKg": 862.5,
       "calories": 44.0,
       "protein": 0.7,
       "fat": 0.3,
@@ -60937,18 +60937,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":750.0,\"US\":14.85,\"EU\":13.65,\"UK\":11.85,\"KZ\":4170.0,\"BY\":25.35}",
+      "pricesJson": "{\"RU\":862.5,\"US\":17.08,\"EU\":15.7,\"UK\":13.63,\"KZ\":4796.0,\"BY\":23.38}",
       "nameEn": "Fresh blueberries",
       "nameEs": "Arándanos frescos",
       "nameDe": "Frische Blaubeeren",
       "nameFr": "Myrtilles fraîches",
       "prices": {
-        "RU": 750.0,
-        "US": 14.85,
-        "EU": 13.65,
-        "UK": 11.85,
-        "KZ": 4170.0,
-        "BY": 25.35
+        "RU": 862.5,
+        "US": 17.08,
+        "EU": 15.7,
+        "UK": 13.63,
+        "KZ": 4796.0,
+        "BY": 23.38
       }
     },
     {
@@ -60990,18 +60990,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.35,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Fresh lingonberries",
       "nameEs": "Arándanos rojos frescos",
       "nameDe": "Frische Preiselbeeren",
       "nameFr": "Airelles fraîches",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.35,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -61043,18 +61043,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.54,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "Fresh cranberries",
       "nameEs": "Arándanos frescos",
       "nameDe": "Frische Preiselbeeren",
       "nameFr": "Canneberges fraîches",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.54,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -61096,18 +61096,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.73,\"KZ\":3469.0,\"BY\":17.24}",
       "nameEn": "Fresh black currant",
       "nameEs": "Grosella negra fresca",
       "nameDe": "Frische schwarze Johannisbeere",
       "nameFr": "Cassis frais",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.73,
+        "KZ": 3469.0,
+        "BY": 17.24
       }
     },
     {
@@ -61149,18 +61149,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.92,\"KZ\":3180.0,\"BY\":15.8}",
       "nameEn": "Fresh red currant",
       "nameEs": "Grosella roja fresca",
       "nameDe": "Frische rote Johannisbeere",
       "nameFr": "Groseille fraîche",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.92,
+        "KZ": 3180.0,
+        "BY": 15.8
       }
     },
     {
@@ -61202,18 +61202,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.11,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Fresh gooseberries",
       "nameEs": "Grosellas frescas",
       "nameDe": "Frische Stachelbeeren",
       "nameFr": "Groseilles fraîches",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.11,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -61255,25 +61255,25 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.35,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Fresh sea buckthorn",
       "nameEs": "Espino amarillo fresco",
       "nameDe": "Frischer Sanddorn",
       "nameFr": "Argousier frais",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.35,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
       "id": "banany_svezhie",
       "name": "Бананы свежие",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 140.0,
+      "avgPricePerKg": 161.0,
       "calories": 96.0,
       "protein": 1.1,
       "fat": 0.3,
@@ -61308,18 +61308,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":140.0,\"US\":2.77,\"EU\":2.55,\"UK\":2.21,\"KZ\":778.4,\"BY\":4.73}",
+      "pricesJson": "{\"RU\":161.0,\"US\":3.19,\"EU\":2.93,\"UK\":2.54,\"KZ\":895.0,\"BY\":4.36}",
       "nameEn": "Fresh bananas",
       "nameEs": "Plátanos frescos",
       "nameDe": "Frische Bananen",
       "nameFr": "Bananes fraîches",
       "prices": {
-        "RU": 140.0,
-        "US": 2.77,
-        "EU": 2.55,
-        "UK": 2.21,
-        "KZ": 778.4,
-        "BY": 4.73
+        "RU": 161.0,
+        "US": 3.19,
+        "EU": 2.93,
+        "UK": 2.54,
+        "KZ": 895.0,
+        "BY": 4.36
       }
     },
     {
@@ -61361,18 +61361,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.92,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Fresh oranges",
       "nameEs": "Naranjas frescas",
       "nameDe": "Frische Orangen",
       "nameFr": "Oranges fraîches",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.92,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -61414,18 +61414,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":170.0,\"US\":3.37,\"EU\":3.09,\"UK\":2.69,\"KZ\":945.2,\"BY\":5.75}",
+      "pricesJson": "{\"RU\":170.0,\"US\":3.88,\"EU\":3.35,\"UK\":2.76,\"KZ\":983.0,\"BY\":4.89}",
       "nameEn": "Fresh tangerines",
       "nameEs": "Mandarinas frescas",
       "nameDe": "Frische Mandarinen",
       "nameFr": "Mandarines fraîches",
       "prices": {
         "RU": 170.0,
-        "US": 3.37,
-        "EU": 3.09,
-        "UK": 2.69,
-        "KZ": 945.2,
-        "BY": 5.75
+        "US": 3.88,
+        "EU": 3.35,
+        "UK": 2.76,
+        "KZ": 983.0,
+        "BY": 4.89
       }
     },
     {
@@ -61467,18 +61467,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":190.0,\"US\":3.76,\"EU\":3.46,\"UK\":3.0,\"KZ\":1056.4,\"BY\":6.42}",
+      "pricesJson": "{\"RU\":190.0,\"US\":4.32,\"EU\":3.75,\"UK\":3.08,\"KZ\":1099.0,\"BY\":5.46}",
       "nameEn": "Fresh grapefruit",
       "nameEs": "Pomelo fresco",
       "nameDe": "Frische Grapefruit",
       "nameFr": "Pamplemousse frais",
       "prices": {
         "RU": 190.0,
-        "US": 3.76,
-        "EU": 3.46,
-        "UK": 3.0,
-        "KZ": 1056.4,
-        "BY": 6.42
+        "US": 4.32,
+        "EU": 3.75,
+        "UK": 3.08,
+        "KZ": 1099.0,
+        "BY": 5.46
       }
     },
     {
@@ -61520,18 +61520,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Fresh lemon",
       "nameEs": "Limón fresco",
       "nameDe": "Frische Zitrone",
       "nameFr": "Citron frais",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -61573,18 +61573,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":400.0,\"US\":7.92,\"EU\":7.28,\"UK\":6.32,\"KZ\":2224.0,\"BY\":13.52}",
+      "pricesJson": "{\"RU\":400.0,\"US\":9.11,\"EU\":7.89,\"UK\":6.48,\"KZ\":2313.0,\"BY\":11.49}",
       "nameEn": "Fresh lime",
       "nameEs": "Lima fresca",
       "nameDe": "Frische Limette",
       "nameFr": "Citron vert frais",
       "prices": {
         "RU": 400.0,
-        "US": 7.92,
-        "EU": 7.28,
-        "UK": 6.32,
-        "KZ": 2224.0,
-        "BY": 13.52
+        "US": 9.11,
+        "EU": 7.89,
+        "UK": 6.48,
+        "KZ": 2313.0,
+        "BY": 11.49
       }
     },
     {
@@ -61626,18 +61626,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":260.0,\"US\":5.15,\"EU\":4.73,\"UK\":4.11,\"KZ\":1445.6,\"BY\":8.79}",
+      "pricesJson": "{\"RU\":260.0,\"US\":5.92,\"EU\":5.13,\"UK\":4.21,\"KZ\":1503.0,\"BY\":7.47}",
       "nameEn": "Green grapes",
       "nameEs": "Uvas verdes",
       "nameDe": "Grüne Trauben",
       "nameFr": "Raisins verts",
       "prices": {
         "RU": 260.0,
-        "US": 5.15,
-        "EU": 4.73,
-        "UK": 4.11,
-        "KZ": 1445.6,
-        "BY": 8.79
+        "US": 5.92,
+        "EU": 5.13,
+        "UK": 4.21,
+        "KZ": 1503.0,
+        "BY": 7.47
       }
     },
     {
@@ -61679,18 +61679,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":280.0,\"US\":5.54,\"EU\":5.1,\"UK\":4.42,\"KZ\":1556.8,\"BY\":9.46}",
+      "pricesJson": "{\"RU\":280.0,\"US\":6.37,\"EU\":5.52,\"UK\":4.54,\"KZ\":1619.0,\"BY\":8.04}",
       "nameEn": "Red grapes",
       "nameEs": "Uvas rojas",
       "nameDe": "Rote Trauben",
       "nameFr": "Raisins rouges",
       "prices": {
         "RU": 280.0,
-        "US": 5.54,
-        "EU": 5.1,
-        "UK": 4.42,
-        "KZ": 1556.8,
-        "BY": 9.46
+        "US": 6.37,
+        "EU": 5.52,
+        "UK": 4.54,
+        "KZ": 1619.0,
+        "BY": 8.04
       }
     },
     {
@@ -61732,18 +61732,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":40.0,\"US\":0.79,\"EU\":0.73,\"UK\":0.63,\"KZ\":222.4,\"BY\":1.35}",
+      "pricesJson": "{\"RU\":40.0,\"US\":0.91,\"EU\":0.79,\"UK\":0.65,\"KZ\":231.0,\"BY\":1.15}",
       "nameEn": "Fresh watermelon",
       "nameEs": "Sandía fresca",
       "nameDe": "Frische Wassermelone",
       "nameFr": "Pastèque fraîche",
       "prices": {
         "RU": 40.0,
-        "US": 0.79,
-        "EU": 0.73,
-        "UK": 0.63,
-        "KZ": 222.4,
-        "BY": 1.35
+        "US": 0.91,
+        "EU": 0.79,
+        "UK": 0.65,
+        "KZ": 231.0,
+        "BY": 1.15
       }
     },
     {
@@ -61785,18 +61785,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":120.0,\"US\":2.38,\"EU\":2.18,\"UK\":1.9,\"KZ\":667.2,\"BY\":4.06}",
+      "pricesJson": "{\"RU\":120.0,\"US\":2.74,\"EU\":2.37,\"UK\":1.95,\"KZ\":694.0,\"BY\":3.45}",
       "nameEn": "Fresh melon",
       "nameEs": "Melón fresco",
       "nameDe": "Frische Melone",
       "nameFr": "Melon frais",
       "prices": {
         "RU": 120.0,
-        "US": 2.38,
-        "EU": 2.18,
-        "UK": 1.9,
-        "KZ": 667.2,
-        "BY": 4.06
+        "US": 2.74,
+        "EU": 2.37,
+        "UK": 1.95,
+        "KZ": 694.0,
+        "BY": 3.45
       }
     },
     {
@@ -61838,18 +61838,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2024.0,\"BY\":10.06}",
       "nameEn": "Fresh pineapple",
       "nameEs": "Piña fresca",
       "nameDe": "Frische Ananas",
       "nameFr": "Ananas frais",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2024.0,
+        "BY": 10.06
       }
     },
     {
@@ -61891,18 +61891,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Mango fresh",
       "nameEs": "Mango fresco",
       "nameDe": "Mango frisch",
       "nameFr": "Mangue fraîche",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -61944,18 +61944,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":330.0,\"US\":6.53,\"EU\":6.01,\"UK\":5.21,\"KZ\":1834.8,\"BY\":11.15}",
+      "pricesJson": "{\"RU\":330.0,\"US\":7.51,\"EU\":6.51,\"UK\":5.35,\"KZ\":1908.0,\"BY\":9.48}",
       "nameEn": "Fresh kiwi",
       "nameEs": "Kiwi fresco",
       "nameDe": "Frische Kiwi",
       "nameFr": "Kiwi frais",
       "prices": {
         "RU": 330.0,
-        "US": 6.53,
-        "EU": 6.01,
-        "UK": 5.21,
-        "KZ": 1834.8,
-        "BY": 11.15
+        "US": 7.51,
+        "EU": 6.51,
+        "UK": 5.35,
+        "KZ": 1908.0,
+        "BY": 9.48
       }
     },
     {
@@ -61997,18 +61997,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.11,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Fresh papaya",
       "nameEs": "Papaya fresca",
       "nameDe": "Frische Papaya",
       "nameFr": "Papaye fraîche",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.11,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -62050,18 +62050,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Fresh pomegranate",
       "nameEs": "Granada fresca",
       "nameDe": "Frischer Granatapfel",
       "nameFr": "Grenade fraîche",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -62103,18 +62103,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":320.0,\"US\":6.34,\"EU\":5.82,\"UK\":5.06,\"KZ\":1779.2,\"BY\":10.82}",
+      "pricesJson": "{\"RU\":320.0,\"US\":7.29,\"EU\":6.31,\"UK\":5.19,\"KZ\":1850.0,\"BY\":9.2}",
       "nameEn": "Fresh persimmon",
       "nameEs": "Caqui fresco",
       "nameDe": "Frische Kaki",
       "nameFr": "Kaki frais",
       "prices": {
         "RU": 320.0,
-        "US": 6.34,
-        "EU": 5.82,
-        "UK": 5.06,
-        "KZ": 1779.2,
-        "BY": 10.82
+        "US": 7.29,
+        "EU": 6.31,
+        "UK": 5.19,
+        "KZ": 1850.0,
+        "BY": 9.2
       }
     },
     {
@@ -62156,18 +62156,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":950.0,\"US\":18.81,\"EU\":17.29,\"UK\":15.01,\"KZ\":5282.0,\"BY\":32.11}",
+      "pricesJson": "{\"RU\":950.0,\"US\":21.63,\"EU\":18.73,\"UK\":15.4,\"KZ\":5493.0,\"BY\":27.29}",
       "nameEn": "Avocado Hass",
       "nameEs": "Aguacate Hass",
       "nameDe": "Avocado-Hass",
       "nameFr": "Hass d'avocat",
       "prices": {
         "RU": 950.0,
-        "US": 18.81,
-        "EU": 17.29,
-        "UK": 15.01,
-        "KZ": 5282.0,
-        "BY": 32.11
+        "US": 21.63,
+        "EU": 18.73,
+        "UK": 15.4,
+        "KZ": 5493.0,
+        "BY": 27.29
       }
     },
     {
@@ -62209,18 +62209,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.97,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Avocado green",
       "nameEs": "Verde aguacate",
       "nameDe": "Avocadogrün",
       "nameFr": "Vert avocat",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.97,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -62262,18 +62262,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.73,\"KZ\":3469.0,\"BY\":17.24}",
       "nameEn": "Fresh guava",
       "nameEs": "Guayaba fresca",
       "nameDe": "Frische Guave",
       "nameFr": "Goyave fraîche",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.73,
+        "KZ": 3469.0,
+        "BY": 17.24
       }
     },
     {
@@ -62315,18 +62315,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.97,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Fresh passion fruit",
       "nameEs": "Fruta de la pasión fresca",
       "nameDe": "Frische Passionsfrucht",
       "nameFr": "Fruits de la passion frais",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.97,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -62368,18 +62368,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.59,\"KZ\":5204.0,\"BY\":25.86}",
       "nameEn": "Lychee fresh",
       "nameEs": "Lichi fresco",
       "nameDe": "Litschi frisch",
       "nameFr": "Litchi frais",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.59,
+        "KZ": 5204.0,
+        "BY": 25.86
       }
     },
     {
@@ -62421,18 +62421,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.11,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Feijoa fresh",
       "nameEs": "Feijoa fresca",
       "nameDe": "Feijoa frisch",
       "nameFr": "Feijoa frais",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.11,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -62474,18 +62474,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.97,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Fresh figs",
       "nameEs": "Higos frescos",
       "nameDe": "Frische Feigen",
       "nameFr": "Figues fraîches",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.97,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -62527,25 +62527,25 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.59,\"KZ\":5204.0,\"BY\":25.86}",
       "nameEn": "Fresh dates",
       "nameEs": "Dátiles frescos",
       "nameDe": "Frische Datteln",
       "nameFr": "Dattes fraîches",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.59,
+        "KZ": 5204.0,
+        "BY": 25.86
       }
     },
     {
       "id": "yabloki_sushenye_kolcami",
       "name": "Яблоки сушёные кольцами",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 600.0,
+      "avgPricePerKg": 510.0,
       "calories": 240.0,
       "protein": 1.0,
       "fat": 0.3,
@@ -62580,18 +62580,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":510.0,\"US\":10.1,\"EU\":9.28,\"UK\":8.06,\"KZ\":2836.0,\"BY\":17.24}",
       "nameEn": "Dried apple rings",
       "nameEs": "Aros de manzana seca",
       "nameDe": "Getrocknete Apfelringe",
       "nameFr": "Rondelles de pommes séchées",
       "prices": {
-        "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "RU": 510.0,
+        "US": 10.1,
+        "EU": 9.28,
+        "UK": 8.06,
+        "KZ": 2836.0,
+        "BY": 17.24
       }
     },
     {
@@ -62633,18 +62633,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.54,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "Dried pears",
       "nameEs": "Peras secas",
       "nameDe": "Getrocknete Birnen",
       "nameFr": "Poires séchées",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.54,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -62686,18 +62686,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.73,\"KZ\":3469.0,\"BY\":17.24}",
       "nameEn": "Dried plums",
       "nameEs": "Ciruelas secas",
       "nameDe": "Getrocknete Pflaumen",
       "nameFr": "Prunes séchées",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.73,
+        "KZ": 3469.0,
+        "BY": 17.24
       }
     },
     {
@@ -62739,18 +62739,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.83,\"KZ\":6361.0,\"BY\":31.6}",
       "nameEn": "Dried strawberries",
       "nameEs": "Fresas secas",
       "nameDe": "Getrocknete Erdbeeren",
       "nameFr": "Fraises séchées",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.83,
+        "KZ": 6361.0,
+        "BY": 31.6
       }
     },
     {
@@ -62792,18 +62792,18 @@
       "zincMg": 0.2,
       "iodineMcg": 1.0,
       "seleniumMcg": 0.5,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.45,\"KZ\":6939.0,\"BY\":34.48}",
       "nameEn": "Dried raspberries",
       "nameEs": "Frambuesas secas",
       "nameDe": "Getrocknete Himbeeren",
       "nameFr": "Framboises séchées",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.45,
+        "KZ": 6939.0,
+        "BY": 34.48
       }
     },
     {
@@ -62845,18 +62845,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1100.0,\"US\":21.78,\"EU\":20.02,\"UK\":17.38,\"KZ\":6116.0,\"BY\":37.18}",
+      "pricesJson": "{\"RU\":1100.0,\"US\":25.05,\"EU\":21.69,\"UK\":17.83,\"KZ\":6361.0,\"BY\":31.6}",
       "nameEn": "Roasted almonds",
       "nameEs": "Almendras tostadas",
       "nameDe": "Geröstete Mandeln",
       "nameFr": "Amandes grillées",
       "prices": {
         "RU": 1100.0,
-        "US": 21.78,
-        "EU": 20.02,
-        "UK": 17.38,
-        "KZ": 6116.0,
-        "BY": 37.18
+        "US": 25.05,
+        "EU": 21.69,
+        "UK": 17.83,
+        "KZ": 6361.0,
+        "BY": 31.6
       }
     },
     {
@@ -62898,18 +62898,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":950.0,\"US\":18.81,\"EU\":17.29,\"UK\":15.01,\"KZ\":5282.0,\"BY\":32.11}",
+      "pricesJson": "{\"RU\":950.0,\"US\":21.63,\"EU\":18.73,\"UK\":15.4,\"KZ\":5493.0,\"BY\":27.29}",
       "nameEn": "Roasted hazelnuts",
       "nameEs": "Avellanas tostadas",
       "nameDe": "Geröstete Haselnüsse",
       "nameFr": "Noisettes grillées",
       "prices": {
         "RU": 950.0,
-        "US": 18.81,
-        "EU": 17.29,
-        "UK": 15.01,
-        "KZ": 5282.0,
-        "BY": 32.11
+        "US": 21.63,
+        "EU": 18.73,
+        "UK": 15.4,
+        "KZ": 5493.0,
+        "BY": 27.29
       }
     },
     {
@@ -62951,18 +62951,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1000.0,\"US\":19.8,\"EU\":18.2,\"UK\":15.8,\"KZ\":5560.0,\"BY\":33.8}",
+      "pricesJson": "{\"RU\":1000.0,\"US\":22.77,\"EU\":19.72,\"UK\":16.21,\"KZ\":5782.0,\"BY\":28.73}",
       "nameEn": "Roasted cashews",
       "nameEs": "Anacardos tostados",
       "nameDe": "Geröstete Cashewnüsse",
       "nameFr": "Noix de cajou grillées",
       "prices": {
         "RU": 1000.0,
-        "US": 19.8,
-        "EU": 18.2,
-        "UK": 15.8,
-        "KZ": 5560.0,
-        "BY": 33.8
+        "US": 22.77,
+        "EU": 19.72,
+        "UK": 16.21,
+        "KZ": 5782.0,
+        "BY": 28.73
       }
     },
     {
@@ -63004,18 +63004,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1300.0,\"US\":25.74,\"EU\":23.66,\"UK\":20.54,\"KZ\":7228.0,\"BY\":43.94}",
+      "pricesJson": "{\"RU\":1300.0,\"US\":29.6,\"EU\":25.63,\"UK\":21.07,\"KZ\":7517.0,\"BY\":37.35}",
       "nameEn": "Roasted pistachios",
       "nameEs": "Pistachos tostados",
       "nameDe": "Geröstete Pistazien",
       "nameFr": "Pistaches grillées",
       "prices": {
         "RU": 1300.0,
-        "US": 25.74,
-        "EU": 23.66,
-        "UK": 20.54,
-        "KZ": 7228.0,
-        "BY": 43.94
+        "US": 29.6,
+        "EU": 25.63,
+        "UK": 21.07,
+        "KZ": 7517.0,
+        "BY": 37.35
       }
     },
     {
@@ -63057,18 +63057,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":1300.0,\"US\":25.74,\"EU\":23.66,\"UK\":20.54,\"KZ\":7228.0,\"BY\":43.94}",
+      "pricesJson": "{\"RU\":1300.0,\"US\":29.6,\"EU\":25.63,\"UK\":21.07,\"KZ\":7517.0,\"BY\":37.35}",
       "nameEn": "Roasted walnuts",
       "nameEs": "Nueces tostadas",
       "nameDe": "Geröstete Walnüsse",
       "nameFr": "Noix grillées",
       "prices": {
         "RU": 1300.0,
-        "US": 25.74,
-        "EU": 23.66,
-        "UK": 20.54,
-        "KZ": 7228.0,
-        "BY": 43.94
+        "US": 29.6,
+        "EU": 25.63,
+        "UK": 21.07,
+        "KZ": 7517.0,
+        "BY": 37.35
       }
     },
     {
@@ -63110,18 +63110,18 @@
       "zincMg": 3.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Roasted peanuts",
       "nameEs": "Maní tostado",
       "nameDe": "Geröstete Erdnüsse",
       "nameFr": "Cacahuètes grillées",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
