@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "ingredients": [
     {
       "id": "chicken_breast",
@@ -53482,7 +53482,7 @@
       "id": "azu_govyazhe",
       "name": "Азу говяжье",
       "category": "Мясо и птица",
-      "avgPricePerKg": 768.97,
+      "avgPricePerKg": 700.0,
       "calories": 220.0,
       "protein": 17.0,
       "fat": 15.0,
@@ -54118,7 +54118,7 @@
       "id": "govyadina_tushenaya",
       "name": "Говядина тушёная",
       "category": "Мясо и птица",
-      "avgPricePerKg": 768.97,
+      "avgPricePerKg": 720.0,
       "calories": 260.0,
       "protein": 25.0,
       "fat": 17.0,
@@ -54171,7 +54171,7 @@
       "id": "svinina_zapechennaya",
       "name": "Свинина запечённая",
       "category": "Мясо и птица",
-      "avgPricePerKg": 510.0,
+      "avgPricePerKg": 600.0,
       "calories": 310.0,
       "protein": 24.0,
       "fat": 23.0,
@@ -54224,7 +54224,7 @@
       "id": "baranina_tushenaya",
       "name": "Баранина тушёная",
       "category": "Мясо и птица",
-      "avgPricePerKg": 838.15,
+      "avgPricePerKg": 950.0,
       "calories": 250.0,
       "protein": 22.0,
       "fat": 17.0,
@@ -57881,7 +57881,7 @@
       "id": "svekla_varenaya",
       "name": "Свёкла варёная",
       "category": "Овощи",
-      "avgPricePerKg": 85.0,
+      "avgPricePerKg": 100.0,
       "calories": 49.0,
       "protein": 1.8,
       "fat": 0.2,
@@ -57934,7 +57934,7 @@
       "id": "morkov_varenaya",
       "name": "Морковь варёная",
       "category": "Овощи",
-      "avgPricePerKg": 93.5,
+      "avgPricePerKg": 110.0,
       "calories": 35.0,
       "protein": 0.8,
       "fat": 0.2,
@@ -57987,7 +57987,7 @@
       "id": "kartofel_varenyy",
       "name": "Картофель варёный",
       "category": "Овощи",
-      "avgPricePerKg": 68.0,
+      "avgPricePerKg": 80.0,
       "calories": 82.0,
       "protein": 2.0,
       "fat": 0.1,
@@ -58040,7 +58040,7 @@
       "id": "kartofel_zapechennyy",
       "name": "Картофель запечённый",
       "category": "Овощи",
-      "avgPricePerKg": 76.5,
+      "avgPricePerKg": 90.0,
       "calories": 93.0,
       "protein": 2.5,
       "fat": 0.2,
@@ -58093,7 +58093,7 @@
       "id": "kartofel_zharenyy",
       "name": "Картофель жареный",
       "category": "Овощи",
-      "avgPricePerKg": 153.0,
+      "avgPricePerKg": 180.0,
       "calories": 192.0,
       "protein": 2.8,
       "fat": 9.5,
@@ -58146,7 +58146,7 @@
       "id": "svekla_marinovannaya",
       "name": "Свёкла маринованная",
       "category": "Овощи",
-      "avgPricePerKg": 127.5,
+      "avgPricePerKg": 150.0,
       "calories": 70.0,
       "protein": 1.5,
       "fat": 0.2,
@@ -58517,7 +58517,7 @@
       "id": "morkov_po_koreyski",
       "name": "Морковь по-корейски",
       "category": "Овощи",
-      "avgPricePerKg": 238.0,
+      "avgPricePerKg": 280.0,
       "calories": 115.0,
       "protein": 1.5,
       "fat": 7.0,
@@ -60107,7 +60107,7 @@
       "id": "yabloko_zelenoe",
       "name": "Яблоко зелёное",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 136.47,
+      "avgPricePerKg": 160.0,
       "calories": 48.0,
       "protein": 0.4,
       "fat": 0.2,
@@ -60160,7 +60160,7 @@
       "id": "yabloko_krasnoe",
       "name": "Яблоко красное",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 144.5,
+      "avgPricePerKg": 170.0,
       "calories": 52.0,
       "protein": 0.3,
       "fat": 0.2,
@@ -60213,7 +60213,7 @@
       "id": "yabloko_golden",
       "name": "Яблоко Голден",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 161.5,
+      "avgPricePerKg": 190.0,
       "calories": 50.0,
       "protein": 0.3,
       "fat": 0.2,
@@ -60902,7 +60902,7 @@
       "id": "chernika_svezhaya",
       "name": "Черника свежая",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 862.5,
+      "avgPricePerKg": 750.0,
       "calories": 44.0,
       "protein": 0.7,
       "fat": 0.3,
@@ -61273,7 +61273,7 @@
       "id": "banany_svezhie",
       "name": "Бананы свежие",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 161.0,
+      "avgPricePerKg": 140.0,
       "calories": 96.0,
       "protein": 1.1,
       "fat": 0.3,
@@ -62545,7 +62545,7 @@
       "id": "yabloki_sushenye_kolcami",
       "name": "Яблоки сушёные кольцами",
       "category": "Фрукты и ягоды",
-      "avgPricePerKg": 510.0,
+      "avgPricePerKg": 600.0,
       "calories": 240.0,
       "protein": 1.0,
       "fat": 0.3,
@@ -66149,7 +66149,7 @@
       "id": "kefirnyy_napitok",
       "name": "Кефирный напиток",
       "category": "Напитки и суперфуды",
-      "avgPricePerKg": 127.5,
+      "avgPricePerKg": 150.0,
       "calories": 50.0,
       "protein": 2.8,
       "fat": 2.0,
@@ -66608,18 +66608,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.59,\"KZ\":5204.0,\"BY\":25.86}",
       "nameEn": "Potato chips",
       "nameEs": "Papas fritas",
       "nameDe": "Kartoffelchips",
       "nameFr": "Chips",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.59,
+        "KZ": 5204.0,
+        "BY": 25.86
       }
     },
     {
@@ -66661,18 +66661,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":1000.0,\"US\":19.8,\"EU\":18.2,\"UK\":15.8,\"KZ\":5560.0,\"BY\":33.8}",
+      "pricesJson": "{\"RU\":1000.0,\"US\":22.77,\"EU\":19.72,\"UK\":16.21,\"KZ\":5782.0,\"BY\":28.73}",
       "nameEn": "Chickpea chips",
       "nameEs": "Chips de garbanzos",
       "nameDe": "Kichererbsenchips",
       "nameFr": "Chips de pois chiches",
       "prices": {
         "RU": 1000.0,
-        "US": 19.8,
-        "EU": 18.2,
-        "UK": 15.8,
-        "KZ": 5560.0,
-        "BY": 33.8
+        "US": 22.77,
+        "EU": 19.72,
+        "UK": 16.21,
+        "KZ": 5782.0,
+        "BY": 28.73
       }
     },
     {
@@ -66714,18 +66714,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Rice crackers",
       "nameEs": "Galletas de arroz",
       "nameDe": "Reiscracker",
       "nameFr": "Craquelins de riz",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -66767,18 +66767,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.97,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Chocolate protein bar",
       "nameEs": "Barra de proteína de chocolate",
       "nameDe": "Schokoladen-Proteinriegel",
       "nameFr": "Barre protéinée au chocolat",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.97,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -66820,18 +66820,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":850.0,\"US\":16.83,\"EU\":15.47,\"UK\":13.43,\"KZ\":4726.0,\"BY\":28.73}",
+      "pricesJson": "{\"RU\":850.0,\"US\":19.35,\"EU\":16.76,\"UK\":13.78,\"KZ\":4915.0,\"BY\":24.42}",
       "nameEn": "Nut protein bar",
       "nameEs": "Barra de proteína de nueces",
       "nameDe": "Nuss-Proteinriegel",
       "nameFr": "Barre protéinée aux noix",
       "prices": {
         "RU": 850.0,
-        "US": 16.83,
-        "EU": 15.47,
-        "UK": 13.43,
-        "KZ": 4726.0,
-        "BY": 28.73
+        "US": 19.35,
+        "EU": 16.76,
+        "UK": 13.78,
+        "KZ": 4915.0,
+        "BY": 24.42
       }
     },
     {
@@ -66873,18 +66873,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":500.0,\"US\":9.9,\"EU\":9.1,\"UK\":7.9,\"KZ\":2780.0,\"BY\":16.9}",
+      "pricesJson": "{\"RU\":500.0,\"US\":11.38,\"EU\":9.86,\"UK\":8.11,\"KZ\":2891.0,\"BY\":14.36}",
       "nameEn": "Muesli bar",
       "nameEs": "Barra de muesli",
       "nameDe": "Müslibar",
       "nameFr": "Barre de muesli",
       "prices": {
         "RU": 500.0,
-        "US": 9.9,
-        "EU": 9.1,
-        "UK": 7.9,
-        "KZ": 2780.0,
-        "BY": 16.9
+        "US": 11.38,
+        "EU": 9.86,
+        "UK": 8.11,
+        "KZ": 2891.0,
+        "BY": 14.36
       }
     },
     {
@@ -66926,18 +66926,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":550.0,\"US\":10.89,\"EU\":10.01,\"UK\":8.69,\"KZ\":3058.0,\"BY\":18.59}",
+      "pricesJson": "{\"RU\":550.0,\"US\":12.52,\"EU\":10.84,\"UK\":8.92,\"KZ\":3180.0,\"BY\":15.8}",
       "nameEn": "Classic granola",
       "nameEs": "Granola clásica",
       "nameDe": "Klassisches Müsli",
       "nameFr": "Granola classique",
       "prices": {
         "RU": 550.0,
-        "US": 10.89,
-        "EU": 10.01,
-        "UK": 8.69,
-        "KZ": 3058.0,
-        "BY": 18.59
+        "US": 12.52,
+        "EU": 10.84,
+        "UK": 8.92,
+        "KZ": 3180.0,
+        "BY": 15.8
       }
     },
     {
@@ -66979,18 +66979,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.73,\"KZ\":3469.0,\"BY\":17.24}",
       "nameEn": "Chocolate granola",
       "nameEs": "Granola de chocolate",
       "nameDe": "Schokoladenmüsli",
       "nameFr": "Granola au chocolat",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.73,
+        "KZ": 3469.0,
+        "BY": 17.24
       }
     },
     {
@@ -67032,18 +67032,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Muesli with berries",
       "nameEs": "Muesli con frutos rojos",
       "nameDe": "Müsli mit Beeren",
       "nameFr": "Muesli aux baies",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -67085,18 +67085,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2024.0,\"BY\":10.06}",
       "nameEn": "Chocolate flakes",
       "nameEs": "Hojuelas de chocolate",
       "nameDe": "Schokoladenflocken",
       "nameFr": "Flocons de chocolat",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2024.0,
+        "BY": 10.06
       }
     },
     {
@@ -67138,18 +67138,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":400.0,\"US\":7.92,\"EU\":7.28,\"UK\":6.32,\"KZ\":2224.0,\"BY\":13.52}",
+      "pricesJson": "{\"RU\":400.0,\"US\":9.11,\"EU\":7.89,\"UK\":6.48,\"KZ\":2313.0,\"BY\":11.49}",
       "nameEn": "Ready breakfast cereal",
       "nameEs": "Cereal de desayuno listo",
       "nameDe": "Fertiges Frühstücksflocken",
       "nameFr": "Céréales pour petit-déjeuner prêtes à l'emploi",
       "prices": {
         "RU": 400.0,
-        "US": 7.92,
-        "EU": 7.28,
-        "UK": 6.32,
-        "KZ": 2224.0,
-        "BY": 13.52
+        "US": 9.11,
+        "EU": 7.89,
+        "UK": 6.48,
+        "KZ": 2313.0,
+        "BY": 11.49
       }
     },
     {
@@ -67191,18 +67191,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.77,\"UK\":3.27,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Chicken broth",
       "nameEs": "Caldo de pollo",
       "nameDe": "Hühnerbrühe",
       "nameFr": "Bouillon de poulet",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.77,
+        "UK": 3.27,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -67244,18 +67244,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":200.0,\"US\":3.96,\"EU\":3.64,\"UK\":3.16,\"KZ\":1112.0,\"BY\":6.76}",
+      "pricesJson": "{\"RU\":200.0,\"US\":4.55,\"EU\":3.94,\"UK\":3.24,\"KZ\":1156.0,\"BY\":5.75}",
       "nameEn": "Beef broth",
       "nameEs": "Caldo de res",
       "nameDe": "Rinderbrühe",
       "nameFr": "Bouillon de boeuf",
       "prices": {
         "RU": 200.0,
-        "US": 3.96,
-        "EU": 3.64,
-        "UK": 3.16,
-        "KZ": 1112.0,
-        "BY": 6.76
+        "US": 4.55,
+        "EU": 3.94,
+        "UK": 3.24,
+        "KZ": 1156.0,
+        "BY": 5.75
       }
     },
     {
@@ -67297,18 +67297,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":120.0,\"US\":2.38,\"EU\":2.18,\"UK\":1.9,\"KZ\":667.2,\"BY\":4.06}",
+      "pricesJson": "{\"RU\":120.0,\"US\":2.74,\"EU\":2.37,\"UK\":1.95,\"KZ\":694.0,\"BY\":3.45}",
       "nameEn": "Vegetable broth",
       "nameEs": "Caldo de verduras",
       "nameDe": "Gemüsebrühe",
       "nameFr": "Bouillon de légumes",
       "prices": {
         "RU": 120.0,
-        "US": 2.38,
-        "EU": 2.18,
-        "UK": 1.9,
-        "KZ": 667.2,
-        "BY": 4.06
+        "US": 2.74,
+        "EU": 2.37,
+        "UK": 1.95,
+        "KZ": 694.0,
+        "BY": 3.45
       }
     },
     {
@@ -67350,18 +67350,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2024.0,\"BY\":10.06}",
       "nameEn": "Soy asparagus",
       "nameEs": "Espárragos de soja",
       "nameDe": "Sojaspargel",
       "nameFr": "Asperges de soja",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2024.0,
+        "BY": 10.06
       }
     },
     {
@@ -67403,18 +67403,18 @@
       "zincMg": 2.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.92,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Canned white beans",
       "nameEs": "Frijoles blancos enlatados",
       "nameDe": "Weiße Bohnen aus der Dose",
       "nameFr": "Haricots blancs en conserve",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.92,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -67456,18 +67456,18 @@
       "zincMg": 2.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.92,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Canned red beans",
       "nameEs": "Frijoles rojos enlatados",
       "nameDe": "Rote Bohnen aus der Dose",
       "nameFr": "Haricots rouges en conserve",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.92,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -67509,18 +67509,18 @@
       "zincMg": 2.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":190.0,\"US\":3.76,\"EU\":3.46,\"UK\":3.0,\"KZ\":1056.4,\"BY\":6.42}",
+      "pricesJson": "{\"RU\":190.0,\"US\":4.32,\"EU\":3.75,\"UK\":3.08,\"KZ\":1099.0,\"BY\":5.46}",
       "nameEn": "Canned black beans",
       "nameEs": "Frijoles negros enlatados",
       "nameDe": "Schwarze Bohnen aus der Dose",
       "nameFr": "Haricots noirs en conserve",
       "prices": {
         "RU": 190.0,
-        "US": 3.76,
-        "EU": 3.46,
-        "UK": 3.0,
-        "KZ": 1056.4,
-        "BY": 6.42
+        "US": 4.32,
+        "EU": 3.75,
+        "UK": 3.08,
+        "KZ": 1099.0,
+        "BY": 5.46
       }
     },
     {
@@ -67562,18 +67562,18 @@
       "zincMg": 2.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.92,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Canned green peas",
       "nameEs": "Guisantes verdes enlatados",
       "nameDe": "Grüne Erbsen aus der Dose",
       "nameFr": "Pois verts en conserve",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.92,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -67615,18 +67615,18 @@
       "zincMg": 2.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.92,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Boiled lentils",
       "nameEs": "Lentejas hervidas",
       "nameDe": "Gekochte Linsen",
       "nameFr": "Lentilles bouillies",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.92,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -67668,18 +67668,18 @@
       "zincMg": 2.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":200.0,\"US\":3.96,\"EU\":3.64,\"UK\":3.16,\"KZ\":1112.0,\"BY\":6.76}",
+      "pricesJson": "{\"RU\":200.0,\"US\":4.55,\"EU\":3.94,\"UK\":3.24,\"KZ\":1156.0,\"BY\":5.75}",
       "nameEn": "Boiled chickpeas",
       "nameEs": "Garbanzos hervidos",
       "nameDe": "Gekochte Kichererbsen",
       "nameFr": "Pois chiches bouillis",
       "prices": {
         "RU": 200.0,
-        "US": 3.96,
-        "EU": 3.64,
-        "UK": 3.16,
-        "KZ": 1112.0,
-        "BY": 6.76
+        "US": 4.55,
+        "EU": 3.94,
+        "UK": 3.24,
+        "KZ": 1156.0,
+        "BY": 5.75
       }
     },
     {
@@ -67721,18 +67721,18 @@
       "zincMg": 2.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.92,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Boiled beans",
       "nameEs": "Frijoles hervidos",
       "nameDe": "Gekochte Bohnen",
       "nameFr": "Haricots bouillis",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.92,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -67774,25 +67774,25 @@
       "zincMg": 2.5,
       "iodineMcg": 5.0,
       "seleniumMcg": 8.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Boiled soybeans",
       "nameEs": "Soja hervida",
       "nameDe": "Gekochte Sojabohnen",
       "nameFr": "Soja bouilli",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
       "id": "grechka_varenaya",
       "name": "Гречка варёная",
       "category": "Крупы и злаки",
-      "avgPricePerKg": 120.0,
+      "avgPricePerKg": 102.0,
       "calories": 110.0,
       "protein": 4.0,
       "fat": 1.0,
@@ -67827,25 +67827,25 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":120.0,\"US\":2.38,\"EU\":2.18,\"UK\":1.9,\"KZ\":667.2,\"BY\":4.06}",
+      "pricesJson": "{\"RU\":102.0,\"US\":2.52,\"EU\":2.01,\"UK\":1.65,\"KZ\":590.0,\"BY\":3.45}",
       "nameEn": "Boiled buckwheat",
       "nameEs": "Trigo sarraceno hervido",
       "nameDe": "Gekochter Buchweizen",
       "nameFr": "Sarrasin bouilli",
       "prices": {
-        "RU": 120.0,
-        "US": 2.38,
-        "EU": 2.18,
-        "UK": 1.9,
-        "KZ": 667.2,
-        "BY": 4.06
+        "RU": 102.0,
+        "US": 2.52,
+        "EU": 2.01,
+        "UK": 1.65,
+        "KZ": 590.0,
+        "BY": 3.45
       }
     },
     {
       "id": "ris_belyy_varenyy",
       "name": "Рис белый варёный",
       "category": "Крупы и злаки",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 115.0,
       "calories": 130.0,
       "protein": 2.7,
       "fat": 0.3,
@@ -67880,18 +67880,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":115.0,\"US\":2.28,\"EU\":1.98,\"UK\":1.74,\"KZ\":639.0,\"BY\":3.52}",
       "nameEn": "Boiled white rice",
       "nameEs": "Arroz blanco hervido",
       "nameDe": "Gekochter weißer Reis",
       "nameFr": "Riz blanc bouilli",
       "prices": {
-        "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "RU": 115.0,
+        "US": 2.28,
+        "EU": 1.98,
+        "UK": 1.74,
+        "KZ": 639.0,
+        "BY": 3.52
       }
     },
     {
@@ -67933,18 +67933,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":110.0,\"US\":2.18,\"EU\":2.0,\"UK\":1.74,\"KZ\":611.6,\"BY\":3.72}",
+      "pricesJson": "{\"RU\":110.0,\"US\":2.51,\"EU\":1.98,\"UK\":1.74,\"KZ\":703.0,\"BY\":3.52}",
       "nameEn": "Boiled brown rice",
       "nameEs": "Arroz integral hervido",
       "nameDe": "Gekochter brauner Reis",
       "nameFr": "Riz brun bouilli",
       "prices": {
         "RU": 110.0,
-        "US": 2.18,
-        "EU": 2.0,
+        "US": 2.51,
+        "EU": 1.98,
         "UK": 1.74,
-        "KZ": 611.6,
-        "BY": 3.72
+        "KZ": 703.0,
+        "BY": 3.52
       }
     },
     {
@@ -67986,18 +67986,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":300.0,\"US\":5.94,\"EU\":5.46,\"UK\":4.74,\"KZ\":1668.0,\"BY\":10.14}",
+      "pricesJson": "{\"RU\":300.0,\"US\":6.83,\"EU\":5.92,\"UK\":4.86,\"KZ\":1735.0,\"BY\":8.62}",
       "nameEn": "Boiled quinoa",
       "nameEs": "Quinua hervida",
       "nameDe": "Gekochte Quinoa",
       "nameFr": "Quinoa bouilli",
       "prices": {
         "RU": 300.0,
-        "US": 5.94,
-        "EU": 5.46,
-        "UK": 4.74,
-        "KZ": 1668.0,
-        "BY": 10.14
+        "US": 6.83,
+        "EU": 5.92,
+        "UK": 4.86,
+        "KZ": 1735.0,
+        "BY": 8.62
       }
     },
     {
@@ -68039,25 +68039,25 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":130.0,\"US\":2.57,\"EU\":2.37,\"UK\":2.05,\"KZ\":722.8,\"BY\":4.39}",
+      "pricesJson": "{\"RU\":130.0,\"US\":2.96,\"EU\":2.56,\"UK\":2.11,\"KZ\":752.0,\"BY\":3.73}",
       "nameEn": "Boiled bulgur",
       "nameEs": "Bulgur hervido",
       "nameDe": "Gekochter Bulgur",
       "nameFr": "Boulgour bouilli",
       "prices": {
         "RU": 130.0,
-        "US": 2.57,
-        "EU": 2.37,
-        "UK": 2.05,
-        "KZ": 722.8,
-        "BY": 4.39
+        "US": 2.96,
+        "EU": 2.56,
+        "UK": 2.11,
+        "KZ": 752.0,
+        "BY": 3.73
       }
     },
     {
       "id": "psheno_varenoe",
       "name": "Пшено варёное",
       "category": "Крупы и злаки",
-      "avgPricePerKg": 110.0,
+      "avgPricePerKg": 93.5,
       "calories": 119.0,
       "protein": 3.5,
       "fat": 1.0,
@@ -68092,18 +68092,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":110.0,\"US\":2.18,\"EU\":2.0,\"UK\":1.74,\"KZ\":611.6,\"BY\":3.72}",
+      "pricesJson": "{\"RU\":93.5,\"US\":2.31,\"EU\":1.84,\"UK\":1.52,\"KZ\":541.0,\"BY\":3.16}",
       "nameEn": "Boiled millet",
       "nameEs": "Mijo hervido",
       "nameDe": "Gekochte Hirse",
       "nameFr": "Millet bouilli",
       "prices": {
-        "RU": 110.0,
-        "US": 2.18,
-        "EU": 2.0,
-        "UK": 1.74,
-        "KZ": 611.6,
-        "BY": 3.72
+        "RU": 93.5,
+        "US": 2.31,
+        "EU": 1.84,
+        "UK": 1.52,
+        "KZ": 541.0,
+        "BY": 3.16
       }
     },
     {
@@ -68145,18 +68145,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":100.0,\"US\":2.28,\"EU\":1.97,\"UK\":1.62,\"KZ\":578.0,\"BY\":2.87}",
       "nameEn": "Oatmeal on water",
       "nameEs": "Avena en agua",
       "nameDe": "Haferflocken auf Wasser",
       "nameFr": "Gruau sur l'eau",
       "prices": {
         "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "US": 2.28,
+        "EU": 1.97,
+        "UK": 1.62,
+        "KZ": 578.0,
+        "BY": 2.87
       }
     },
     {
@@ -68198,18 +68198,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":110.0,\"US\":2.18,\"EU\":2.0,\"UK\":1.74,\"KZ\":611.6,\"BY\":3.72}",
+      "pricesJson": "{\"RU\":110.0,\"US\":2.51,\"EU\":2.17,\"UK\":1.78,\"KZ\":636.0,\"BY\":3.16}",
       "nameEn": "Boiled pearl barley",
       "nameEs": "Cebada perlada hervida",
       "nameDe": "Gekochte Graupen",
       "nameFr": "Orge perlé bouilli",
       "prices": {
         "RU": 110.0,
-        "US": 2.18,
-        "EU": 2.0,
-        "UK": 1.74,
-        "KZ": 611.6,
-        "BY": 3.72
+        "US": 2.51,
+        "EU": 2.17,
+        "UK": 1.78,
+        "KZ": 636.0,
+        "BY": 3.16
       }
     },
     {
@@ -68251,18 +68251,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":180.0,\"US\":3.56,\"EU\":3.28,\"UK\":2.84,\"KZ\":1000.8,\"BY\":6.08}",
+      "pricesJson": "{\"RU\":180.0,\"US\":4.09,\"EU\":3.55,\"UK\":2.92,\"KZ\":1041.0,\"BY\":5.17}",
       "nameEn": "Boiled couscous",
       "nameEs": "Cuscús hervido",
       "nameDe": "Gekochter Couscous",
       "nameFr": "Couscous bouilli",
       "prices": {
         "RU": 180.0,
-        "US": 3.56,
-        "EU": 3.28,
-        "UK": 2.84,
-        "KZ": 1000.8,
-        "BY": 6.08
+        "US": 4.09,
+        "EU": 3.55,
+        "UK": 2.92,
+        "KZ": 1041.0,
+        "BY": 5.17
       }
     },
     {
@@ -68304,18 +68304,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Boiled spelled",
       "nameEs": "Espelta hervida",
       "nameDe": "Gekochter Dinkel",
       "nameFr": "Épeautre bouilli",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -68357,18 +68357,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":200.0,\"US\":3.96,\"EU\":3.64,\"UK\":3.16,\"KZ\":1112.0,\"BY\":6.76}",
+      "pricesJson": "{\"RU\":200.0,\"US\":4.55,\"EU\":3.94,\"UK\":3.24,\"KZ\":1156.0,\"BY\":5.75}",
       "nameEn": "Oatmeal",
       "nameEs": "Avena",
       "nameDe": "Haferflocken",
       "nameFr": "Gruau",
       "prices": {
         "RU": 200.0,
-        "US": 3.96,
-        "EU": 3.64,
-        "UK": 3.16,
-        "KZ": 1112.0,
-        "BY": 6.76
+        "US": 4.55,
+        "EU": 3.94,
+        "UK": 3.24,
+        "KZ": 1156.0,
+        "BY": 5.75
       }
     },
     {
@@ -68410,18 +68410,18 @@
       "zincMg": 1.0,
       "iodineMcg": 8.0,
       "seleniumMcg": 6.0,
-      "pricesJson": "{\"RU\":450.0,\"US\":8.91,\"EU\":8.19,\"UK\":7.11,\"KZ\":2502.0,\"BY\":15.21}",
+      "pricesJson": "{\"RU\":450.0,\"US\":10.25,\"EU\":8.87,\"UK\":7.3,\"KZ\":2602.0,\"BY\":12.93}",
       "nameEn": "Quinoa tricolor",
       "nameEs": "Quinua tricolor",
       "nameDe": "Quinoa dreifarbig",
       "nameFr": "Quinoa tricolore",
       "prices": {
         "RU": 450.0,
-        "US": 8.91,
-        "EU": 8.19,
-        "UK": 7.11,
-        "KZ": 2502.0,
-        "BY": 15.21
+        "US": 10.25,
+        "EU": 8.87,
+        "UK": 7.3,
+        "KZ": 2602.0,
+        "BY": 12.93
       }
     },
     {
@@ -68463,18 +68463,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":350.0,\"US\":6.93,\"EU\":6.37,\"UK\":5.53,\"KZ\":1946.0,\"BY\":11.83}",
+      "pricesJson": "{\"RU\":350.0,\"US\":7.97,\"EU\":6.9,\"UK\":5.67,\"KZ\":2024.0,\"BY\":10.06}",
       "nameEn": "Pink Himalayan salt",
       "nameEs": "Sal rosa del Himalaya",
       "nameDe": "Rosa Himalaya-Salz",
       "nameFr": "Sel rose de l'Himalaya",
       "prices": {
         "RU": 350.0,
-        "US": 6.93,
-        "EU": 6.37,
-        "UK": 5.53,
-        "KZ": 1946.0,
-        "BY": 11.83
+        "US": 7.97,
+        "EU": 6.9,
+        "UK": 5.67,
+        "KZ": 2024.0,
+        "BY": 10.06
       }
     },
     {
@@ -68516,18 +68516,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":1600.0,\"US\":31.68,\"EU\":29.12,\"UK\":25.28,\"KZ\":8896.0,\"BY\":54.08}",
+      "pricesJson": "{\"RU\":1600.0,\"US\":36.43,\"EU\":31.55,\"UK\":25.94,\"KZ\":9252.0,\"BY\":45.97}",
       "nameEn": "Freshly ground black pepper",
       "nameEs": "Pimienta negra recién molida",
       "nameDe": "Frisch gemahlener schwarzer Pfeffer",
       "nameFr": "Poivre noir fraîchement moulu",
       "prices": {
         "RU": 1600.0,
-        "US": 31.68,
-        "EU": 29.12,
-        "UK": 25.28,
-        "KZ": 8896.0,
-        "BY": 54.08
+        "US": 36.43,
+        "EU": 31.55,
+        "UK": 25.94,
+        "KZ": 9252.0,
+        "BY": 45.97
       }
     },
     {
@@ -68569,18 +68569,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":11.78,\"EU\":10.83,\"UK\":9.4,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Seasoning for chicken",
       "nameEs": "Condimento para pollo",
       "nameDe": "Gewürz für Hühnchen",
       "nameFr": "Assaisonnement pour poulet",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 11.78,
+        "EU": 10.83,
+        "UK": 9.4,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -68622,18 +68622,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":700.0,\"US\":13.86,\"EU\":12.74,\"UK\":11.06,\"KZ\":3892.0,\"BY\":23.66}",
+      "pricesJson": "{\"RU\":700.0,\"US\":15.94,\"EU\":13.8,\"UK\":11.35,\"KZ\":4048.0,\"BY\":20.11}",
       "nameEn": "Seasoning for fish",
       "nameEs": "Condimento para pescado",
       "nameDe": "Gewürz für Fisch",
       "nameFr": "Assaisonnement pour poisson",
       "prices": {
         "RU": 700.0,
-        "US": 13.86,
-        "EU": 12.74,
-        "UK": 11.06,
-        "KZ": 3892.0,
-        "BY": 23.66
+        "US": 15.94,
+        "EU": 13.8,
+        "UK": 11.35,
+        "KZ": 4048.0,
+        "BY": 20.11
       }
     },
     {
@@ -68675,18 +68675,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":600.0,\"US\":11.88,\"EU\":10.92,\"UK\":9.48,\"KZ\":3336.0,\"BY\":20.28}",
+      "pricesJson": "{\"RU\":600.0,\"US\":13.66,\"EU\":11.83,\"UK\":9.73,\"KZ\":3469.0,\"BY\":17.24}",
       "nameEn": "Seasoning for potatoes",
       "nameEs": "Condimento para patatas",
       "nameDe": "Gewürz für Kartoffeln",
       "nameFr": "Assaisonnement pour pommes de terre",
       "prices": {
         "RU": 600.0,
-        "US": 11.88,
-        "EU": 10.92,
-        "UK": 9.48,
-        "KZ": 3336.0,
-        "BY": 20.28
+        "US": 13.66,
+        "EU": 11.83,
+        "UK": 9.73,
+        "KZ": 3469.0,
+        "BY": 17.24
       }
     },
     {
@@ -68728,18 +68728,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":650.0,\"US\":12.87,\"EU\":11.83,\"UK\":10.27,\"KZ\":3614.0,\"BY\":21.97}",
+      "pricesJson": "{\"RU\":650.0,\"US\":14.8,\"EU\":12.82,\"UK\":10.54,\"KZ\":3759.0,\"BY\":18.67}",
       "nameEn": "Seasoning for pilaf",
       "nameEs": "Condimento para pilaf",
       "nameDe": "Gewürz für Pilaw",
       "nameFr": "Assaisonnement pour pilaf",
       "prices": {
         "RU": 650.0,
-        "US": 12.87,
-        "EU": 11.83,
-        "UK": 10.27,
-        "KZ": 3614.0,
-        "BY": 21.97
+        "US": 14.8,
+        "EU": 12.82,
+        "UK": 10.54,
+        "KZ": 3759.0,
+        "BY": 18.67
       }
     },
     {
@@ -68781,18 +68781,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.97,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Khmeli-suneli",
       "nameEs": "Khmeli-suneli",
       "nameDe": "Khmeli-suneli",
       "nameFr": "Khmeli-suneli",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.97,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -68834,18 +68834,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.59,\"KZ\":5204.0,\"BY\":25.86}",
       "nameEn": "Curry yellow",
       "nameEs": "Amarillo curry",
       "nameDe": "Currygelb",
       "nameFr": "Jaune curry",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.59,
+        "KZ": 5204.0,
+        "BY": 25.86
       }
     },
     {
@@ -68887,18 +68887,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.97,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Ground turmeric",
       "nameEs": "Cúrcuma molida",
       "nameDe": "Gemahlener Kurkuma",
       "nameFr": "Curcuma moulu",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.97,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -68940,18 +68940,18 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":900.0,\"US\":17.82,\"EU\":16.38,\"UK\":14.22,\"KZ\":5004.0,\"BY\":30.42}",
+      "pricesJson": "{\"RU\":900.0,\"US\":20.49,\"EU\":17.75,\"UK\":14.59,\"KZ\":5204.0,\"BY\":25.86}",
       "nameEn": "Sweet paprika",
       "nameEs": "Pimentón dulce",
       "nameDe": "Süßer Paprika",
       "nameFr": "Paprika doux",
       "prices": {
         "RU": 900.0,
-        "US": 17.82,
-        "EU": 16.38,
-        "UK": 14.22,
-        "KZ": 5004.0,
-        "BY": 30.42
+        "US": 20.49,
+        "EU": 17.75,
+        "UK": 14.59,
+        "KZ": 5204.0,
+        "BY": 25.86
       }
     },
     {
@@ -68993,25 +68993,25 @@
       "zincMg": 1.2,
       "iodineMcg": 5.0,
       "seleniumMcg": 3.0,
-      "pricesJson": "{\"RU\":1200.0,\"US\":23.76,\"EU\":21.84,\"UK\":18.96,\"KZ\":6672.0,\"BY\":40.56}",
+      "pricesJson": "{\"RU\":1200.0,\"US\":27.32,\"EU\":23.66,\"UK\":19.45,\"KZ\":6939.0,\"BY\":34.48}",
       "nameEn": "Pepper mixture",
       "nameEs": "Mezcla de pimientos",
       "nameDe": "Pfeffermischung",
       "nameFr": "Mélange de poivre",
       "prices": {
         "RU": 1200.0,
-        "US": 23.76,
-        "EU": 21.84,
-        "UK": 18.96,
-        "KZ": 6672.0,
-        "BY": 40.56
+        "US": 27.32,
+        "EU": 23.66,
+        "UK": 19.45,
+        "KZ": 6939.0,
+        "BY": 34.48
       }
     },
     {
       "id": "moloko_3_2_ultrapasterizovannoe",
       "name": "Молоко 3,2% ультрапастеризованное",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 101.38,
       "calories": 60.0,
       "protein": 3.0,
       "fat": 3.2,
@@ -69046,25 +69046,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":101.38,\"US\":1.68,\"EU\":1.55,\"UK\":1.34,\"KZ\":639.0,\"BY\":2.87}",
       "nameEn": "Milk 3.2% UHT",
       "nameEs": "Leche 3,2% UHT",
       "nameDe": "Milch 3,2 % UHT",
       "nameFr": "Lait 3,2% UHT",
       "prices": {
-        "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "RU": 101.38,
+        "US": 1.68,
+        "EU": 1.55,
+        "UK": 1.34,
+        "KZ": 639.0,
+        "BY": 2.87
       }
     },
     {
       "id": "moloko_2_5_ultrapasterizovannoe",
       "name": "Молоко 2,5% ультрапастеризованное",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 101.38,
       "calories": 60.0,
       "protein": 3.0,
       "fat": 3.2,
@@ -69099,18 +69099,18 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":101.38,\"US\":1.68,\"EU\":1.55,\"UK\":1.34,\"KZ\":639.0,\"BY\":2.87}",
       "nameEn": "Milk 2.5% UHT",
       "nameEs": "Leche 2,5% UHT",
       "nameDe": "Milch 2,5 % UHT",
       "nameFr": "Lait 2,5% UHT",
       "prices": {
-        "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "RU": 101.38,
+        "US": 1.68,
+        "EU": 1.55,
+        "UK": 1.34,
+        "KZ": 639.0,
+        "BY": 2.87
       }
     },
     {
@@ -69152,18 +69152,18 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":100.0,\"US\":2.28,\"EU\":1.97,\"UK\":1.62,\"KZ\":578.0,\"BY\":2.87}",
       "nameEn": "Lactose-free milk 2.5%",
       "nameEs": "Leche sin lactosa 2,5%",
       "nameDe": "Laktosefreie Milch 2,5 %",
       "nameFr": "Lait sans lactose 2,5%",
       "prices": {
         "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "US": 2.28,
+        "EU": 1.97,
+        "UK": 1.62,
+        "KZ": 578.0,
+        "BY": 2.87
       }
     },
     {
@@ -69205,18 +69205,18 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":100.0,\"US\":2.28,\"EU\":1.97,\"UK\":1.62,\"KZ\":578.0,\"BY\":2.87}",
       "nameEn": "Lactose-free milk 3.2%",
       "nameEs": "Leche sin lactosa 3,2%",
       "nameDe": "Laktosefreie Milch 3,2 %",
       "nameFr": "Lait sans lactose 3,2%",
       "prices": {
         "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "US": 2.28,
+        "EU": 1.97,
+        "UK": 1.62,
+        "KZ": 578.0,
+        "BY": 2.87
       }
     },
     {
@@ -69258,25 +69258,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":100.0,\"US\":2.28,\"EU\":1.97,\"UK\":1.62,\"KZ\":578.0,\"BY\":2.87}",
       "nameEn": "Goat milk 3.2%",
       "nameEs": "Leche de cabra 3,2%",
       "nameDe": "Ziegenmilch 3,2 %",
       "nameFr": "Lait de chèvre 3,2%",
       "prices": {
         "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "US": 2.28,
+        "EU": 1.97,
+        "UK": 1.62,
+        "KZ": 578.0,
+        "BY": 2.87
       }
     },
     {
       "id": "moloko_oveche",
       "name": "Молоко овечье",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 100.0,
+      "avgPricePerKg": 101.38,
       "calories": 60.0,
       "protein": 3.0,
       "fat": 3.2,
@@ -69311,25 +69311,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":100.0,\"US\":1.98,\"EU\":1.82,\"UK\":1.58,\"KZ\":556.0,\"BY\":3.38}",
+      "pricesJson": "{\"RU\":101.38,\"US\":1.68,\"EU\":1.55,\"UK\":1.34,\"KZ\":639.0,\"BY\":2.87}",
       "nameEn": "Sheep milk",
       "nameEs": "Leche de oveja",
       "nameDe": "Schafsmilch",
       "nameFr": "Lait de brebis",
       "prices": {
-        "RU": 100.0,
-        "US": 1.98,
-        "EU": 1.82,
-        "UK": 1.58,
-        "KZ": 556.0,
-        "BY": 3.38
+        "RU": 101.38,
+        "US": 1.68,
+        "EU": 1.55,
+        "UK": 1.34,
+        "KZ": 639.0,
+        "BY": 2.87
       }
     },
     {
       "id": "syr_gauda_molodoy",
       "name": "Сыр гауда молодой",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69364,25 +69364,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Gouda cheese young",
       "nameEs": "Queso gouda joven",
       "nameDe": "Gouda-Käse jung",
       "nameFr": "Gouda jeune",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
       "id": "syr_gauda_vyderzhannyy",
       "name": "Сыр гауда выдержанный",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69417,25 +69417,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Aged Gouda cheese",
       "nameEs": "Queso gouda añejo",
       "nameDe": "Gereifter Gouda-Käse",
       "nameFr": "Fromage Gouda vieilli",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
       "id": "syr_chedder_vyderzhannyy",
       "name": "Сыр чеддер выдержанный",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69470,25 +69470,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Aged cheddar cheese",
       "nameEs": "Queso cheddar añejo",
       "nameDe": "Gereifter Cheddar-Käse",
       "nameFr": "Fromage cheddar vieilli",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
       "id": "syr_chedder_krasnyy",
       "name": "Сыр чеддер красный",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69523,25 +69523,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Red cheddar cheese",
       "nameEs": "Queso cheddar rojo",
       "nameDe": "Roter Cheddar-Käse",
       "nameFr": "Fromage cheddar rouge",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
       "id": "syr_mocarella_mini",
       "name": "Сыр моцарелла мини",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69576,25 +69576,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Mini mozzarella cheese",
       "nameEs": "Mini queso mozzarella",
       "nameDe": "Mini-Mozzarella-Käse",
       "nameFr": "Mini fromage mozzarella",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
       "id": "syr_suluguni_svezhiy",
       "name": "Сыр сулугуни свежий",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69629,25 +69629,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Fresh suluguni cheese",
       "nameEs": "Queso suluguni fresco",
       "nameDe": "Frischer Suluguni-Käse",
       "nameFr": "Fromage suluguni frais",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
       "id": "syr_adygeyskiy_kopchenyy",
       "name": "Сыр адыгейский копчёный",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69682,25 +69682,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Smoked Adyghe cheese",
       "nameEs": "Queso Adyghe ahumado",
       "nameDe": "Geräucherter Adyghe-Käse",
       "nameFr": "Fromage Adyghe fumé",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
       "id": "syr_rikotta_ovechya",
       "name": "Сыр рикотта овечья",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69735,25 +69735,25 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Sheep ricotta cheese",
       "nameEs": "Queso ricota de oveja",
       "nameDe": "Schaf-Ricotta-Käse",
       "nameFr": "Fromage ricotta de brebis",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
       "id": "syr_maskarpone_klassicheskiy",
       "name": "Сыр маскарпоне классический",
       "category": "Яйца и молочные продукты",
-      "avgPricePerKg": 800.0,
+      "avgPricePerKg": 920.0,
       "calories": 350.0,
       "protein": 24.0,
       "fat": 27.0,
@@ -69788,18 +69788,18 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":920.0,\"US\":13.46,\"EU\":12.38,\"UK\":10.74,\"KZ\":5115.0,\"BY\":22.98}",
       "nameEn": "Classic mascarpone cheese",
       "nameEs": "Queso mascarpone clásico",
       "nameDe": "Klassischer Mascarpone-Käse",
       "nameFr": "Fromage mascarpone classique",
       "prices": {
-        "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "RU": 920.0,
+        "US": 13.46,
+        "EU": 12.38,
+        "UK": 10.74,
+        "KZ": 5115.0,
+        "BY": 22.98
       }
     },
     {
@@ -69841,18 +69841,18 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":800.0,\"US\":15.84,\"EU\":14.56,\"UK\":12.64,\"KZ\":4448.0,\"BY\":27.04}",
+      "pricesJson": "{\"RU\":800.0,\"US\":18.22,\"EU\":15.77,\"UK\":12.97,\"KZ\":4626.0,\"BY\":22.98}",
       "nameEn": "Curd cheese with herbs",
       "nameEs": "Requesón con hierbas",
       "nameDe": "Quark mit Kräutern",
       "nameFr": "Fromage blanc aux herbes",
       "prices": {
         "RU": 800.0,
-        "US": 15.84,
-        "EU": 14.56,
-        "UK": 12.64,
-        "KZ": 4448.0,
-        "BY": 27.04
+        "US": 18.22,
+        "EU": 15.77,
+        "UK": 12.97,
+        "KZ": 4626.0,
+        "BY": 22.98
       }
     },
     {
@@ -69894,18 +69894,18 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Natural yoghurt 1.5%",
       "nameEs": "Yogur natural 1,5%",
       "nameDe": "Naturjoghurt 1,5 %",
       "nameFr": "Yaourt nature 1,5%",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -69947,18 +69947,18 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Natural yoghurt 3.2%",
       "nameEs": "Yogur natural 3,2%",
       "nameDe": "Naturjoghurt 3,2 %",
       "nameFr": "Yaourt nature 3,2%",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -70000,18 +70000,18 @@
       "zincMg": 0.8,
       "iodineMcg": 15.0,
       "seleniumMcg": 12.0,
-      "pricesJson": "{\"RU\":250.0,\"US\":4.95,\"EU\":4.55,\"UK\":3.95,\"KZ\":1390.0,\"BY\":8.45}",
+      "pricesJson": "{\"RU\":250.0,\"US\":5.69,\"EU\":4.93,\"UK\":4.05,\"KZ\":1446.0,\"BY\":7.18}",
       "nameEn": "Greek yogurt 1.5%",
       "nameEs": "Yogur griego 1,5%",
       "nameDe": "Griechischer Joghurt 1,5 %",
       "nameFr": "Yaourt grec 1,5%",
       "prices": {
         "RU": 250.0,
-        "US": 4.95,
-        "EU": 4.55,
-        "UK": 3.95,
-        "KZ": 1390.0,
-        "BY": 8.45
+        "US": 5.69,
+        "EU": 4.93,
+        "UK": 4.05,
+        "KZ": 1446.0,
+        "BY": 7.18
       }
     },
     {
@@ -92670,7 +92670,7 @@
       "id": "chia_pudding",
       "name": "Чиа-пудинг с клубникой",
       "recipeSteps": "Смешайте семена чиа с миндальным молоком и оставьте на 15 минут. Добавьте клубнику и орехи.",
-      "mealTypes": "BREAKFAST,SNACK",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,LOW_CARB,MEDITERRANEAN,MIND,PALEO,VEGAN,VOLUMETRIC",
       "subTags": "BERRIES_GREENS,LOW_DENSITY,LOW_SODIUM,PLANT_BASED",
       "minScale": 0.5,
@@ -95420,7 +95420,7 @@
       "id": "chia_coconut_pudding",
       "name": "Чиа-пудинг на кокосовом молоке",
       "recipeSteps": "Залейте семена чиа кокосовым молоком на ночь, утром добавьте манго.",
-      "mealTypes": "BREAKFAST,SNACK",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,MEDITERRANEAN,DASH,FLEXITARIAN,VEGAN,MIND",
       "subTags": "PLANT_BASED",
       "minScale": 0.6,
@@ -97806,7 +97806,7 @@
       "id": "new_pankeyki_na_mindalnoy_muke_s_yagodami",
       "name": "Панкейки на миндальной муке с ягодами",
       "recipeSteps": "Смешайте миндальную муку с яйцами и испеките панкейки, подайте с малиной.",
-      "mealTypes": "BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,LOW_CARB,MEDITERRANEAN,MIND",
       "subTags": "BERRIES_GREENS",
       "minScale": 0.5,
@@ -109290,7 +109290,7 @@
       "id": "new_tvorozhnyy_desert_s_chernoslivom",
       "name": "Творожный десерт с черносливом",
       "recipeSteps": "Взбейте творог с йогуртом и подайте с черносливом.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,MEDITERRANEAN",
       "subTags": "LOW_SODIUM",
       "minScale": 0.5,
@@ -109428,7 +109428,7 @@
       "id": "new_batonchiki_iz_ovsyanyh_hlopev_s_finikami",
       "name": "Батончики из овсяных хлопьев с финиками",
       "recipeSteps": "Измельчите финики, смешайте с овсянкой и миндальной пастой и охладите.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,MEDITERRANEAN,MIND,VEGAN",
       "subTags": "PLANT_BASED,LOW_SODIUM",
       "minScale": 0.5,
@@ -109482,7 +109482,7 @@
       "id": "new_energeticheskie_shariki_s_kakao",
       "name": "Энергетические шарики с какао",
       "recipeSteps": "Смешайте финики с овсянкой, какао и миндалём и сформируйте шарики.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,MEDITERRANEAN,MIND,VEGAN",
       "subTags": "PLANT_BASED,LOW_SODIUM",
       "minScale": 0.5,
@@ -109536,7 +109536,7 @@
       "id": "new_proteinovye_shariki_s_mindalem",
       "name": "Протеиновые шарики с миндалём",
       "recipeSteps": "Смешайте протеин с овсянкой и миндальной пастой и охладите.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,MEDITERRANEAN,MIND",
       "subTags": "LOW_SODIUM",
       "minScale": 0.5,
@@ -109590,7 +109590,7 @@
       "id": "new_tvorozhnye_shariki_s_kuragoy",
       "name": "Творожные шарики с курагой",
       "recipeSteps": "Смешайте творог с курагой и овсянкой, сформируйте шарики и охладите.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,MEDITERRANEAN,MIND",
       "subTags": "LOW_SODIUM",
       "minScale": 0.5,
@@ -109702,7 +109702,7 @@
       "id": "new_pechenye_yabloki_s_orehami",
       "name": "Печёные яблоки с орехами",
       "recipeSteps": "Запеките яблоки с грецкими орехами и мёдом.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,LOW_CARB,MEDITERRANEAN,MIND,PALEO",
       "subTags": "PLANT_BASED,LOW_SODIUM",
       "minScale": 0.5,
@@ -109964,7 +109964,7 @@
       "id": "new_lnyanoy_puding_s_yagodami",
       "name": "Льняной пудинг с ягодами",
       "recipeSteps": "Залейте молоком семена льна, оставьте на 15 минут и добавьте ягоды.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,LOW_CARB,MEDITERRANEAN,MIND,VOLUMETRIC",
       "subTags": "BERRIES_GREENS,LOW_DENSITY,LOW_SODIUM",
       "minScale": 0.5,
@@ -110018,7 +110018,7 @@
       "id": "new_chia_puding_s_mango",
       "name": "Чиа-пудинг с манго",
       "recipeSteps": "Замочите чиа в кокосовом молоке и подайте с манго.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,LOW_CARB,MEDITERRANEAN,PALEO",
       "subTags": "PLANT_BASED,LOW_SODIUM",
       "minScale": 0.5,
@@ -110072,7 +110072,7 @@
       "id": "new_chia_puding_s_kakao",
       "name": "Чиа-пудинг с какао",
       "recipeSteps": "Замочите чиа в молоке с какао и добавьте банан.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,LOW_CARB,MEDITERRANEAN,VOLUMETRIC",
       "subTags": "LOW_DENSITY,LOW_SODIUM",
       "minScale": 0.5,
@@ -110126,7 +110126,7 @@
       "id": "new_tykvennye_semechki_s_koricey",
       "name": "Тыквенные семечки с корицей",
       "recipeSteps": "Подсушите тыквенные семечки с корицей и мёдом в духовке.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,KETO,LOW_CARB,MEDITERRANEAN,PALEO",
       "subTags": "PLANT_BASED,LOW_SODIUM",
       "minScale": 0.5,
@@ -110218,7 +110218,7 @@
       "id": "new_orehovye_batonchiki_bez_sahara",
       "name": "Ореховые батончики без сахара",
       "recipeSteps": "Измельчите орехи с финиками и сформируйте батончики.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,MEDITERRANEAN,MIND,PALEO,VEGAN",
       "subTags": "PLANT_BASED,LOW_SODIUM",
       "minScale": 0.5,
@@ -110338,7 +110338,7 @@
       "id": "new_selderey_s_arahisovoy_pastoy",
       "name": "Сельдерей с арахисовой пастой",
       "recipeSteps": "Нарежьте сельдерей палочками и подайте с арахисовой пастой.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,KETO,LOW_CARB,MEDITERRANEAN,PALEO,VEGAN,VOLUMETRIC",
       "subTags": "PLANT_BASED,LOW_DENSITY,LOW_SODIUM",
       "minScale": 0.5,
@@ -110484,7 +110484,7 @@
       "id": "new_energeticheskie_batonchiki_s_orehami",
       "name": "Энергетические батончики с орехами",
       "recipeSteps": "Смешайте орехи с овсянкой и мёдом, сформируйте батончики и охладите.",
-      "mealTypes": "SNACK,BREAKFAST",
+      "mealTypes": "SNACK",
       "dietTags": "CALORIE_CONTROL,DASH,FLEXITARIAN,MEDITERRANEAN,MIND",
       "subTags": "PLANT_BASED,LOW_SODIUM",
       "minScale": 0.5,
